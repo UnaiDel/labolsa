@@ -184,6 +184,20 @@ def per_mediano_historico(precios: pd.Series, anual, campo="bpa"):
     return float(pd.Series(ratios).median())
 
 
+def tendencia(anual, campo="bpa", anios=3):
+    """Variación del BPA (o FFO por acción) del último año frente al de hace `anios`.
+
+    Si el valor antiguo es negativo o cero no se puede calcular una variación con sentido.
+    """
+    validos = [f.get(campo) for f in anual]
+    if len(validos) <= anios - 1 or len(validos) < 3:
+        return None
+    reciente, antiguo = validos[0], validos[min(anios, len(validos) - 1)]
+    if not _ok(reciente) or not _ok(antiguo) or antiguo <= 0:
+        return None
+    return reciente / antiguo - 1
+
+
 def ffo_por_accion(fila):
     ffo, acc = fila.get("ffo"), fila.get("acciones")
     if _ok(ffo) and _ok(acc) and acc > 0:
@@ -235,6 +249,7 @@ def calcular(datos: dict, hoy: date | None = None) -> dict:
         m["cobertura_caja"] = pagados / ocf if _ok(ocf) and ocf > 0 and pagados else None
     else:
         m["cobertura_caja"] = pagados / fcf if _ok(fcf) and fcf > 0 and pagados else None
+    m["tendencia_bpa"] = tendencia(anual, "ffo_por_accion" if datos["tipo"] == "reit" else "bpa")
     ebitda, deuda = ultimo.get("ebitda"), ultimo.get("deuda_neta")
     m["deuda_ebitda"] = deuda / ebitda if _ok(ebitda) and ebitda > 0 and _ok(deuda) else None
 

@@ -34,8 +34,9 @@ def test_ejemplo_del_documento_da_74():
         "per": 17, "per_mediano_5a": 20, "caida_maximo": 0.18,
     }
     r = puntuacion.puntuar(datos, m)
-    assert (r["seguridad"], r["precio"], r["total"]) == (39, 35, 74)
-    assert r["etiqueta"] == "interesante"
+    # Con puntuación continua: seguridad 38,5 -> 39 y precio 35,6 -> 36 (antes 39 y 35).
+    assert (r["seguridad"], r["precio"], r["total"]) == (39, 36, 75)
+    assert r["etiqueta"] == "oportunidad_fuerte"
     assert r["faltan"] == []
 
 
@@ -75,7 +76,8 @@ def test_etf_puntua_sin_balances():
     m = {"rentabilidad": 0.040, "rentabilidad_media_5a": 0.035, "crecimiento_5a": 0.10, "caida_maximo": 0.08}
     r = puntuacion.puntuar(datos, m)
     assert r["seguridad"] == 50
-    assert r["precio"] == round(18 * 35 / 25) + round(3 * 15 / 10)
+    esperado = (10 + 8 * (40 / 35 - 1.05) / 0.125) * 35 / 25 + (3 * (0.08 - 0.025) / 0.075) * 15 / 10
+    assert r["precio"] == round(esperado)
 
 
 def test_filtros():
@@ -133,4 +135,61 @@ def test_cobertura_utilities_con_flujo_operativo():
                         "flujo_operativo": 6e9, "dividendos_pagados": -2e9, "ebitda": 8e9, "deuda_neta": 4e10}]}
     m = metricas.calcular(datos, HOY)
     assert abs(m["cobertura_caja"] - 2 / 6) < 1e-9
-    assert puntuacion.puntos_cobertura(m["cobertura_caja"], utility=True) == 15
+    assert puntuacion.puntos_cobertura(m["cobertura_caja"], utility=True) > 14.8
+
+
+def test_puntuacion_continua_sin_saltos():
+    assert abs(puntuacion.puntos_payout(0.599) - puntuacion.puntos_payout(0.601)) < 0.1
+    assert puntuacion.puntos_payout(0.40) == 10 and puntuacion.puntos_payout(1.2) == 0
+
+
+BASE_FUERTE = {"payout": 0.45, "cobertura_caja": 0.45, "deuda_ebitda": 1.0, "anios_subiendo": 30,
+               "crecimiento_5a": 0.09, "rentabilidad": 0.035, "rentabilidad_media_5a": 0.025,
+               "per": 14, "per_mediano_5a": 20, "caida_maximo": 0.30, "tendencia_bpa": 0.1}
+
+
+def test_cuchillo_que_cae():
+    datos = {"tipo": "accion", "financiera": False}
+    assert puntuacion.puntuar(datos, BASE_FUERTE)["etiqueta"] == "oportunidad_fuerte"
+    r = puntuacion.puntuar(datos, {**BASE_FUERTE, "caida_maximo": 0.55})
+    assert r["detalle"]["caida_maximo"] == 0 and "cuchillo" in r["avisos"]
+    assert r["etiqueta"] != "oportunidad_fuerte"
+
+
+def test_rentabilidad_minima_para_fuerte():
+    datos = {"tipo": "accion", "financiera": False}
+    r = puntuacion.puntuar(datos, {**BASE_FUERTE, "rentabilidad": 0.018, "rentabilidad_media_5a": 0.012})
+    assert r["total"] >= 75 and r["etiqueta"] == "interesante"
+
+
+def test_beneficio_cayendo_resta_seguridad():
+    datos = {"tipo": "accion", "financiera": False}
+    normal = puntuacion.puntuar(datos, BASE_FUERTE)
+    cae = puntuacion.puntuar(datos, {**BASE_FUERTE, "tendencia_bpa": -0.35})
+    assert normal["seguridad"] - cae["seguridad"] == 10
+    assert "beneficio_cayendo" in cae["avisos"]
+
+
+def test_chowder():
+    assert puntuacion.es_chowder({"rentabilidad": 0.035, "crecimiento_5a": 0.09}, False) is True
+    assert puntuacion.es_chowder({"rentabilidad": 0.035, "crecimiento_5a": 0.05}, False) is False
+    assert puntuacion.es_chowder({"rentabilidad": 0.045, "crecimiento_5a": 0.04}, True) is True
+
+
+def test_tendencia_bpa():
+    anual = [{"bpa": 2.0}, {"bpa": 2.5}, {"bpa": 2.8}, {"bpa": 3.0}]
+    assert abs(metricas.tendencia(anual) - (2.0 / 3.0 - 1)) < 1e-9
+    assert metricas.tendencia([{"bpa": 2.0}]) is None
+
+
+def test_clasificar_noticias():
+    import noticias
+    assert noticias.clasificar("Realty Income raises monthly dividend for the 130th time")[0] == "positiva"
+    assert noticias.clasificar("Kraft Heinz slashes dividend as sales slump")[0] == "negativa"
+    assert noticias.clasificar("3M cuts outlook, shares tumble")[0] == "negativa"
+    assert noticias.clasificar("PepsiCo beats estimates and raises guidance")[0] == "positiva"
+    assert noticias.clasificar("Coca-Cola to present at investor conference")[0] == "neutra"
+    n = noticias._normalizar({"content": {"title": "T", "pubDate": "2026-11-28T10:00:00Z",
+                                          "provider": {"displayName": "Reuters"},
+                                          "canonicalUrl": {"url": "https://x"}}})
+    assert n["fuente"] == "Reuters" and n["url"] == "https://x"

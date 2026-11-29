@@ -81,7 +81,22 @@ tr.row:hover td{background:var(--soft)}
 .pos{color:var(--ok)}.neg{color:var(--red)}
 .x{background:none;border:0;color:var(--grey);font-size:20px;cursor:pointer;min-width:44px;min-height:44px}
 .x:hover{color:var(--red)}
-.alert{border-left:6px solid var(--red);padding:10px 14px;background:var(--soft);margin:16px 0}
+.alert{border-left:6px solid var(--red);padding:10px 14px;background:var(--soft);margin:8px 0}
+.alert.pos{border-color:var(--ok)}
+.alert a{color:var(--ink)}
+.alerts{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 24px;margin-top:16px}
+.alerts h3{font-size:15px;margin:8px 0 4px}
+.flag{font-size:12px;font-weight:700;padding:1px 6px;margin-left:6px;white-space:nowrap;border-radius:2px}
+.flag.neg{background:var(--red);color:#fff}
+.flag.pos{background:var(--ok);color:#fff}
+.news{list-style:none;padding:0;margin:16px 0}
+.news li{display:grid;grid-template-columns:7em minmax(0,1fr);gap:4px 16px;padding:12px 0;border-bottom:1px solid var(--line)}
+.news a{color:var(--ink);font-weight:600;text-decoration:none}
+.news a:hover{text-decoration:underline}
+.news .meta{font-size:13px;color:var(--grey)}
+.tono{font-size:12px;font-weight:700;padding:1px 6px;border:1px solid currentColor;white-space:nowrap}
+.tono.positiva{color:var(--ok)}.tono.negativa{color:var(--red)}.tono.neutra{color:var(--grey)}
+@media(max-width:800px){.alerts{grid-template-columns:minmax(0,1fr)}.news li{grid-template-columns:minmax(0,1fr)}}
 .note{font-size:13px;color:var(--grey);margin-top:24px}
 @media(max-width:800px){.top,.pf{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.score.oportunidad_fuerte,.score.interesante{color:var(--red)}table{font-size:13px}th,td{padding:6px 4px}.hide{display:none}.nm{max-width:14ch}.bar{min-width:70px}.score,.rank{font-size:18px}}
@@ -100,6 +115,7 @@ tr.row:hover td{background:var(--soft)}
     <button role="tab" data-v="acc" aria-selected="true">Acciones y REITs</button>
     <button role="tab" data-v="etf" aria-selected="false">ETFs</button>
     <button role="tab" data-v="cartera" aria-selected="false">Mi cartera</button>
+    <button role="tab" data-v="noticias" aria-selected="false">Noticias</button>
   </nav>
 </div></header>
 
@@ -110,6 +126,7 @@ tr.row:hover td{background:var(--soft)}
       <label>Nota<select id="fe"><option value="">Todas</option><option value="oportunidad_fuerte">Oportunidad fuerte</option><option value="interesante">Interesante</option><option value="vigilar">Vigilar</option><option value="posible_trampa">Posible trampa</option></select></label>
       <label>Sector<select id="fs"><option value="">Todos</option></select></label>
       <label>Rentabilidad mín.<select id="fr"><option value="0">Cualquiera</option><option value="0.02">2 %</option><option value="0.03">3 %</option><option value="0.04">4 %</option><option value="0.05">5 %</option></select></label>
+      <label class="chk"><input type="checkbox" id="fc"> Solo regla Chowder</label>
       <label class="chk"><input type="checkbox" id="fd"> Ver descartados</label>
     </div>
     <div class="legend"><span><i style="background:var(--seg)"></i>Seguridad (máx. 50)</span><span><i style="background:var(--red)"></i>Precio (máx. 50)</span><span>Pulsa una fila para ver el detalle</span></div>
@@ -130,7 +147,7 @@ tr.row:hover td{background:var(--soft)}
       <label class="btn ghost" style="color:var(--ink);display:inline-flex;align-items:center">Importar<input type="file" id="imp" accept=".json" hidden></label>
     </form>
     <p class="sub" id="cmsg"></p>
-    <div id="alerts"></div>
+    <div class="alerts"><div><h3>Alertas positivas</h3><div id="alPos"></div></div><div><h3>Alertas negativas</h3><div id="alNeg"></div></div></div>
     <div class="scroll" style="margin-top:16px"><table>
       <thead><tr><th>Valor</th><th class="n hide">Acciones</th><th class="n hide">Coste</th><th class="n">Valor</th><th class="n">+/-</th><th class="n">Div./año</th><th class="n hide">Rent. s/coste</th><th>Estado</th><th></th></tr></thead>
       <tbody id="pb"></tbody>
@@ -140,6 +157,15 @@ tr.row:hover td{background:var(--soft)}
       <div><h2>Dividendos por mes</h2><div class="months" id="mo"></div><div class="mlab" id="ml"></div></div>
       <div><h2>Peso por sector</h2><div id="sec"></div></div>
     </div>
+  </section>
+  <section id="vNoticias" hidden>
+    <div class="filters">
+      <label>Tono<select id="nt"><option value="">Todas</option><option value="positiva">Positivas</option><option value="negativa">Negativas</option><option value="neutra">Neutras</option></select></label>
+      <label>Valores<select id="na"><option value="cartera">Mi cartera</option><option value="op">Mi cartera y oportunidades</option><option value="todo">Todos</option></select></label>
+    </div>
+    <p class="sub" id="nupd"></p>
+    <ul class="news" id="nl"></ul>
+    <p class="note">El tono se decide por palabras clave del titular (subida o recorte del dividendo, previsiones, rebajas de rating, demandas…). Es orientativo: lee la noticia antes de decidir.</p>
   </section>
   <p class="note">Herramienta de filtrado, no recomendación de inversión. Datos de Yahoo Finance, actualizados una vez al día tras el cierre de Wall Street.</p>
 </div></main>
@@ -152,13 +178,18 @@ const pct=(x,d=1)=>x==null?'–':(x*100).toLocaleString('es-ES',{minimumFraction
 const usd=x=>x==null?'–':x.toLocaleString('es-ES',{style:'currency',currency:'USD',minimumFractionDigits:Math.abs(x)<100?2:0,maximumFractionDigits:Math.abs(x)<100?2:0});
 const num=(x,d=2)=>x==null?'–':x.toLocaleString('es-ES',{maximumFractionDigits:d});
 const TAG={oportunidad_fuerte:'Oportunidad fuerte',interesante:'Interesante',vigilar:'Vigilar',posible_trampa:'Posible trampa'};
-const NOMBRES={payout:'Payout',cobertura_caja:'Cobertura con caja',deuda:'Deuda',historial:'Historial',crecimiento:'Crecimiento',rentabilidad_relativa:'Rentabilidad vs media',per_relativo:'PER vs histórico',caida_maximo:'Caída desde máximo',comision:'Comisión',historial_fondo:'Años del fondo',tamano:'Tamaño'};
+const NOMBRES={payout:'Payout',cobertura_caja:'Cobertura con caja',deuda:'Deuda',historial:'Historial',crecimiento:'Crecimiento',rentabilidad_relativa:'Rentabilidad vs media',per_relativo:'PER vs histórico',caida_maximo:'Caída desde máximo',comision:'Comisión',historial_fondo:'Años del fondo',tamano:'Tamaño',tendencia_beneficio:'Beneficio cayendo (3 años)'};
+const AVISO={cuchillo:'Caída >40 %: revisar',beneficio_cayendo:'Beneficio cayendo'};
+let news=null;
+const flags=v=>(v.avisos||[]).map(a=>`<span class="flag neg">${AVISO[a]||esc(a)}</span>`).join('')+(v.chowder?'<span class="flag pos">Chowder</span>':'');
 const MESES=['E','F','M','A','M','J','J','A','S','O','N','D'];
 const KEY='labolsa-cartera';
 let data={valores:[]},view='acc',open=null,cartera=[];
 const store={get(){try{return JSON.parse(localStorage.getItem(KEY))}catch(e){return null}},set(v){try{localStorage.setItem(KEY,JSON.stringify(v))}catch(e){}}};
 const byT=t=>data.valores.find(v=>v.ticker===t)||data.valores.find(v=>v.ticker.split('.')[0]===t);
 const mia=t=>cartera.some(c=>c.t===t||c.t===t.split('.')[0]);
+const tick=t=>{const c=cartera.find(c=>c.t===t||c.t===t.split('.')[0]);return c?c.t:t};
+const safe=u=>/^https?:\/\//i.test(u||'')?u:'#';
 
 function kpis(){
   const u=data.valores.filter(v=>v.en_universo);
@@ -168,39 +199,47 @@ function kpis(){
 }
 
 function ranking(){
-  const q=$('fq').value.trim().toLowerCase(),e=$('fe').value,s=$('fs').value,r=+$('fr').value,d=$('fd').checked;
+  const q=$('fq').value.trim().toLowerCase(),e=$('fe').value,s=$('fs').value,r=+$('fr').value,d=$('fd').checked,ch=$('fc').checked;
   const orden=v=>(v.en_universo?2000:0)+(v.etiqueta==='posible_trampa'?0:1000)+v.total;
-  const rows=data.valores.slice().sort((a,b)=>orden(b)-orden(a)).filter(v=>(view==='etf')===(v.tipo==='etf')&&(d||v.en_universo||mia(v.ticker))&&(!e||v.etiqueta===e)&&(!s||v.sector===s)&&((v.metricas.rentabilidad||0)>=r)&&(!q||v.ticker.toLowerCase().includes(q)||v.nombre.toLowerCase().includes(q)));
+  const rows=data.valores.slice().sort((a,b)=>orden(b)-orden(a)).filter(v=>(view==='etf')===(v.tipo==='etf')&&(d||v.en_universo||mia(v.ticker))&&(!e||v.etiqueta===e)&&(!s||v.sector===s)&&((v.metricas.rentabilidad||0)>=r)&&(!ch||v.chowder)&&(!q||v.ticker.toLowerCase().includes(q)||v.nombre.toLowerCase().includes(q)));
   $('none').hidden=rows.length>0;
   $('tb').innerHTML=rows.map((v,k)=>{
     const m=v.metricas,rel=m.rentabilidad&&m.rentabilidad_media_5a?m.rentabilidad/m.rentabilidad_media_5a-1:null;
     let h=`<tr class="row" data-t="${esc(v.ticker)}"><td class="rank">${k+1}</td><td><span class="tk">${esc(v.ticker)}</span>${mia(v.ticker)?' <span class="mine">en tu cartera</span>':''}<span class="nm">${esc(v.nombre)}</span></td>
     <td><div class="bar" title="Seguridad ${v.seguridad} + precio ${v.precio}"><i class="s" style="width:${v.seguridad}%"></i><i class="p" style="width:${v.precio}%"></i></div></td>
     <td class="n score ${esc(v.etiqueta)}">${v.total}</td><td class="n">${pct(m.rentabilidad)}</td><td class="n hide ${rel>0?'pos':''}">${rel==null?'–':(rel>0?'+':'')+pct(rel,0)}</td><td class="n hide">${m.anios_subiendo??'–'}</td>
-    <td class="hide">${v.en_universo?`<span class="tag ${esc(v.etiqueta)}">${TAG[v.etiqueta]}</span>`:`<span class="nm">Fuera: ${esc(v.descartado_por)}</span>`}</td></tr>`;
+    <td class="hide">${v.en_universo?`<span class="tag ${esc(v.etiqueta)}">${TAG[v.etiqueta]}</span>${flags(v)}`:`<span class="nm">Fuera: ${esc(v.descartado_por)}</span>`}</td></tr>`;
     if(open===v.ticker)h+=`<tr class="det"><td colspan="8">${detalle(v)}</td></tr>`;
     return h}).join('');
 }
 
 function detalle(v){
   const m=v.metricas,p=Object.entries(v.detalle).map(([k,x])=>`<div><dt>${NOMBRES[k]||esc(k)}</dt><dd>${x==null?'sin dato':x+' pts'}</dd></div>`).join('');
-  const dato=[['Cotización',usd(v.cotizacion)],['Dividendo 12 meses',m.dividendo_12m?'$'+num(m.dividendo_12m):'–'],['Rentabilidad media 5 años',pct(m.rentabilidad_media_5a)],['Crecimiento dividendo 5a',pct(m.crecimiento_5a)],['Payout',pct(m.payout,0)],['Cobertura con caja',pct(m.cobertura_caja,0)],['Deuda neta / EBITDA',num(m.deuda_ebitda,1)],['PER / mediana',m.per?num(m.per,1)+' / '+num(m.per_mediano_5a,1):'–'],['Caída desde máximo 52s',pct(m.caida_maximo,0)]].filter(x=>x[1]!=='–').map(([a,b])=>`<div><dt>${a}</dt><dd>${b}</dd></div>`).join('');
-  return `<dl>${dato}</dl><h2 style="font-size:16px;margin:12px 0 6px">Puntos: seguridad ${v.seguridad}, precio ${v.precio}</h2><dl>${p}</dl>${v.faltan.length?`<p class="sub">Faltan datos para: ${v.faltan.map(k=>NOMBRES[k]||esc(k)).join(', ')} (puntúan 0).</p>`:''}`;
+  const dato=[['Cotización',usd(v.cotizacion)],['Dividendo 12 meses',m.dividendo_12m?'$'+num(m.dividendo_12m):'–'],['Rentabilidad media 5 años',pct(m.rentabilidad_media_5a)],['Crecimiento dividendo 5a',pct(m.crecimiento_5a)],['Payout',pct(m.payout,0)],['Cobertura con caja',pct(m.cobertura_caja,0)],['Deuda neta / EBITDA',num(m.deuda_ebitda,1)],['PER / mediana',m.per?num(m.per,1)+' / '+num(m.per_mediano_5a,1):'–'],['Caída desde máximo 52s',pct(m.caida_maximo,0)],['Beneficio por acción vs hace 3 años',m.tendencia_bpa==null?'–':(m.tendencia_bpa>0?'+':'')+pct(m.tendencia_bpa,0)],['Regla Chowder (rent. + crec.)',m.rentabilidad!=null&&m.crecimiento_5a!=null?pct(m.rentabilidad+m.crecimiento_5a)+(v.chowder?' ✓':''):'–']].filter(x=>x[1]!=='–').map(([a,b])=>`<div><dt>${a}</dt><dd>${b}</dd></div>`).join('');
+  return `<dl>${dato}</dl>${(v.avisos||[]).length?`<p>${flags({avisos:v.avisos})}</p>`:''}<h2 style="font-size:16px;margin:12px 0 6px">Puntos: seguridad ${v.seguridad}, precio ${v.precio}</h2><dl>${p}</dl>${v.faltan.length?`<p class="sub">Faltan datos para: ${v.faltan.map(k=>NOMBRES[k]||esc(k)).join(', ')} (puntúan 0).</p>`:''}`;
 }
 
 function carteraView(){
-  let coste=0,valor=0,div=0;const mes=Array(12).fill(0),sec={},al=[];
+  let coste=0,valor=0,div=0;const mes=Array(12).fill(0),sec={},al=[],pos=[],neg=[],vals=[];
   $('pnone').hidden=cartera.length>0;
   $('pb').innerHTML=cartera.map((c,i)=>{
     const v=byT(c.t),px=v?.cotizacion,va=px!=null?px*c.n:null,co=c.p*c.n,dv=v?(v.metricas.dividendo_12m||0)*c.n:null;
     coste+=co;if(va!=null){valor+=va;const sk=v.sector||'Otros';sec[sk]=(sec[sk]||0)+va}
     if(dv){div+=dv;const ms=v.metricas.meses_pago||[];ms.forEach(x=>mes[x-1]+=dv/ms.length)}
-    if(v&&(v.etiqueta==='oportunidad_fuerte'||v.etiqueta==='interesante')&&v.en_universo)al.push(v);
+    if(v&&va!=null)vals.push([c.t,va]);
+    if(v&&v.en_universo&&(v.etiqueta==='oportunidad_fuerte'||v.etiqueta==='interesante'))pos.push(`<b>${esc(c.t)}</b> en zona de compra: ${TAG[v.etiqueta].toLowerCase()} con ${v.total} puntos y rentabilidad del ${pct(v.metricas.rentabilidad)}.`);
+    if(v&&v.en_universo&&v.etiqueta==='posible_trampa')neg.push(`<b>${esc(c.t)}</b> es posible trampa de dividendo: seguridad ${v.seguridad} de 50.`);
+    if(v&&(v.avisos||[]).includes('cuchillo'))neg.push(`<b>${esc(c.t)}</b> ha caído más de un 40 % desde su máximo: revisa por qué.`);
+    if(v&&(v.avisos||[]).includes('beneficio_cayendo'))neg.push(`<b>${esc(c.t)}</b> tiene el beneficio por acción a la baja (${pct(v.metricas.tendencia_bpa,0)} en 3 años).`);
+    if(news)news.filter(n=>tick(n.ticker)===c.t&&n.tono!=='neutra'&&Date.now()-new Date(n.fecha)<7*864e5).forEach(n=>(n.tono==='positiva'?pos:neg).push(`<b>${esc(c.t)}</b> · noticia: <a href="${esc(safe(n.url))}" target="_blank" rel="noopener">${esc(n.titulo)}</a> <span class="meta">(${esc(n.motivos.join(', '))})</span>`));
     const g=va!=null?va/co-1:null;
     return `<tr><td><span class="tk">${esc(c.t)}</span><span class="nm">${v?esc(v.nombre):'Sin datos en el ranking'}</span></td><td class="n hide">${num(c.n,4)}</td><td class="n hide">${usd(co)}</td><td class="n">${usd(va)}</td><td class="n ${g>0?'pos':g<0?'neg':''}">${g==null?'–':(g>0?'+':'')+pct(g)}</td><td class="n">${usd(dv)}</td><td class="n hide">${dv?pct(dv/co):'–'}</td><td>${!v?'':v.en_universo?`<span class="tag ${esc(v.etiqueta)}">${TAG[v.etiqueta]}</span>`:`<span class="nm" title="${esc(v.descartado_por)}">Fuera del ranking: ${esc(v.descartado_por)}</span>`}</td><td><button class="x" data-i="${i}" aria-label="Quitar ${esc(c.t)}">×</button></td></tr>`}).join('')
     +(cartera.length?`<tr><td><b>Total</b></td><td class="hide"></td><td class="n hide"><b>${usd(coste)}</b></td><td class="n"><b>${usd(valor)}</b></td><td class="n ${valor>=coste?'pos':'neg'}"><b>${coste?(valor>=coste?'+':'')+pct(valor/coste-1):'–'}</b></td><td class="n"><b>${usd(div)}</b></td><td class="n hide"><b>${coste?pct(div/coste):'–'}</b></td><td colspan="2"></td></tr>`:'');
   $('cmsg').textContent=cartera.length?`Cobrarás unos ${usd(div)} al año (${usd(div/12)} al mes de media). Rentabilidad por dividendo de la cartera: ${valor?pct(div/valor):'–'}.`:'';
-  $('alerts').innerHTML=al.map(v=>`<div class="alert"><b>${esc(v.ticker)}</b> está en zona de compra: ${TAG[v.etiqueta].toLowerCase()} con ${v.total} puntos y rentabilidad del ${pct(v.metricas.rentabilidad)}.</div>`).join('');
+  Object.entries(sec).forEach(([k,x])=>{if(valor&&x/valor>.25)neg.push(`Concentración: <b>${esc(k)}</b> pesa un ${pct(x/valor,0)} de la cartera (máximo recomendado 25 %).`)});
+  vals.forEach(([t,x])=>{if(valor&&x/valor>.10)neg.push(`Concentración: <b>${esc(t)}</b> pesa un ${pct(x/valor,0)} de la cartera (máximo recomendado 10 %).`)});
+  $('alPos').innerHTML=pos.length?pos.map(x=>`<div class="alert pos">${x}</div>`).join(''):'<p class="sub">Nada por ahora.</p>';
+  $('alNeg').innerHTML=neg.length?neg.map(x=>`<div class="alert">${x}</div>`).join(''):'<p class="sub">Nada por ahora.</p>';
   const mx=Math.max(...mes,1),top=mes.indexOf(Math.max(...mes));
   $('mo').innerHTML=mes.map((x,i)=>`<div class="${i===top&&x>0?'hi':''}" style="height:${x/mx*100}%" title="${usd(x)}"></div>`).join('');
   $('ml').innerHTML=MESES.map(x=>`<span>${x}</span>`).join('');
@@ -208,10 +247,18 @@ function carteraView(){
   $('sec').innerHTML=se.length?se.map(([k,x])=>`<div class="hbar"><span>${esc(k)}</span><b style="width:${x/valor*100}%"></b><span>${pct(x/valor,0)}</span></div>`).join(''):'<p class="sub">Aparecerá al añadir activos.</p>';
 }
 
-function setView(v){view=v;document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-selected',b.dataset.v===v));$('vRanking').hidden=v==='cartera';$('vCartera').hidden=v!=='cartera';v==='cartera'?carteraView():ranking();if(location.hash!=='#'+v)history.replaceState(null,'','#'+v)}
+function noticiasView(){
+  if(!news){$('nl').innerHTML='';$('nupd').textContent='Las noticias aparecerán tras la próxima actualización diaria.';return}
+  const t=$('nt').value,a=$('na').value,ops=new Set(data.valores.filter(v=>v.en_universo&&(v.etiqueta==='oportunidad_fuerte'||v.etiqueta==='interesante')).map(v=>v.ticker));
+  const L=news.filter(n=>(!t||n.tono===t)&&(a==='todo'||mia(n.ticker)||(a==='op'&&ops.has(n.ticker))));
+  const f=new Date(news.actualizado);$('nupd').textContent=`${L.length} noticias de los últimos 14 días. Actualizado el ${f.toLocaleDateString('es-ES',{day:'numeric',month:'long'})}.`;
+  $('nl').innerHTML=L.length?L.slice(0,200).map(n=>`<li><div class="meta">${new Date(n.fecha).toLocaleDateString('es-ES',{day:'numeric',month:'short'})}<br><span class="tk">${esc(tick(n.ticker))}</span></div><div><span class="tono ${esc(n.tono)}">${n.tono[0].toUpperCase()+n.tono.slice(1)}</span> <a href="${esc(safe(n.url))}" target="_blank" rel="noopener">${esc(n.titulo)}</a><div class="meta">${esc(n.fuente||'')}${n.motivos.length?' · '+esc(n.motivos.join(', ')):''}</div></div></li>`).join(''):'<li class="empty">No hay noticias con estos filtros.</li>';
+}
+function setView(v){view=v;document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-selected',b.dataset.v===v));$('vRanking').hidden=v==='cartera'||v==='noticias';$('vCartera').hidden=v!=='cartera';$('vNoticias').hidden=v!=='noticias';v==='cartera'?carteraView():v==='noticias'?noticiasView():ranking();if(location.hash!=='#'+v)history.replaceState(null,'','#'+v)}
 
 document.querySelector('nav').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setView(b.dataset.v)});
-['fq','fe','fs','fr','fd'].forEach(id=>$(id).addEventListener('input',ranking));
+['fq','fe','fs','fr','fd','fc'].forEach(id=>$(id).addEventListener('input',ranking));
+['nt','na'].forEach(id=>$(id).addEventListener('input',noticiasView));
 $('tb').addEventListener('click',e=>{const r=e.target.closest('tr.row');if(!r)return;open=open===r.dataset.t?null:r.dataset.t;ranking()});
 $('addf').addEventListener('submit',e=>{e.preventDefault();const t=$('at').value.trim().toUpperCase(),n=+$('an').value,p=+$('ap').value;if(!t||!(n>0))return;const ex=cartera.find(c=>c.t===t);if(ex){const tot=ex.n+n;ex.p=(ex.p*ex.n+p*n)/tot;ex.n=tot}else cartera.push({t,n,p});store.set(cartera);e.target.reset();carteraView()});
 $('pb').addEventListener('click',e=>{const b=e.target.closest('.x');if(!b)return;cartera.splice(+b.dataset.i,1);store.set(cartera);carteraView()});
@@ -223,7 +270,8 @@ fetch('datos/ranking.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.json()).t
   const f=new Date(d.actualizado);$('upd').textContent=`Actualizado el ${f.toLocaleDateString('es-ES',{day:'numeric',month:'long'})} a las ${f.toLocaleTimeString('es-ES',{hour:'2-digit',minute:'2-digit'})}. Nota de 0 a 100: mitad seguridad del dividendo, mitad precio frente a su propia historia.`;
   [...new Set(d.valores.map(v=>v.sector).filter(Boolean))].sort().forEach(s=>{const o=document.createElement('option');o.value=s;o.textContent=s;$('fs').append(o)});
   cartera=store.get()||(d.ejemplo?[['EJA',40,.95],['EJR',25,1.12],['EJP',60,.9],['ETFC',12,.85]].map(([t,n,k])=>({t,n,p:Math.round((byT(t)?.cotizacion||100)*k*100)/100})):[]);
-  kpis();const h=location.hash.slice(1);setView(['acc','etf','cartera'].includes(h)?h:'acc');
+  kpis();const h=location.hash.slice(1);setView(['acc','etf','cartera','noticias'].includes(h)?h:'acc');
+  fetch('datos/noticias.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(n=>{if(!n)return;news=n.noticias;news.actualizado=n.actualizado;if(view==='cartera')carteraView();if(view==='noticias')noticiasView()}).catch(()=>{});
 }).catch(()=>{$('upd').textContent='No se pudieron cargar los datos del ranking.'});
 }
 </script>
