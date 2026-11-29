@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T01:41+00:00",
+ "actualizado": "2026-11-29T01:47+00:00",
  "valores": [
   {
    "ticker": "INTU",
@@ -349,6 +349,50 @@
     "deuda": 10,
     "rentabilidad_relativa": 18,
     "per_relativo": 10,
+    "caida_maximo": 7
+   },
+   "faltan": []
+  },
+  {
+   "ticker": "EIX",
+   "nombre": "Edison International",
+   "tipo": "accion",
+   "sector": "Utilities",
+   "cotizacion": 63.53,
+   "metricas": {
+    "rentabilidad": 0.0553,
+    "rentabilidad_media_5a": 0.0465,
+    "anios_subiendo": 20,
+    "crecimiento_5a": 0.0515,
+    "caida_maximo": 0.2216,
+    "dividendo_12m": 3.512,
+    "meses_pago": [
+     1,
+     4,
+     7,
+     10
+    ],
+    "payout": 0.309,
+    "per": 5.5004,
+    "per_mediano_5a": 23.554,
+    "cobertura_caja": 0.2376,
+    "deuda_ebitda": 3.7361,
+    "payout_3a": 0.7766
+   },
+   "en_universo": true,
+   "descartado_por": null,
+   "seguridad": 45,
+   "precio": 40,
+   "total": 85,
+   "etiqueta": "oportunidad_fuerte",
+   "detalle": {
+    "payout": 10,
+    "cobertura_caja": 15,
+    "historial": 7,
+    "crecimiento": 3,
+    "deuda": 10,
+    "rentabilidad_relativa": 18,
+    "per_relativo": 15,
     "caida_maximo": 7
    },
    "faltan": []
@@ -1060,52 +1104,6 @@
    "faltan": []
   },
   {
-   "ticker": "EIX",
-   "nombre": "Edison International",
-   "tipo": "accion",
-   "sector": "Utilities",
-   "cotizacion": 63.53,
-   "metricas": {
-    "rentabilidad": 0.0553,
-    "rentabilidad_media_5a": 0.0465,
-    "anios_subiendo": 20,
-    "crecimiento_5a": 0.0515,
-    "caida_maximo": 0.2216,
-    "dividendo_12m": 3.512,
-    "meses_pago": [
-     1,
-     4,
-     7,
-     10
-    ],
-    "payout": 0.309,
-    "per": 5.5004,
-    "per_mediano_5a": 23.554,
-    "cobertura_caja": null,
-    "deuda_ebitda": 3.7361,
-    "payout_3a": 0.7766
-   },
-   "en_universo": true,
-   "descartado_por": null,
-   "seguridad": 30,
-   "precio": 40,
-   "total": 70,
-   "etiqueta": "interesante",
-   "detalle": {
-    "payout": 10,
-    "cobertura_caja": null,
-    "historial": 7,
-    "crecimiento": 3,
-    "deuda": 10,
-    "rentabilidad_relativa": 18,
-    "per_relativo": 15,
-    "caida_maximo": 7
-   },
-   "faltan": [
-    "cobertura_caja"
-   ]
-  },
-  {
    "ticker": "WSO",
    "nombre": "Watsco, Inc.",
    "tipo": "accion",
@@ -1194,6 +1192,50 @@
    "faltan": []
   },
   {
+   "ticker": "ES",
+   "nombre": "Eversource Energy",
+   "tipo": "accion",
+   "sector": "Utilities",
+   "cotizacion": 73.02,
+   "metricas": {
+    "rentabilidad": 0.0427,
+    "rentabilidad_media_5a": 0.0401,
+    "anios_subiendo": 26,
+    "crecimiento_5a": 0.058,
+    "caida_maximo": 0.0464,
+    "dividendo_12m": 3.117,
+    "meses_pago": [
+     3,
+     5,
+     9,
+     12
+    ],
+    "payout": 0.6503,
+    "per": 16.0132,
+    "per_mediano_5a": 20.7012,
+    "cobertura_caja": 0.2676,
+    "deuda_ebitda": 5.4628,
+    "payout_3a": 0.9467
+   },
+   "en_universo": true,
+   "descartado_por": null,
+   "seguridad": 40,
+   "precio": 25,
+   "total": 65,
+   "etiqueta": "interesante",
+   "detalle": {
+    "payout": 6,
+    "cobertura_caja": 15,
+    "historial": 10,
+    "crecimiento": 3,
+    "deuda": 6,
+    "rentabilidad_relativa": 10,
+    "per_relativo": 15,
+    "caida_maximo": 0
+   },
+   "faltan": []
+  },
+  {
    "ticker": "NNN",
    "nombre": "NNN REIT, Inc.",
    "tipo": "reit",
@@ -1234,6 +1276,50 @@
     "rentabilidad_relativa": 18,
     "per_relativo": 5,
     "caida_maximo": 7
+   },
+   "faltan": []
+  },
+  {
+   "ticker": "ATO",
+   "nombre": "Atmos Energy Corporation",
+   "tipo": "accion",
+   "sector": "Utilities",
+   "cotizacion": 173.16,
+   "metricas": {
+    "rentabilidad": 0.0236,
+    "rentabilidad_media_5a": 0.0235,
+    "anios_subiendo": 36,
+    "crecimiento_5a": 0.0897,
+    "caida_maximo": 0.1005,
+    "dividendo_12m": 4.09,
+    "meses_pago": [
+     2,
+     5,
+     8,
+     11
+    ],
+    "payout": 0.4607,
+    "per": 20.3958,
+    "per_mediano_5a": 19.3677,
+    "cobertura_caja": 0.3165,
+    "deuda_ebitda": 3.8497,
+    "payout_3a": 0.4652
+   },
+   "en_universo": true,
+   "descartado_por": null,
+   "seguridad": 50,
+   "precio": 13,
+   "total": 63,
+   "etiqueta": "interesante",
+   "detalle": {
+    "payout": 10,
+    "cobertura_caja": 15,
+    "historial": 10,
+    "crecimiento": 5,
+    "deuda": 10,
+    "rentabilidad_relativa": 10,
+    "per_relativo": 0,
+    "caida_maximo": 3
    },
    "faltan": []
   },
@@ -1460,6 +1546,50 @@
     "deuda",
     "per_relativo"
    ]
+  },
+  {
+   "ticker": "UGI",
+   "nombre": "UGI Corporation",
+   "tipo": "accion",
+   "sector": "Utilities",
+   "cotizacion": 34.44,
+   "metricas": {
+    "rentabilidad": 0.0436,
+    "rentabilidad_media_5a": 0.0467,
+    "anios_subiendo": 38,
+    "crecimiento_5a": 0.0267,
+    "caida_maximo": 0.1669,
+    "dividendo_12m": 1.5,
+    "meses_pago": [
+     3,
+     6,
+     9,
+     12
+    ],
+    "payout": 0.4639,
+    "per": 11.0385,
+    "per_mediano_5a": 11.4327,
+    "cobertura_caja": 0.2828,
+    "deuda_ebitda": 3.7158,
+    "payout_3a": 0.707
+   },
+   "en_universo": true,
+   "descartado_por": null,
+   "seguridad": 46,
+   "precio": 16,
+   "total": 62,
+   "etiqueta": "interesante",
+   "detalle": {
+    "payout": 10,
+    "cobertura_caja": 15,
+    "historial": 10,
+    "crecimiento": 1,
+    "deuda": 10,
+    "rentabilidad_relativa": 4,
+    "per_relativo": 5,
+    "caida_maximo": 7
+   },
+   "faltan": []
   },
   {
    "ticker": "REXR",
@@ -1764,6 +1894,50 @@
     "crecimiento": 5,
     "deuda": 10,
     "rentabilidad_relativa": 10,
+    "per_relativo": 0,
+    "caida_maximo": 3
+   },
+   "faltan": []
+  },
+  {
+   "ticker": "NEE",
+   "nombre": "NextEra Energy, Inc.",
+   "tipo": "accion",
+   "sector": "Utilities",
+   "cotizacion": 84.95,
+   "metricas": {
+    "rentabilidad": 0.0293,
+    "rentabilidad_media_5a": 0.0259,
+    "anios_subiendo": 30,
+    "crecimiento_5a": 0.1013,
+    "caida_maximo": 0.1397,
+    "dividendo_12m": 2.492,
+    "meses_pago": [
+     2,
+     6,
+     8,
+     11
+    ],
+    "payout": 0.6847,
+    "per": 25.8889,
+    "per_mediano_5a": 22.8694,
+    "cobertura_caja": 0.3748,
+    "deuda_ebitda": 5.7849,
+    "payout_3a": 0.6039
+   },
+   "en_universo": true,
+   "descartado_por": null,
+   "seguridad": 39,
+   "precio": 21,
+   "total": 60,
+   "etiqueta": "interesante",
+   "detalle": {
+    "payout": 6,
+    "cobertura_caja": 15,
+    "historial": 10,
+    "crecimiento": 5,
+    "deuda": 3,
+    "rentabilidad_relativa": 18,
     "per_relativo": 0,
     "caida_maximo": 3
    },
@@ -2165,6 +2339,50 @@
     "rentabilidad_relativa": 0,
     "per_relativo": 0,
     "caida_maximo": 7
+   },
+   "faltan": []
+  },
+  {
+   "ticker": "AWK",
+   "nombre": "American Water Works Company, Inc.",
+   "tipo": "accion",
+   "sector": "Utilities",
+   "cotizacion": 153.76,
+   "metricas": {
+    "rentabilidad": 0.0228,
+    "rentabilidad_media_5a": 0.0208,
+    "anios_subiendo": 17,
+    "crecimiento_5a": 0.0861,
+    "caida_maximo": 0.0019,
+    "dividendo_12m": 3.513,
+    "meses_pago": [
+     2,
+     5,
+     8,
+     11
+    ],
+    "payout": 0.5698,
+    "per": 27.0228,
+    "per_mediano_5a": 25.0166,
+    "cobertura_caja": 0.3074,
+    "deuda_ebitda": 5.3722,
+    "payout_3a": 0.5633
+   },
+   "en_universo": true,
+   "descartado_por": null,
+   "seguridad": 43,
+   "precio": 10,
+   "total": 53,
+   "etiqueta": "vigilar",
+   "detalle": {
+    "payout": 10,
+    "cobertura_caja": 15,
+    "historial": 7,
+    "crecimiento": 5,
+    "deuda": 6,
+    "rentabilidad_relativa": 10,
+    "per_relativo": 0,
+    "caida_maximo": 0
    },
    "faltan": []
   },
@@ -2706,52 +2924,6 @@
    "faltan": []
   },
   {
-   "ticker": "ES",
-   "nombre": "Eversource Energy",
-   "tipo": "accion",
-   "sector": "Utilities",
-   "cotizacion": 73.02,
-   "metricas": {
-    "rentabilidad": 0.0427,
-    "rentabilidad_media_5a": 0.0401,
-    "anios_subiendo": 26,
-    "crecimiento_5a": 0.058,
-    "caida_maximo": 0.0464,
-    "dividendo_12m": 3.117,
-    "meses_pago": [
-     3,
-     5,
-     9,
-     12
-    ],
-    "payout": 0.6503,
-    "per": 16.0132,
-    "per_mediano_5a": 20.7012,
-    "cobertura_caja": null,
-    "deuda_ebitda": 5.4628,
-    "payout_3a": 0.9467
-   },
-   "en_universo": true,
-   "descartado_por": null,
-   "seguridad": 25,
-   "precio": 25,
-   "total": 50,
-   "etiqueta": "posible_trampa",
-   "detalle": {
-    "payout": 6,
-    "cobertura_caja": null,
-    "historial": 10,
-    "crecimiento": 3,
-    "deuda": 6,
-    "rentabilidad_relativa": 10,
-    "per_relativo": 15,
-    "caida_maximo": 0
-   },
-   "faltan": [
-    "cobertura_caja"
-   ]
-  },
-  {
    "ticker": "FITB",
    "nombre": "Fifth Third Bancorp",
    "tipo": "accion",
@@ -2879,6 +3051,50 @@
     "deuda": 6,
     "rentabilidad_relativa": 18,
     "per_relativo": 10,
+    "caida_maximo": 3
+   },
+   "faltan": []
+  },
+  {
+   "ticker": "CMS",
+   "nombre": "CMS Energy Corporation",
+   "tipo": "accion",
+   "sector": "Utilities",
+   "cotizacion": 71.8,
+   "metricas": {
+    "rentabilidad": 0.0318,
+    "rentabilidad_media_5a": 0.0303,
+    "anios_subiendo": 18,
+    "crecimiento_5a": 0.0588,
+    "caida_maximo": 0.1065,
+    "dividendo_12m": 2.28,
+    "meses_pago": [
+     2,
+     5,
+     8,
+     11
+    ],
+    "payout": 0.6249,
+    "per": 20.7353,
+    "per_mediano_5a": 20.1248,
+    "cobertura_caja": 0.2966,
+    "deuda_ebitda": 5.4457,
+    "payout_3a": 0.6385
+   },
+   "en_universo": true,
+   "descartado_por": null,
+   "seguridad": 37,
+   "precio": 13,
+   "total": 50,
+   "etiqueta": "vigilar",
+   "detalle": {
+    "payout": 6,
+    "cobertura_caja": 15,
+    "historial": 7,
+    "crecimiento": 3,
+    "deuda": 6,
+    "rentabilidad_relativa": 10,
+    "per_relativo": 0,
     "caida_maximo": 3
    },
    "faltan": []
@@ -3158,52 +3374,6 @@
     "caida_maximo": 0
    },
    "faltan": []
-  },
-  {
-   "ticker": "ATO",
-   "nombre": "Atmos Energy Corporation",
-   "tipo": "accion",
-   "sector": "Utilities",
-   "cotizacion": 173.16,
-   "metricas": {
-    "rentabilidad": 0.0236,
-    "rentabilidad_media_5a": 0.0235,
-    "anios_subiendo": 36,
-    "crecimiento_5a": 0.0897,
-    "caida_maximo": 0.1005,
-    "dividendo_12m": 4.09,
-    "meses_pago": [
-     2,
-     5,
-     8,
-     11
-    ],
-    "payout": 0.4607,
-    "per": 20.3958,
-    "per_mediano_5a": 19.3677,
-    "cobertura_caja": null,
-    "deuda_ebitda": 3.8497,
-    "payout_3a": 0.4652
-   },
-   "en_universo": true,
-   "descartado_por": null,
-   "seguridad": 35,
-   "precio": 13,
-   "total": 48,
-   "etiqueta": "vigilar",
-   "detalle": {
-    "payout": 10,
-    "cobertura_caja": null,
-    "historial": 10,
-    "crecimiento": 5,
-    "deuda": 10,
-    "rentabilidad_relativa": 10,
-    "per_relativo": 0,
-    "caida_maximo": 3
-   },
-   "faltan": [
-    "cobertura_caja"
-   ]
   },
   {
    "ticker": "USB",
@@ -3513,50 +3683,6 @@
    "faltan": []
   },
   {
-   "ticker": "UGI",
-   "nombre": "UGI Corporation",
-   "tipo": "accion",
-   "sector": "Utilities",
-   "cotizacion": 34.44,
-   "metricas": {
-    "rentabilidad": 0.0436,
-    "rentabilidad_media_5a": 0.0467,
-    "anios_subiendo": 38,
-    "crecimiento_5a": 0.0267,
-    "caida_maximo": 0.1669,
-    "dividendo_12m": 1.5,
-    "meses_pago": [
-     3,
-     6,
-     9,
-     12
-    ],
-    "payout": 0.4639,
-    "per": 11.0385,
-    "per_mediano_5a": 11.4327,
-    "cobertura_caja": 1.1801,
-    "deuda_ebitda": 3.7158,
-    "payout_3a": 0.707
-   },
-   "en_universo": true,
-   "descartado_por": null,
-   "seguridad": 31,
-   "precio": 16,
-   "total": 47,
-   "etiqueta": "vigilar",
-   "detalle": {
-    "payout": 10,
-    "cobertura_caja": 0,
-    "historial": 10,
-    "crecimiento": 1,
-    "deuda": 10,
-    "rentabilidad_relativa": 4,
-    "per_relativo": 5,
-    "caida_maximo": 7
-   },
-   "faltan": []
-  },
-  {
    "ticker": "FDVV",
    "nombre": "Fidelity High Dividend ETF",
    "tipo": "etf",
@@ -3589,6 +3715,50 @@
     "crecimiento": 15,
     "rentabilidad_relativa": 0,
     "caida_maximo": 4
+   },
+   "faltan": []
+  },
+  {
+   "ticker": "ED",
+   "nombre": "Consolidated Edison, Inc.",
+   "tipo": "accion",
+   "sector": "Utilities",
+   "cotizacion": 120.18,
+   "metricas": {
+    "rentabilidad": 0.0296,
+    "rentabilidad_media_5a": 0.0337,
+    "anios_subiendo": 57,
+    "crecimiento_5a": 0.0213,
+    "caida_maximo": 0.0209,
+    "dividendo_12m": 3.552,
+    "meses_pago": [
+     2,
+     5,
+     8,
+     11
+    ],
+    "payout": 0.5764,
+    "per": 21.3085,
+    "per_mediano_5a": 17.3193,
+    "cobertura_caja": 0.2429,
+    "deuda_ebitda": 4.2671,
+    "payout_3a": 0.5386
+   },
+   "en_universo": true,
+   "descartado_por": null,
+   "seguridad": 46,
+   "precio": 0,
+   "total": 46,
+   "etiqueta": "vigilar",
+   "detalle": {
+    "payout": 10,
+    "cobertura_caja": 15,
+    "historial": 10,
+    "crecimiento": 1,
+    "deuda": 10,
+    "rentabilidad_relativa": 0,
+    "per_relativo": 0,
+    "caida_maximo": 0
    },
    "faltan": []
   },
@@ -3721,50 +3891,6 @@
     "rentabilidad_relativa": 4,
     "per_relativo": 0,
     "caida_maximo": 0
-   },
-   "faltan": []
-  },
-  {
-   "ticker": "NEE",
-   "nombre": "NextEra Energy, Inc.",
-   "tipo": "accion",
-   "sector": "Utilities",
-   "cotizacion": 84.95,
-   "metricas": {
-    "rentabilidad": 0.0293,
-    "rentabilidad_media_5a": 0.0259,
-    "anios_subiendo": 30,
-    "crecimiento_5a": 0.1013,
-    "caida_maximo": 0.1397,
-    "dividendo_12m": 2.492,
-    "meses_pago": [
-     2,
-     6,
-     8,
-     11
-    ],
-    "payout": 0.6847,
-    "per": 25.8889,
-    "per_mediano_5a": 22.8694,
-    "cobertura_caja": 1.4575,
-    "deuda_ebitda": 5.7849,
-    "payout_3a": 0.6039
-   },
-   "en_universo": true,
-   "descartado_por": null,
-   "seguridad": 24,
-   "precio": 21,
-   "total": 45,
-   "etiqueta": "posible_trampa",
-   "detalle": {
-    "payout": 6,
-    "cobertura_caja": 0,
-    "historial": 10,
-    "crecimiento": 5,
-    "deuda": 3,
-    "rentabilidad_relativa": 18,
-    "per_relativo": 0,
-    "caida_maximo": 3
    },
    "faltan": []
   },
@@ -4343,6 +4469,94 @@
    "faltan": []
   },
   {
+   "ticker": "WEC",
+   "nombre": "WEC Energy Group, Inc.",
+   "tipo": "accion",
+   "sector": "Utilities",
+   "cotizacion": 119.08,
+   "metricas": {
+    "rentabilidad": 0.032,
+    "rentabilidad_media_5a": 0.033,
+    "anios_subiendo": 22,
+    "crecimiento_5a": 0.0712,
+    "caida_maximo": 0.0089,
+    "dividendo_12m": 3.812,
+    "meses_pago": [
+     2,
+     5,
+     8,
+     11
+    ],
+    "payout": 0.737,
+    "per": 24.7568,
+    "per_mediano_5a": 20.5076,
+    "cobertura_caja": 0.3396,
+    "deuda_ebitda": 5.4149,
+    "payout_3a": 0.7225
+   },
+   "en_universo": true,
+   "descartado_por": null,
+   "seguridad": 39,
+   "precio": 4,
+   "total": 43,
+   "etiqueta": "vigilar",
+   "detalle": {
+    "payout": 6,
+    "cobertura_caja": 15,
+    "historial": 7,
+    "crecimiento": 5,
+    "deuda": 6,
+    "rentabilidad_relativa": 4,
+    "per_relativo": 0,
+    "caida_maximo": 0
+   },
+   "faltan": []
+  },
+  {
+   "ticker": "XEL",
+   "nombre": "Xcel Energy Inc.",
+   "tipo": "accion",
+   "sector": "Utilities",
+   "cotizacion": 81.47,
+   "metricas": {
+    "rentabilidad": 0.0288,
+    "rentabilidad_media_5a": 0.0309,
+    "anios_subiendo": 22,
+    "crecimiento_5a": 0.1046,
+    "caida_maximo": 0.0328,
+    "dividendo_12m": 2.349,
+    "meses_pago": [
+     3,
+     6,
+     9,
+     12
+    ],
+    "payout": 0.6353,
+    "per": 23.8216,
+    "per_mediano_5a": 20.6122,
+    "cobertura_caja": 0.314,
+    "deuda_ebitda": 5.4226,
+    "payout_3a": 0.6196
+   },
+   "en_universo": true,
+   "descartado_por": null,
+   "seguridad": 39,
+   "precio": 4,
+   "total": 43,
+   "etiqueta": "vigilar",
+   "detalle": {
+    "payout": 6,
+    "cobertura_caja": 15,
+    "historial": 7,
+    "crecimiento": 5,
+    "deuda": 6,
+    "rentabilidad_relativa": 4,
+    "per_relativo": 0,
+    "caida_maximo": 0
+   },
+   "faltan": []
+  },
+  {
    "ticker": "KDP",
    "nombre": "Keurig Dr Pepper Inc.",
    "tipo": "accion",
@@ -4459,6 +4673,50 @@
     "crecimiento": 2,
     "rentabilidad_relativa": 6,
     "caida_maximo": 0
+   },
+   "faltan": []
+  },
+  {
+   "ticker": "SRE",
+   "nombre": "Sempra",
+   "tipo": "accion",
+   "sector": "Utilities",
+   "cotizacion": 79.05,
+   "metricas": {
+    "rentabilidad": 0.0331,
+    "rentabilidad_media_5a": 0.0305,
+    "anios_subiendo": 17,
+    "crecimiento_5a": 0.043,
+    "caida_maximo": 0.2176,
+    "dividendo_12m": 2.619,
+    "meses_pago": [
+     3,
+     6,
+     9,
+     12
+    ],
+    "payout": 0.9148,
+    "per": 28.7455,
+    "per_mediano_5a": 21.5953,
+    "cobertura_caja": 0.3599,
+    "deuda_ebitda": 6.6474,
+    "payout_3a": 0.6555
+   },
+   "en_universo": true,
+   "descartado_por": null,
+   "seguridad": 25,
+   "precio": 17,
+   "total": 42,
+   "etiqueta": "posible_trampa",
+   "detalle": {
+    "payout": 0,
+    "cobertura_caja": 15,
+    "historial": 7,
+    "crecimiento": 3,
+    "deuda": 0,
+    "rentabilidad_relativa": 10,
+    "per_relativo": 0,
+    "caida_maximo": 7
    },
    "faltan": []
   },
@@ -4667,46 +4925,90 @@
    "faltan": []
   },
   {
-   "ticker": "LNT",
-   "nombre": "Alliant Energy Corporation",
+   "ticker": "PNW",
+   "nombre": "Pinnacle West Capital Corporation",
    "tipo": "accion",
    "sector": "Utilities",
-   "cotizacion": 73.22,
+   "cotizacion": 102.72,
    "metricas": {
-    "rentabilidad": 0.0292,
-    "rentabilidad_media_5a": 0.0315,
-    "anios_subiendo": 22,
-    "crecimiento_5a": 0.0594,
-    "caida_maximo": 0.0709,
-    "dividendo_12m": 2.14,
+    "rentabilidad": 0.0356,
+    "rentabilidad_media_5a": 0.0423,
+    "anios_subiendo": 28,
+    "crecimiento_5a": 0.0249,
+    "caida_maximo": 0.0759,
+    "dividendo_12m": 3.655,
     "meses_pago": [
-     1,
-     4,
-     7,
-     10
+     2,
+     5,
+     8,
+     11
     ],
-    "payout": 0.6432,
-    "per": 23.3185,
-    "per_mediano_5a": 20.4636,
-    "cobertura_caja": 0.4457,
-    "deuda_ebitda": 5.8003,
-    "payout_3a": 0.6683
+    "payout": 0.6858,
+    "per": 20.3406,
+    "per_mediano_5a": 16.9273,
+    "cobertura_caja": 0.2342,
+    "deuda_ebitda": 4.956,
+    "payout_3a": 0.7015
    },
    "en_universo": true,
    "descartado_por": null,
-   "seguridad": 34,
-   "precio": 7,
+   "seguridad": 38,
+   "precio": 3,
    "total": 41,
    "etiqueta": "vigilar",
    "detalle": {
     "payout": 6,
     "cobertura_caja": 15,
-    "historial": 7,
+    "historial": 10,
+    "crecimiento": 1,
+    "deuda": 6,
+    "rentabilidad_relativa": 0,
+    "per_relativo": 0,
+    "caida_maximo": 3
+   },
+   "faltan": []
+  },
+  {
+   "ticker": "WTRG",
+   "nombre": "Essential Utilities, Inc.",
+   "tipo": "accion",
+   "sector": "Utilities",
+   "cotizacion": 46.64,
+   "metricas": {
+    "rentabilidad": 0.0302,
+    "rentabilidad_media_5a": 0.0302,
+    "anios_subiendo": 35,
+    "crecimiento_5a": 0.0664,
+    "caida_maximo": 0.0015,
+    "dividendo_12m": 1.408,
+    "meses_pago": [
+     2,
+     5,
+     8,
+     11
+    ],
+    "payout": 0.6065,
+    "per": 21.2,
+    "per_mediano_5a": 18.7585,
+    "cobertura_caja": 0.37,
+    "deuda_ebitda": 6.036,
+    "payout_3a": 0.6081
+   },
+   "en_universo": true,
+   "descartado_por": null,
+   "seguridad": 37,
+   "precio": 4,
+   "total": 41,
+   "etiqueta": "vigilar",
+   "detalle": {
+    "payout": 6,
+    "cobertura_caja": 15,
+    "historial": 10,
     "crecimiento": 3,
     "deuda": 3,
     "rentabilidad_relativa": 4,
     "per_relativo": 0,
-    "caida_maximo": 3
+    "caida_maximo": 0
    },
    "faltan": []
   },
@@ -4794,6 +5096,94 @@
     "crecimiento": 15,
     "rentabilidad_relativa": 6,
     "caida_maximo": 0
+   },
+   "faltan": []
+  },
+  {
+   "ticker": "DUK",
+   "nombre": "Duke Energy Corporation",
+   "tipo": "accion",
+   "sector": "Utilities",
+   "cotizacion": 131.91,
+   "metricas": {
+    "rentabilidad": 0.0326,
+    "rentabilidad_media_5a": 0.0378,
+    "anios_subiendo": 19,
+    "crecimiento_5a": 0.0201,
+    "caida_maximo": 0.0192,
+    "dividendo_12m": 4.3,
+    "meses_pago": [
+     2,
+     5,
+     8,
+     11
+    ],
+    "payout": 0.6718,
+    "per": 20.9049,
+    "per_mediano_5a": 23.1405,
+    "cobertura_caja": 0.2676,
+    "deuda_ebitda": 5.2546,
+    "payout_3a": 0.8626
+   },
+   "en_universo": true,
+   "descartado_por": null,
+   "seguridad": 35,
+   "precio": 5,
+   "total": 40,
+   "etiqueta": "vigilar",
+   "detalle": {
+    "payout": 6,
+    "cobertura_caja": 15,
+    "historial": 7,
+    "crecimiento": 1,
+    "deuda": 6,
+    "rentabilidad_relativa": 0,
+    "per_relativo": 5,
+    "caida_maximo": 0
+   },
+   "faltan": []
+  },
+  {
+   "ticker": "ETR",
+   "nombre": "Entergy Corporation",
+   "tipo": "accion",
+   "sector": "Utilities",
+   "cotizacion": 107.95,
+   "metricas": {
+    "rentabilidad": 0.0241,
+    "rentabilidad_media_5a": 0.0334,
+    "anios_subiendo": 21,
+    "crecimiento_5a": 0.0547,
+    "caida_maximo": 0.0886,
+    "dividendo_12m": 2.6,
+    "meses_pago": [
+     2,
+     5,
+     8,
+     11
+    ],
+    "payout": 0.6213,
+    "per": 27.6087,
+    "per_mediano_5a": 22.2946,
+    "cobertura_caja": 0.2121,
+    "deuda_ebitda": 4.7202,
+    "payout_3a": 0.6554
+   },
+   "en_universo": true,
+   "descartado_por": null,
+   "seguridad": 37,
+   "precio": 3,
+   "total": 40,
+   "etiqueta": "vigilar",
+   "detalle": {
+    "payout": 6,
+    "cobertura_caja": 15,
+    "historial": 7,
+    "crecimiento": 3,
+    "deuda": 6,
+    "rentabilidad_relativa": 0,
+    "per_relativo": 0,
+    "caida_maximo": 3
    },
    "faltan": []
   },
@@ -5117,52 +5507,6 @@
    "faltan": []
   },
   {
-   "ticker": "AWK",
-   "nombre": "American Water Works Company, Inc.",
-   "tipo": "accion",
-   "sector": "Utilities",
-   "cotizacion": 153.76,
-   "metricas": {
-    "rentabilidad": 0.0228,
-    "rentabilidad_media_5a": 0.0208,
-    "anios_subiendo": 17,
-    "crecimiento_5a": 0.0861,
-    "caida_maximo": 0.0019,
-    "dividendo_12m": 3.513,
-    "meses_pago": [
-     2,
-     5,
-     8,
-     11
-    ],
-    "payout": 0.5698,
-    "per": 27.0228,
-    "per_mediano_5a": 25.0166,
-    "cobertura_caja": null,
-    "deuda_ebitda": 5.3722,
-    "payout_3a": 0.5633
-   },
-   "en_universo": true,
-   "descartado_por": null,
-   "seguridad": 28,
-   "precio": 10,
-   "total": 38,
-   "etiqueta": "posible_trampa",
-   "detalle": {
-    "payout": 10,
-    "cobertura_caja": null,
-    "historial": 7,
-    "crecimiento": 5,
-    "deuda": 6,
-    "rentabilidad_relativa": 10,
-    "per_relativo": 0,
-    "caida_maximo": 0
-   },
-   "faltan": [
-    "cobertura_caja"
-   ]
-  },
-  {
    "ticker": "GPC",
    "nombre": "Genuine Parts Company",
    "tipo": "accion",
@@ -5252,6 +5596,50 @@
     "payout",
     "per_relativo"
    ]
+  },
+  {
+   "ticker": "SO",
+   "nombre": "The Southern Company",
+   "tipo": "accion",
+   "sector": "Utilities",
+   "cotizacion": 95.04,
+   "metricas": {
+    "rentabilidad": 0.0318,
+    "rentabilidad_media_5a": 0.0353,
+    "anios_subiendo": 37,
+    "crecimiento_5a": 0.0297,
+    "caida_maximo": 0.0456,
+    "dividendo_12m": 3.02,
+    "meses_pago": [
+     2,
+     5,
+     8,
+     11
+    ],
+    "payout": 0.6945,
+    "per": 24.2449,
+    "per_mediano_5a": 21.2682,
+    "cobertura_caja": 0.3076,
+    "deuda_ebitda": 4.9732,
+    "payout_3a": 0.7097
+   },
+   "en_universo": true,
+   "descartado_por": null,
+   "seguridad": 38,
+   "precio": 0,
+   "total": 38,
+   "etiqueta": "vigilar",
+   "detalle": {
+    "payout": 6,
+    "cobertura_caja": 15,
+    "historial": 10,
+    "crecimiento": 1,
+    "deuda": 6,
+    "rentabilidad_relativa": 0,
+    "per_relativo": 0,
+    "caida_maximo": 0
+   },
+   "faltan": []
   },
   {
    "ticker": "EXR",
@@ -5382,6 +5770,50 @@
     "rentabilidad_relativa": 4,
     "per_relativo": 0,
     "caida_maximo": 0
+   },
+   "faltan": []
+  },
+  {
+   "ticker": "LNT",
+   "nombre": "Alliant Energy Corporation",
+   "tipo": "accion",
+   "sector": "Utilities",
+   "cotizacion": 73.22,
+   "metricas": {
+    "rentabilidad": 0.0292,
+    "rentabilidad_media_5a": 0.0315,
+    "anios_subiendo": 22,
+    "crecimiento_5a": 0.0594,
+    "caida_maximo": 0.0709,
+    "dividendo_12m": 2.14,
+    "meses_pago": [
+     1,
+     4,
+     7,
+     10
+    ],
+    "payout": 0.6432,
+    "per": 23.3185,
+    "per_mediano_5a": 20.4636,
+    "cobertura_caja": 0.4457,
+    "deuda_ebitda": 5.8003,
+    "payout_3a": 0.6683
+   },
+   "en_universo": true,
+   "descartado_por": null,
+   "seguridad": 29,
+   "precio": 7,
+   "total": 36,
+   "etiqueta": "posible_trampa",
+   "detalle": {
+    "payout": 6,
+    "cobertura_caja": 10,
+    "historial": 7,
+    "crecimiento": 3,
+    "deuda": 3,
+    "rentabilidad_relativa": 4,
+    "per_relativo": 0,
+    "caida_maximo": 3
    },
    "faltan": []
   },
@@ -5567,50 +5999,48 @@
    ]
   },
   {
-   "ticker": "CMS",
-   "nombre": "CMS Energy Corporation",
+   "ticker": "EVRG",
+   "nombre": "Evergy, Inc.",
    "tipo": "accion",
    "sector": "Utilities",
-   "cotizacion": 71.8,
+   "cotizacion": 87.64,
    "metricas": {
-    "rentabilidad": 0.0318,
-    "rentabilidad_media_5a": 0.0303,
-    "anios_subiendo": 18,
-    "crecimiento_5a": 0.0588,
-    "caida_maximo": 0.1065,
-    "dividendo_12m": 2.28,
+    "rentabilidad": 0.032,
+    "rentabilidad_media_5a": 0.0387,
+    "anios_subiendo": 22,
+    "crecimiento_5a": 0.0565,
+    "caida_maximo": 0.023,
+    "dividendo_12m": 2.808,
     "meses_pago": [
-     2,
+     3,
      5,
      8,
      11
     ],
-    "payout": 0.6249,
-    "per": 20.7353,
-    "per_mediano_5a": 20.1248,
-    "cobertura_caja": null,
-    "deuda_ebitda": 5.4457,
-    "payout_3a": 0.6385
+    "payout": 0.7166,
+    "per": 23.9454,
+    "per_mediano_5a": 17.8558,
+    "cobertura_caja": 0.2998,
+    "deuda_ebitda": 5.5707,
+    "payout_3a": 0.7262
    },
    "en_universo": true,
    "descartado_por": null,
-   "seguridad": 22,
-   "precio": 13,
-   "total": 35,
-   "etiqueta": "posible_trampa",
+   "seguridad": 34,
+   "precio": 0,
+   "total": 34,
+   "etiqueta": "vigilar",
    "detalle": {
     "payout": 6,
-    "cobertura_caja": null,
+    "cobertura_caja": 15,
     "historial": 7,
     "crecimiento": 3,
-    "deuda": 6,
-    "rentabilidad_relativa": 10,
+    "deuda": 3,
+    "rentabilidad_relativa": 0,
     "per_relativo": 0,
-    "caida_maximo": 3
+    "caida_maximo": 0
    },
-   "faltan": [
-    "cobertura_caja"
-   ]
+   "faltan": []
   },
   {
    "ticker": "PFE",
@@ -5789,50 +6219,6 @@
    "faltan": []
   },
   {
-   "ticker": "ED",
-   "nombre": "Consolidated Edison, Inc.",
-   "tipo": "accion",
-   "sector": "Utilities",
-   "cotizacion": 120.18,
-   "metricas": {
-    "rentabilidad": 0.0296,
-    "rentabilidad_media_5a": 0.0337,
-    "anios_subiendo": 57,
-    "crecimiento_5a": 0.0213,
-    "caida_maximo": 0.0209,
-    "dividendo_12m": 3.552,
-    "meses_pago": [
-     2,
-     5,
-     8,
-     11
-    ],
-    "payout": 0.5764,
-    "per": 21.3085,
-    "per_mediano_5a": 17.3193,
-    "cobertura_caja": 32.3889,
-    "deuda_ebitda": 4.2671,
-    "payout_3a": 0.5386
-   },
-   "en_universo": true,
-   "descartado_por": null,
-   "seguridad": 31,
-   "precio": 0,
-   "total": 31,
-   "etiqueta": "vigilar",
-   "detalle": {
-    "payout": 10,
-    "cobertura_caja": 0,
-    "historial": 10,
-    "crecimiento": 1,
-    "deuda": 10,
-    "rentabilidad_relativa": 0,
-    "per_relativo": 0,
-    "caida_maximo": 0
-   },
-   "faltan": []
-  },
-  {
    "ticker": "SCHY",
    "nombre": "Schwab International Dividend Equity ETF",
    "tipo": "etf",
@@ -6003,144 +6389,6 @@
    "faltan": []
   },
   {
-   "ticker": "WEC",
-   "nombre": "WEC Energy Group, Inc.",
-   "tipo": "accion",
-   "sector": "Utilities",
-   "cotizacion": 119.08,
-   "metricas": {
-    "rentabilidad": 0.032,
-    "rentabilidad_media_5a": 0.033,
-    "anios_subiendo": 22,
-    "crecimiento_5a": 0.0712,
-    "caida_maximo": 0.0089,
-    "dividendo_12m": 3.812,
-    "meses_pago": [
-     2,
-     5,
-     8,
-     11
-    ],
-    "payout": 0.737,
-    "per": 24.7568,
-    "per_mediano_5a": 20.5076,
-    "cobertura_caja": null,
-    "deuda_ebitda": 5.4149,
-    "payout_3a": 0.7225
-   },
-   "en_universo": true,
-   "descartado_por": null,
-   "seguridad": 24,
-   "precio": 4,
-   "total": 28,
-   "etiqueta": "posible_trampa",
-   "detalle": {
-    "payout": 6,
-    "cobertura_caja": null,
-    "historial": 7,
-    "crecimiento": 5,
-    "deuda": 6,
-    "rentabilidad_relativa": 4,
-    "per_relativo": 0,
-    "caida_maximo": 0
-   },
-   "faltan": [
-    "cobertura_caja"
-   ]
-  },
-  {
-   "ticker": "XEL",
-   "nombre": "Xcel Energy Inc.",
-   "tipo": "accion",
-   "sector": "Utilities",
-   "cotizacion": 81.47,
-   "metricas": {
-    "rentabilidad": 0.0288,
-    "rentabilidad_media_5a": 0.0309,
-    "anios_subiendo": 22,
-    "crecimiento_5a": 0.1046,
-    "caida_maximo": 0.0328,
-    "dividendo_12m": 2.349,
-    "meses_pago": [
-     3,
-     6,
-     9,
-     12
-    ],
-    "payout": 0.6353,
-    "per": 23.8216,
-    "per_mediano_5a": 20.6122,
-    "cobertura_caja": null,
-    "deuda_ebitda": 5.4226,
-    "payout_3a": 0.6196
-   },
-   "en_universo": true,
-   "descartado_por": null,
-   "seguridad": 24,
-   "precio": 4,
-   "total": 28,
-   "etiqueta": "posible_trampa",
-   "detalle": {
-    "payout": 6,
-    "cobertura_caja": null,
-    "historial": 7,
-    "crecimiento": 5,
-    "deuda": 6,
-    "rentabilidad_relativa": 4,
-    "per_relativo": 0,
-    "caida_maximo": 0
-   },
-   "faltan": [
-    "cobertura_caja"
-   ]
-  },
-  {
-   "ticker": "SRE",
-   "nombre": "Sempra",
-   "tipo": "accion",
-   "sector": "Utilities",
-   "cotizacion": 79.05,
-   "metricas": {
-    "rentabilidad": 0.0331,
-    "rentabilidad_media_5a": 0.0305,
-    "anios_subiendo": 17,
-    "crecimiento_5a": 0.043,
-    "caida_maximo": 0.2176,
-    "dividendo_12m": 2.619,
-    "meses_pago": [
-     3,
-     6,
-     9,
-     12
-    ],
-    "payout": 0.9148,
-    "per": 28.7455,
-    "per_mediano_5a": 21.5953,
-    "cobertura_caja": null,
-    "deuda_ebitda": 6.6474,
-    "payout_3a": 0.6555
-   },
-   "en_universo": true,
-   "descartado_por": null,
-   "seguridad": 10,
-   "precio": 17,
-   "total": 27,
-   "etiqueta": "posible_trampa",
-   "detalle": {
-    "payout": 0,
-    "cobertura_caja": null,
-    "historial": 7,
-    "crecimiento": 3,
-    "deuda": 0,
-    "rentabilidad_relativa": 10,
-    "per_relativo": 0,
-    "caida_maximo": 7
-   },
-   "faltan": [
-    "cobertura_caja"
-   ]
-  },
-  {
    "ticker": "KO",
    "nombre": "The Coca-Cola Company",
    "tipo": "accion",
@@ -6276,98 +6524,6 @@
    ]
   },
   {
-   "ticker": "PNW",
-   "nombre": "Pinnacle West Capital Corporation",
-   "tipo": "accion",
-   "sector": "Utilities",
-   "cotizacion": 102.72,
-   "metricas": {
-    "rentabilidad": 0.0356,
-    "rentabilidad_media_5a": 0.0423,
-    "anios_subiendo": 28,
-    "crecimiento_5a": 0.0249,
-    "caida_maximo": 0.0759,
-    "dividendo_12m": 3.655,
-    "meses_pago": [
-     2,
-     5,
-     8,
-     11
-    ],
-    "payout": 0.6858,
-    "per": 20.3406,
-    "per_mediano_5a": 16.9273,
-    "cobertura_caja": null,
-    "deuda_ebitda": 4.956,
-    "payout_3a": 0.7015
-   },
-   "en_universo": true,
-   "descartado_por": null,
-   "seguridad": 23,
-   "precio": 3,
-   "total": 26,
-   "etiqueta": "posible_trampa",
-   "detalle": {
-    "payout": 6,
-    "cobertura_caja": null,
-    "historial": 10,
-    "crecimiento": 1,
-    "deuda": 6,
-    "rentabilidad_relativa": 0,
-    "per_relativo": 0,
-    "caida_maximo": 3
-   },
-   "faltan": [
-    "cobertura_caja"
-   ]
-  },
-  {
-   "ticker": "WTRG",
-   "nombre": "Essential Utilities, Inc.",
-   "tipo": "accion",
-   "sector": "Utilities",
-   "cotizacion": 46.64,
-   "metricas": {
-    "rentabilidad": 0.0302,
-    "rentabilidad_media_5a": 0.0302,
-    "anios_subiendo": 35,
-    "crecimiento_5a": 0.0664,
-    "caida_maximo": 0.0015,
-    "dividendo_12m": 1.408,
-    "meses_pago": [
-     2,
-     5,
-     8,
-     11
-    ],
-    "payout": 0.6065,
-    "per": 21.2,
-    "per_mediano_5a": 18.7585,
-    "cobertura_caja": null,
-    "deuda_ebitda": 6.036,
-    "payout_3a": 0.6081
-   },
-   "en_universo": true,
-   "descartado_por": null,
-   "seguridad": 22,
-   "precio": 4,
-   "total": 26,
-   "etiqueta": "posible_trampa",
-   "detalle": {
-    "payout": 6,
-    "cobertura_caja": null,
-    "historial": 10,
-    "crecimiento": 3,
-    "deuda": 3,
-    "rentabilidad_relativa": 4,
-    "per_relativo": 0,
-    "caida_maximo": 0
-   },
-   "faltan": [
-    "cobertura_caja"
-   ]
-  },
-  {
    "ticker": "MAIN",
    "nombre": "Main Street Capital Corporation",
    "tipo": "accion",
@@ -6416,144 +6572,6 @@
     "rentabilidad_relativa": 4,
     "per_relativo": 0,
     "caida_maximo": 3
-   },
-   "faltan": [
-    "cobertura_caja"
-   ]
-  },
-  {
-   "ticker": "DUK",
-   "nombre": "Duke Energy Corporation",
-   "tipo": "accion",
-   "sector": "Utilities",
-   "cotizacion": 131.91,
-   "metricas": {
-    "rentabilidad": 0.0326,
-    "rentabilidad_media_5a": 0.0378,
-    "anios_subiendo": 19,
-    "crecimiento_5a": 0.0201,
-    "caida_maximo": 0.0192,
-    "dividendo_12m": 4.3,
-    "meses_pago": [
-     2,
-     5,
-     8,
-     11
-    ],
-    "payout": 0.6718,
-    "per": 20.9049,
-    "per_mediano_5a": 23.1405,
-    "cobertura_caja": null,
-    "deuda_ebitda": 5.2546,
-    "payout_3a": 0.8626
-   },
-   "en_universo": true,
-   "descartado_por": null,
-   "seguridad": 20,
-   "precio": 5,
-   "total": 25,
-   "etiqueta": "posible_trampa",
-   "detalle": {
-    "payout": 6,
-    "cobertura_caja": null,
-    "historial": 7,
-    "crecimiento": 1,
-    "deuda": 6,
-    "rentabilidad_relativa": 0,
-    "per_relativo": 5,
-    "caida_maximo": 0
-   },
-   "faltan": [
-    "cobertura_caja"
-   ]
-  },
-  {
-   "ticker": "ETR",
-   "nombre": "Entergy Corporation",
-   "tipo": "accion",
-   "sector": "Utilities",
-   "cotizacion": 107.95,
-   "metricas": {
-    "rentabilidad": 0.0241,
-    "rentabilidad_media_5a": 0.0334,
-    "anios_subiendo": 21,
-    "crecimiento_5a": 0.0547,
-    "caida_maximo": 0.0886,
-    "dividendo_12m": 2.6,
-    "meses_pago": [
-     2,
-     5,
-     8,
-     11
-    ],
-    "payout": 0.6213,
-    "per": 27.6087,
-    "per_mediano_5a": 22.2946,
-    "cobertura_caja": null,
-    "deuda_ebitda": 4.7202,
-    "payout_3a": 0.6554
-   },
-   "en_universo": true,
-   "descartado_por": null,
-   "seguridad": 22,
-   "precio": 3,
-   "total": 25,
-   "etiqueta": "posible_trampa",
-   "detalle": {
-    "payout": 6,
-    "cobertura_caja": null,
-    "historial": 7,
-    "crecimiento": 3,
-    "deuda": 6,
-    "rentabilidad_relativa": 0,
-    "per_relativo": 0,
-    "caida_maximo": 3
-   },
-   "faltan": [
-    "cobertura_caja"
-   ]
-  },
-  {
-   "ticker": "SO",
-   "nombre": "The Southern Company",
-   "tipo": "accion",
-   "sector": "Utilities",
-   "cotizacion": 95.04,
-   "metricas": {
-    "rentabilidad": 0.0318,
-    "rentabilidad_media_5a": 0.0353,
-    "anios_subiendo": 37,
-    "crecimiento_5a": 0.0297,
-    "caida_maximo": 0.0456,
-    "dividendo_12m": 3.02,
-    "meses_pago": [
-     2,
-     5,
-     8,
-     11
-    ],
-    "payout": 0.6945,
-    "per": 24.2449,
-    "per_mediano_5a": 21.2682,
-    "cobertura_caja": null,
-    "deuda_ebitda": 4.9732,
-    "payout_3a": 0.7097
-   },
-   "en_universo": true,
-   "descartado_por": null,
-   "seguridad": 23,
-   "precio": 0,
-   "total": 23,
-   "etiqueta": "posible_trampa",
-   "detalle": {
-    "payout": 6,
-    "cobertura_caja": null,
-    "historial": 10,
-    "crecimiento": 1,
-    "deuda": 6,
-    "rentabilidad_relativa": 0,
-    "per_relativo": 0,
-    "caida_maximo": 0
    },
    "faltan": [
     "cobertura_caja"
@@ -6692,52 +6710,6 @@
     "caida_maximo": 3
    },
    "faltan": []
-  },
-  {
-   "ticker": "EVRG",
-   "nombre": "Evergy, Inc.",
-   "tipo": "accion",
-   "sector": "Utilities",
-   "cotizacion": 87.64,
-   "metricas": {
-    "rentabilidad": 0.032,
-    "rentabilidad_media_5a": 0.0387,
-    "anios_subiendo": 22,
-    "crecimiento_5a": 0.0565,
-    "caida_maximo": 0.023,
-    "dividendo_12m": 2.808,
-    "meses_pago": [
-     3,
-     5,
-     8,
-     11
-    ],
-    "payout": 0.7166,
-    "per": 23.9454,
-    "per_mediano_5a": 17.8558,
-    "cobertura_caja": null,
-    "deuda_ebitda": 5.5707,
-    "payout_3a": 0.7262
-   },
-   "en_universo": true,
-   "descartado_por": null,
-   "seguridad": 19,
-   "precio": 0,
-   "total": 19,
-   "etiqueta": "posible_trampa",
-   "detalle": {
-    "payout": 6,
-    "cobertura_caja": null,
-    "historial": 7,
-    "crecimiento": 3,
-    "deuda": 3,
-    "rentabilidad_relativa": 0,
-    "per_relativo": 0,
-    "caida_maximo": 0
-   },
-   "faltan": [
-    "cobertura_caja"
-   ]
   },
   {
    "ticker": "CCI",
@@ -9991,6 +9963,50 @@
    "faltan": []
   },
   {
+   "ticker": "D",
+   "nombre": "Dominion Energy, Inc.",
+   "tipo": "accion",
+   "sector": "Utilities",
+   "cotizacion": 67.94,
+   "metricas": {
+    "rentabilidad": 0.0393,
+    "rentabilidad_media_5a": 0.045,
+    "anios_subiendo": 1,
+    "crecimiento_5a": -0.0498,
+    "caida_maximo": 0.0692,
+    "dividendo_12m": 2.672,
+    "meses_pago": [
+     2,
+     5,
+     9,
+     12
+    ],
+    "payout": 0.7712,
+    "per": 19.9197,
+    "per_mediano_5a": 21.2989,
+    "cobertura_caja": 0.4249,
+    "deuda_ebitda": 5.802,
+    "payout_3a": 1.0343
+   },
+   "en_universo": false,
+   "descartado_por": "menos de 5 años subiendo el dividendo",
+   "seguridad": 16,
+   "precio": 8,
+   "total": 24,
+   "etiqueta": "posible_trampa",
+   "detalle": {
+    "payout": 3,
+    "cobertura_caja": 10,
+    "historial": 0,
+    "crecimiento": 0,
+    "deuda": 3,
+    "rentabilidad_relativa": 0,
+    "per_relativo": 5,
+    "caida_maximo": 3
+   },
+   "faltan": []
+  },
+  {
    "ticker": "WELL",
    "nombre": "Welltower Inc.",
    "tipo": "reit",
@@ -10211,52 +10227,6 @@
     "payout",
     "deuda",
     "per_relativo"
-   ]
-  },
-  {
-   "ticker": "D",
-   "nombre": "Dominion Energy, Inc.",
-   "tipo": "accion",
-   "sector": "Utilities",
-   "cotizacion": 67.94,
-   "metricas": {
-    "rentabilidad": 0.0393,
-    "rentabilidad_media_5a": 0.045,
-    "anios_subiendo": 1,
-    "crecimiento_5a": -0.0498,
-    "caida_maximo": 0.0692,
-    "dividendo_12m": 2.672,
-    "meses_pago": [
-     2,
-     5,
-     9,
-     12
-    ],
-    "payout": 0.7712,
-    "per": 19.9197,
-    "per_mediano_5a": 21.2989,
-    "cobertura_caja": null,
-    "deuda_ebitda": 5.802,
-    "payout_3a": 1.0343
-   },
-   "en_universo": false,
-   "descartado_por": "menos de 5 años subiendo el dividendo",
-   "seguridad": 6,
-   "precio": 8,
-   "total": 14,
-   "etiqueta": "posible_trampa",
-   "detalle": {
-    "payout": 3,
-    "cobertura_caja": null,
-    "historial": 0,
-    "crecimiento": 0,
-    "deuda": 3,
-    "rentabilidad_relativa": 0,
-    "per_relativo": 5,
-    "caida_maximo": 3
-   },
-   "faltan": [
-    "cobertura_caja"
    ]
   },
   {
