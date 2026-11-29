@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T01:21+00:00",
+ "actualizado": "2026-11-29T01:30+00:00",
  "valores": [
   {
    "ticker": "INTU",
@@ -5597,6 +5597,60 @@
    "faltan": []
   },
   {
+   "ticker": "MAIN",
+   "nombre": "Main Street Capital Corporation",
+   "tipo": "accion",
+   "sector": "Financial Services",
+   "cotizacion": 58.12,
+   "metricas": {
+    "rentabilidad": 0.0747,
+    "rentabilidad_media_5a": 0.0747,
+    "anios_subiendo": 5,
+    "crecimiento_5a": 0.1341,
+    "caida_maximo": 0.109,
+    "dividendo_12m": 4.34,
+    "meses_pago": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "payout": 0.6876,
+    "per": 10.529,
+    "per_mediano_5a": 10.4769,
+    "cobertura_caja": null,
+    "deuda_ebitda": null,
+    "payout_3a": 0.6507
+   },
+   "en_universo": true,
+   "descartado_por": null,
+   "seguridad": 19,
+   "precio": 7,
+   "total": 26,
+   "etiqueta": "posible_trampa",
+   "detalle": {
+    "payout": 6,
+    "cobertura_caja": null,
+    "historial": 2,
+    "crecimiento": 5,
+    "deuda": 6,
+    "rentabilidad_relativa": 4,
+    "per_relativo": 0,
+    "caida_maximo": 3
+   },
+   "faltan": [
+    "cobertura_caja"
+   ]
+  },
+  {
    "ticker": "PM",
    "nombre": "Philip Morris International Inc.",
    "tipo": "accion",
@@ -6188,6 +6242,50 @@
    ]
   },
   {
+   "ticker": "NVDA",
+   "nombre": "NVIDIA Corporation",
+   "tipo": "accion",
+   "sector": "Technology",
+   "cotizacion": 150.49,
+   "metricas": {
+    "rentabilidad": 0.0035,
+    "rentabilidad_media_5a": 0.0006,
+    "anios_subiendo": 9,
+    "crecimiento_5a": 0.2011,
+    "caida_maximo": 0.3816,
+    "dividendo_12m": 0.52,
+    "meses_pago": [
+     3,
+     6,
+     9,
+     12
+    ],
+    "payout": 0.0081,
+    "per": 30.7122,
+    "per_mediano_5a": 46.2717,
+    "cobertura_caja": 0.0101,
+    "deuda_ebitda": 0.003,
+    "payout_3a": 0.0109
+   },
+   "en_universo": false,
+   "descartado_por": "rentabilidad < 1,5 %",
+   "seguridad": 42,
+   "precio": 50,
+   "total": 92,
+   "etiqueta": "oportunidad_fuerte",
+   "detalle": {
+    "payout": 10,
+    "cobertura_caja": 15,
+    "historial": 2,
+    "crecimiento": 5,
+    "deuda": 10,
+    "rentabilidad_relativa": 25,
+    "per_relativo": 15,
+    "caida_maximo": 10
+   },
+   "faltan": []
+  },
+  {
    "ticker": "PNR",
    "nombre": "Pentair plc",
    "tipo": "accion",
@@ -6715,6 +6813,52 @@
    },
    "faltan": [
     "per_relativo"
+   ]
+  },
+  {
+   "ticker": "META",
+   "nombre": "Meta Platforms, Inc.",
+   "tipo": "accion",
+   "sector": "Communication Services",
+   "cotizacion": 628.96,
+   "metricas": {
+    "rentabilidad": 0.0033,
+    "rentabilidad_media_5a": 0.0028,
+    "anios_subiendo": 1,
+    "crecimiento_5a": null,
+    "caida_maximo": 0.1935,
+    "dividendo_12m": 2.1,
+    "meses_pago": [
+     3,
+     6,
+     9,
+     12
+    ],
+    "payout": 0.0881,
+    "per": 26.7756,
+    "per_mediano_5a": 24.1715,
+    "cobertura_caja": 0.1155,
+    "deuda_ebitda": 0.2163,
+    "payout_3a": 0.0565
+   },
+   "en_universo": false,
+   "descartado_por": "rentabilidad < 1,5 %",
+   "seguridad": 35,
+   "precio": 25,
+   "total": 60,
+   "etiqueta": "interesante",
+   "detalle": {
+    "payout": 10,
+    "cobertura_caja": 15,
+    "historial": 0,
+    "crecimiento": null,
+    "deuda": 10,
+    "rentabilidad_relativa": 18,
+    "per_relativo": 0,
+    "caida_maximo": 7
+   },
+   "faltan": [
+    "crecimiento"
    ]
   },
   {
@@ -8950,6 +9094,49 @@
    "faltan": []
   },
   {
+   "ticker": "PHG",
+   "nombre": "Koninklijke Philips N.V.",
+   "tipo": "accion",
+   "sector": "Healthcare",
+   "cotizacion": 30.12,
+   "metricas": {
+    "rentabilidad": 0.0336,
+    "rentabilidad_media_5a": 0.0424,
+    "anios_subiendo": 1,
+    "crecimiento_5a": 0.023,
+    "caida_maximo": 0.0993,
+    "dividendo_12m": 1.013,
+    "meses_pago": [
+     5
+    ],
+    "payout": 0.3665,
+    "per": 32.3871,
+    "per_mediano_5a": null,
+    "cobertura_caja": 0.6508,
+    "deuda_ebitda": 1.5588,
+    "payout_3a": 0.3665
+   },
+   "en_universo": false,
+   "descartado_por": "menos de 5 años subiendo el dividendo",
+   "seguridad": 31,
+   "precio": 3,
+   "total": 34,
+   "etiqueta": "vigilar",
+   "detalle": {
+    "payout": 10,
+    "cobertura_caja": 10,
+    "historial": 0,
+    "crecimiento": 1,
+    "deuda": 10,
+    "rentabilidad_relativa": 0,
+    "per_relativo": null,
+    "caida_maximo": 3
+   },
+   "faltan": [
+    "per_relativo"
+   ]
+  },
+  {
    "ticker": "NUE",
    "nombre": "Nucor Corporation",
    "tipo": "accion",
@@ -10443,6 +10630,51 @@
     "rentabilidad_relativa",
     "per_relativo",
     "caida_maximo"
+   ]
+  },
+  {
+   "ticker": "BAM",
+   "nombre": "Brookfield Asset Management Ltd.",
+   "tipo": "accion",
+   "sector": "Financial Services",
+   "cotizacion": 53.56,
+   "metricas": {
+    "rentabilidad": 0.0281,
+    "rentabilidad_media_5a": 0.0332,
+    "anios_subiendo": 2,
+    "crecimiento_5a": null,
+    "caida_maximo": 0.0431,
+    "dividendo_12m": 1.506,
+    "meses_pago": [
+     2,
+     5,
+     8
+    ],
+    "payout": 1.134,
+    "per": 35.2368,
+    "per_mediano_5a": 35.1666,
+    "cobertura_caja": 1.3413,
+    "deuda_ebitda": 0.6303,
+    "payout_3a": 1.1398
+   },
+   "en_universo": false,
+   "descartado_por": "menos de 5 años subiendo el dividendo",
+   "seguridad": 0,
+   "precio": 0,
+   "total": 0,
+   "etiqueta": "posible_trampa",
+   "detalle": {
+    "payout": 0,
+    "cobertura_caja": 0,
+    "historial": 0,
+    "crecimiento": null,
+    "deuda": 0,
+    "rentabilidad_relativa": 0,
+    "per_relativo": 0,
+    "caida_maximo": 0
+   },
+   "faltan": [
+    "crecimiento"
    ]
   }
  ],
