@@ -1,0 +1,442 @@
+{
+ "noticias_medidas": 929,
+ "grandes_movimientos": 21,
+ "grandes_con_tono": 1,
+ "umbral_1d": 0.05,
+ "umbral_3d": 0.08,
+ "desde": "2026-11-15T15:12+00:00",
+ "por_motivo": [
+  {
+   "motivo": "mejora previsiones",
+   "tono": "positiva",
+   "n": 6,
+   "mov1_medio": -0.0039,
+   "mov3_medio": 0.0153,
+   "pct_grandes": 0.0,
+   "acierto": 0.5
+  },
+  {
+   "motivo": "sube el dividendo",
+   "tono": "positiva",
+   "n": 5,
+   "mov1_medio": -0.0176,
+   "mov3_medio": -0.0134,
+   "pct_grandes": 0.0,
+   "acierto": 0.2
+  },
+  {
+   "motivo": "mejora de recomendación",
+   "tono": "positiva",
+   "n": 4,
+   "mov1_medio": 0.0118,
+   "mov3_medio": 0.0281,
+   "pct_grandes": 0.0,
+   "acierto": 0.75
+  },
+  {
+   "motivo": "subida fuerte",
+   "tono": "positiva",
+   "n": 3,
+   "mov1_medio": 0.0334,
+   "mov3_medio": -0.0025,
+   "pct_grandes": 0.333,
+   "acierto": 1.0
+  },
+  {
+   "motivo": "recompra de acciones",
+   "tono": "positiva",
+   "n": 1,
+   "mov1_medio": 0.0119,
+   "mov3_medio": 0.007,
+   "pct_grandes": 0.0,
+   "acierto": 1.0
+  },
+  {
+   "motivo": "caída fuerte",
+   "tono": "negativa",
+   "n": 1,
+   "mov1_medio": 0.0314,
+   "mov3_medio": 0.0121,
+   "pct_grandes": 0.0,
+   "acierto": 0.0
+  },
+  {
+   "motivo": "sin clasificar",
+   "tono": "neutra",
+   "n": 909,
+   "mov1_medio": -0.0011,
+   "mov3_medio": 0.011,
+   "pct_grandes": 0.022,
+   "acierto": null
+  }
+ ],
+ "palabras_subidas": [
+  {
+   "palabra": "valuation",
+   "veces": 2,
+   "lift": 46.4,
+   "es": null
+  }
+ ],
+ "palabras_bajadas": [
+  {
+   "palabra": "states",
+   "veces": 2,
+   "lift": 71.5,
+   "es": null
+  },
+  {
+   "palabra": "streak",
+   "veces": 2,
+   "lift": 20.4,
+   "es": null
+  },
+  {
+   "palabra": "retirement",
+   "veces": 2,
+   "lift": 20.4,
+   "es": null
+  },
+  {
+   "palabra": "utility",
+   "veces": 2,
+   "lift": 20.4,
+   "es": null
+  },
+  {
+   "palabra": "retirees",
+   "veces": 2,
+   "lift": 14.3,
+   "es": null
+  },
+  {
+   "palabra": "analysts",
+   "veces": 2,
+   "lift": 11.0,
+   "es": null
+  },
+  {
+   "palabra": "leads",
+   "veces": 2,
+   "lift": 10.2,
+   "es": null
+  },
+  {
+   "palabra": "better",
+   "veces": 2,
+   "lift": 6.2,
+   "es": null
+  },
+  {
+   "palabra": "wall",
+   "veces": 2,
+   "lift": 3.7,
+   "es": null
+  },
+  {
+   "palabra": "dividends",
+   "veces": 2,
+   "lift": 2.4,
+   "es": null
+  }
+ ],
+ "grandes": [
+  {
+   "ticker": "IP",
+   "fecha": "2026-11-27T15:45+00:00",
+   "titulo": "International Paper (IP) Stock Is Up 6.6% Today in Broad Market Rally",
+   "titulo_es": null,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/international-paper-ip-stock-6-154507433.html",
+   "fuente": "GuruFocus.com",
+   "tono": "positiva",
+   "motivos": [
+    "subida fuerte"
+   ],
+   "mov1": 0.0689,
+   "mov1_aj": 0.0527,
+   "mov3": null,
+   "mov3_aj": null
+  },
+  {
+   "ticker": "IP",
+   "fecha": "2026-11-25T18:00+00:00",
+   "titulo": "Graphic Packaging (GPK) Stock Is Up 6.2% Today Along With Packaging Peers",
+   "titulo_es": null,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/graphic-packaging-gpk-stock-6-180018093.html",
+   "fuente": "GuruFocus.com",
+   "tono": "neutra",
+   "motivos": [],
+   "mov1": 0.0477,
+   "mov1_aj": 0.0506,
+   "mov3": null,
+   "mov3_aj": null
+  },
+  {
+   "ticker": "IP",
+   "fecha": "2026-11-25T16:39+00:00",
+   "titulo": "Chocolate, Cigarettes, and Pest Control. These Anti-AI Stocks Are Dodging the Tech Slump.",
+   "titulo_es": null,
+   "url": "https://www.barrons.com/articles/defensive-stocks-hershey-altria-rollins-ai-selloff-89682c26?siteid=yhoof2&yptr=yahoo",
+   "fuente": "Barrons.com",
+   "tono": "neutra",
+   "motivos": [],
+   "mov1": 0.0477,
+   "mov1_aj": 0.0506,
+   "mov3": null,
+   "mov3_aj": null
+  },
+  {
+   "ticker": "IP",
+   "fecha": "2026-11-25T03:14+00:00",
+   "titulo": "International Paper (IP) Faces A Fresh Valuation Test On DS Smith Spin Off",
+   "titulo_es": null,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/international-paper-ip-faces-fresh-031426321.html",
+   "fuente": "Simply Wall St.",
+   "tono": "neutra",
+   "motivos": [],
+   "mov1": 0.0477,
+   "mov1_aj": 0.0506,
+   "mov3": null,
+   "mov3_aj": null
+  },
+  {
+   "ticker": "IP",
+   "fecha": "2026-11-24T20:45+00:00",
+   "titulo": "O-I Glass (OI) Stock Is Up 7.3% Today Without Company News",
+   "titulo_es": null,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/o-glass-oi-stock-7-204549465.html",
+   "fuente": "GuruFocus.com",
+   "tono": "neutra",
+   "motivos": [],
+   "mov1": 0.0566,
+   "mov1_aj": 0.0615,
+   "mov3": 0.1832,
+   "mov3_aj": 0.1749
+  },
+  {
+   "ticker": "TSCO",
+   "fecha": "2026-11-24T16:09+00:00",
+   "titulo": "Uber Technologies (UBER) Partnerships Expand As Driverless Debate Keeps Valuation In Focus",
+   "titulo_es": null,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/uber-technologies-uber-partnerships-expand-160954199.html",
+   "fuente": "Simply Wall St.",
+   "tono": "neutra",
+   "motivos": [],
+   "mov1": 0.05,
+   "mov1_aj": 0.0549,
+   "mov3": 0.0649,
+   "mov3_aj": 0.0566
+  },
+  {
+   "ticker": "TSCO",
+   "fecha": "2026-11-24T11:04+00:00",
+   "titulo": "What Capital Group Dividend Value ETF (CGDV) Bought: Amphenol Leads on Nov. 20",
+   "titulo_es": null,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/capital-group-dividend-value-etf-110412118.html",
+   "fuente": "GuruFocus.com",
+   "tono": "neutra",
+   "motivos": [],
+   "mov1": 0.05,
+   "mov1_aj": 0.0549,
+   "mov3": 0.0649,
+   "mov3_aj": 0.0566
+  },
+  {
+   "ticker": "TSN",
+   "fecha": "2026-11-23T20:37+00:00",
+   "titulo": "Why Walmart and Other Defensive Stocks Are Losing Their Luster",
+   "titulo_es": null,
+   "url": "https://www.barrons.com/articles/defensive-stocks-ai-tyson-walmart-55bd8545?siteid=yhoof2&yptr=yahoo",
+   "fuente": "Barrons.com",
+   "tono": "neutra",
+   "motivos": [],
+   "mov1": -0.0333,
+   "mov1_aj": -0.0804,
+   "mov3": -0.0246,
+   "mov3_aj": -0.0636
+  },
+  {
+   "ticker": "UGI",
+   "fecha": "2026-11-23T17:19+00:00",
+   "titulo": "UGI Plans to Spin Off Global LPG Business as a New Public Company",
+   "titulo_es": null,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/ugi-plans-spin-off-global-171900709.html",
+   "fuente": "Zacks",
+   "tono": "neutra",
+   "motivos": [],
+   "mov1": -0.0239,
+   "mov1_aj": -0.071,
+   "mov3": -0.0349,
+   "mov3_aj": -0.0739
+  },
+  {
+   "ticker": "TSCO",
+   "fecha": "2026-11-23T14:33+00:00",
+   "titulo": "Take the Zacks Approach to Beat the Markets: BRK.B, VRA & ULTA",
+   "titulo_es": null,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-approach-beat-markets-brk-143300578.html",
+   "fuente": "Zacks",
+   "tono": "neutra",
+   "motivos": [],
+   "mov1": -0.0165,
+   "mov1_aj": -0.0636,
+   "mov3": 0.0568,
+   "mov3_aj": 0.0178
+  },
+  {
+   "ticker": "ROP",
+   "fecha": "2026-11-23T13:20+00:00",
+   "titulo": "Are Wall Street Analysts Bullish on Roper Technologies Stock?",
+   "titulo_es": null,
+   "url": "https://www.barchart.com/story/news/8963907/are-wall-street-analysts-bullish-on-roper-technologies-stock",
+   "fuente": "Barchart",
+   "tono": "neutra",
+   "motivos": [],
+   "mov1": -0.0037,
+   "mov1_aj": -0.0508,
+   "mov3": 0.0506,
+   "mov3_aj": 0.0116
+  },
+  {
+   "ticker": "AWK",
+   "fecha": "2026-11-23T12:47+00:00",
+   "titulo": "American States Water’s 72-Year Dividend Streak Leads 3 Retirement Income Stocks",
+   "titulo_es": null,
+   "url": "https://247wallst.com/investing/2026/11/23/american-states-waters-72-year-dividend-streak-leads-3-retirement-income-stocks/",
+   "fuente": "24/7 Wall St.",
+   "tono": "neutra",
+   "motivos": [],
+   "mov1": -0.0152,
+   "mov1_aj": -0.0623,
+   "mov3": 0.0221,
+   "mov3_aj": -0.0168
+  },
+  {
+   "ticker": "WTRG",
+   "fecha": "2026-11-23T12:47+00:00",
+   "titulo": "American States Water’s 72-Year Dividend Streak Leads 3 Retirement Income Stocks",
+   "titulo_es": null,
+   "url": "https://247wallst.com/investing/2026/11/23/american-states-waters-72-year-dividend-streak-leads-3-retirement-income-stocks/",
+   "fuente": "24/7 Wall St.",
+   "tono": "neutra",
+   "motivos": [],
+   "mov1": -0.0148,
+   "mov1_aj": -0.0619,
+   "mov3": 0.023,
+   "mov3_aj": -0.016
+  },
+  {
+   "ticker": "TSCO",
+   "fecha": "2026-11-23T11:59+00:00",
+   "titulo": "Do Wall Street Analysts Like Tractor Supply Stock?",
+   "titulo_es": null,
+   "url": "https://www.barchart.com/story/news/8961879/do-wall-street-analysts-like-tractor-supply-stock",
+   "fuente": "Barchart",
+   "tono": "neutra",
+   "motivos": [],
+   "mov1": -0.0165,
+   "mov1_aj": -0.0636,
+   "mov3": 0.0568,
+   "mov3_aj": 0.0178
+  },
+  {
+   "ticker": "TSCO",
+   "fecha": "2026-11-23T11:01+00:00",
+   "titulo": "33 ETFs Add to Tractor Supply (TSCO) on Nov. 19",
+   "titulo_es": null,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/33-etfs-add-tractor-supply-110143958.html",
+   "fuente": "GuruFocus.com",
+   "tono": "neutra",
+   "motivos": [],
+   "mov1": -0.0165,
+   "mov1_aj": -0.0636,
+   "mov3": 0.0568,
+   "mov3_aj": 0.0178
+  },
+  {
+   "ticker": "AWK",
+   "fecha": "2026-11-23T04:35+00:00",
+   "titulo": "Better Dividend Stock for Retirees: Southern Company vs. American Water Works",
+   "titulo_es": null,
+   "url": "https://www.tikr.com/blog/better-dividend-stock-for-retirees-southern-company-vs-american-water-works?ref=yahoofinancedividend&tlnk=yf-261123-rrh6f338",
+   "fuente": "TIKR",
+   "tono": "neutra",
+   "motivos": [],
+   "mov1": -0.0152,
+   "mov1_aj": -0.0623,
+   "mov3": 0.0221,
+   "mov3_aj": -0.0168
+  },
+  {
+   "ticker": "WTRG",
+   "fecha": "2026-11-23T04:35+00:00",
+   "titulo": "Better Dividend Stock for Retirees: Southern Company vs. American Water Works",
+   "titulo_es": null,
+   "url": "https://www.tikr.com/blog/better-dividend-stock-for-retirees-southern-company-vs-american-water-works?ref=yahoofinancedividend&tlnk=yf-261123-rrh6f338",
+   "fuente": "TIKR",
+   "tono": "neutra",
+   "motivos": [],
+   "mov1": -0.0148,
+   "mov1_aj": -0.0619,
+   "mov3": 0.023,
+   "mov3_aj": -0.016
+  },
+  {
+   "ticker": "ED",
+   "fecha": "2026-11-22T16:20+00:00",
+   "titulo": "2 Utility Stocks With Reliable Dividends to Hold for the Next 5 Years",
+   "titulo_es": null,
+   "url": "https://www.fool.com/investing/2026/11/22/2-utility-stocks-with-reliable-dividends-to-hold-for-the-next-5-years/",
+   "fuente": "Motley Fool",
+   "tono": "neutra",
+   "motivos": [],
+   "mov1": -0.0074,
+   "mov1_aj": -0.0545,
+   "mov3": 0.0085,
+   "mov3_aj": -0.0305
+  },
+  {
+   "ticker": "ED",
+   "fecha": "2026-11-22T02:08+00:00",
+   "titulo": "3 US Utility Stocks Built For Higher Interest Rates",
+   "titulo_es": null,
+   "url": "https://finance.yahoo.com/energy/articles/3-us-utility-stocks-built-020816791.html",
+   "fuente": "Simply Wall St.",
+   "tono": "neutra",
+   "motivos": [],
+   "mov1": -0.0074,
+   "mov1_aj": -0.0545,
+   "mov3": 0.0085,
+   "mov3_aj": -0.0305
+  },
+  {
+   "ticker": "ED",
+   "fecha": "2026-11-20T22:20+00:00",
+   "titulo": "How Many Shares of Duke Energy, Consolidated Edison or AEP Pay $1,000 a Month in Dividends?",
+   "titulo_es": null,
+   "url": "https://www.tikr.com/blog/how-many-shares-of-duke-energy-consolidated-edison-or-aep-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261120-22xvhx69",
+   "fuente": "TIKR",
+   "tono": "neutra",
+   "motivos": [],
+   "mov1": -0.0074,
+   "mov1_aj": -0.0545,
+   "mov3": 0.0085,
+   "mov3_aj": -0.0305
+  },
+  {
+   "ticker": "PNR",
+   "fecha": "2026-11-18T14:25+00:00",
+   "titulo": "Pentair Stock: Analyst Estimates & Ratings",
+   "titulo_es": null,
+   "url": "https://www.barchart.com/story/news/8897698/pentair-stock-analyst-estimates-ratings",
+   "fuente": "Barchart",
+   "tono": "neutra",
+   "motivos": [],
+   "mov1": 0.0223,
+   "mov1_aj": 0.0253,
+   "mov3": 0.0262,
+   "mov3_aj": 0.0844
+  }
+ ],
+ "actualizado": "2026-11-29T03:21+00:00"
+}
