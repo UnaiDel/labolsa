@@ -73,6 +73,47 @@ def _tipo(info: dict, esperado: str) -> str:
     return "accion" if esperado != "etf" else "etf"
 
 
+_CAMBIOS: dict = {}
+
+MONETARIOS_ANUAL = ("bpa", "beneficio", "ebitda", "fcf", "flujo_operativo", "dividendos_pagados",
+                    "amortizacion", "ganancia_venta_activos", "deuda_neta", "ffo")
+
+
+def cambio_a_usd(moneda: str | None) -> float:
+    """Tipo de cambio actual de `moneda` a dólares (1 si ya es USD)."""
+    if not moneda or moneda.upper() == "USD":
+        return 1.0
+    moneda = moneda.upper()
+    if moneda not in _CAMBIOS:
+        cierre = yf.Ticker(f"{moneda}USD=X").history(period="5d")["Close"]
+        _CAMBIOS[moneda] = float(cierre.iloc[-1])
+    return _CAMBIOS[moneda]
+
+
+def a_dolares(datos: dict, moneda_cotizacion: str | None, moneda_cuentas: str | None) -> dict:
+    """Pasa a dólares un valor que cotiza fuera de EE. UU. (por ejemplo ITX.MC, en euros).
+
+    Se usa el cambio de hoy para toda la serie: los ratios contra su propia
+    historia (rentabilidad media, PER mediano) no cambian, y el valor de la
+    cartera queda en la misma moneda que el resto.
+    """
+    fx = cambio_a_usd(moneda_cotizacion)
+    if fx != 1.0:
+        for k in ("precio", "maximo_52s", "capitalizacion"):
+            if datos.get(k) is not None:
+                datos[k] = datos[k] * fx
+        datos["dividendos"] = datos["dividendos"] * fx
+        datos["precios"] = datos["precios"] * fx
+        datos["moneda_original"] = moneda_cotizacion
+    fx_c = cambio_a_usd(moneda_cuentas or moneda_cotizacion)
+    if fx_c != 1.0:
+        for fila in datos.get("anual") or []:
+            for k in MONETARIOS_ANUAL:
+                if fila.get(k) is not None:
+                    fila[k] = fila[k] * fx_c
+    return datos
+
+
 def descargar(ticker: str, esperado: str) -> dict:
     t = yf.Ticker(ticker)
     info = t.info or {}
@@ -99,7 +140,7 @@ def descargar(ticker: str, esperado: str) -> dict:
         datos["patrimonio"] = info.get("totalAssets")
         inicio = info.get("fundInceptionDate")
         datos["anio_inicio"] = datetime.fromtimestamp(inicio, timezone.utc).year if inicio else None
-    return datos
+    return a_dolares(datos, info.get("currency"), info.get("financialCurrency"))
 
 
 def descargar_con_reintentos(ticker, esperado, intentos=3, pausa=2.0):

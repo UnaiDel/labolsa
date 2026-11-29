@@ -31,7 +31,7 @@ SCHD VIG DGRO VYM HDV NOBL SDY DVY SPYD DGRW FDVV RDVY VIGI SCHY JEPI
 
 # Valores de la cartera de Unai que no están en las listas anteriores:
 # se descargan siempre para que Mi cartera tenga cotización y dividendo.
-CARTERA = "PHG NVDA META MAIN BAM".split()
+CARTERA = "PHG NVDA META MAIN BAM ITX.MC".split()  # ITX.MC = Inditex en Madrid, se pasa a dólares
 
 
 def todos():

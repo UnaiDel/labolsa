@@ -157,8 +157,8 @@ const MESES=['E','F','M','A','M','J','J','A','S','O','N','D'];
 const KEY='labolsa-cartera';
 let data={valores:[]},view='acc',open=null,cartera=[];
 const store={get(){try{return JSON.parse(localStorage.getItem(KEY))}catch(e){return null}},set(v){try{localStorage.setItem(KEY,JSON.stringify(v))}catch(e){}}};
-const byT=t=>data.valores.find(v=>v.ticker===t);
-const mia=t=>cartera.some(c=>c.t===t);
+const byT=t=>data.valores.find(v=>v.ticker===t)||data.valores.find(v=>v.ticker.split('.')[0]===t);
+const mia=t=>cartera.some(c=>c.t===t||c.t===t.split('.')[0]);
 
 function kpis(){
   const u=data.valores.filter(v=>v.en_universo);
@@ -218,7 +218,7 @@ $('pb').addEventListener('click',e=>{const b=e.target.closest('.x');if(!b)return
 $('exp').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(JSON.stringify(cartera));$('exp').textContent='Copiada'}catch(e){$('exp').textContent='No se pudo copiar'}setTimeout(()=>$('exp').textContent='Copiar cartera',2000)});
 $('imp').addEventListener('change',async e=>{try{const v=JSON.parse(await e.target.files[0].text());if(Array.isArray(v)){cartera=v.filter(c=>c.t&&c.n>0);store.set(cartera);carteraView()}}catch(err){$('cmsg').textContent='El archivo no es una cartera válida.'}});
 
-fetch('datos/ranking.json').then(r=>r.json()).then(d=>{
+fetch('datos/ranking.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(d=>{
   data=d;$('demo').hidden=!d.ejemplo;
   const f=new Date(d.actualizado);$('upd').textContent=`Actualizado el ${f.toLocaleDateString('es-ES',{day:'numeric',month:'long'})} a las ${f.toLocaleTimeString('es-ES',{hour:'2-digit',minute:'2-digit'})}. Nota de 0 a 100: mitad seguridad del dividendo, mitad precio frente a su propia historia.`;
   [...new Set(d.valores.map(v=>v.sector).filter(Boolean))].sort().forEach(s=>{const o=document.createElement('option');o.value=s;o.textContent=s;$('fs').append(o)});
