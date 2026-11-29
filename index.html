@@ -59,6 +59,7 @@ tr.row:hover td{background:var(--soft)}
 .tag.oportunidad_fuerte{background:var(--red);color:#fff;border-color:var(--red)}
 .tag.interesante{color:var(--red)}
 .tag.vigilar{color:var(--grey)}
+.mine{font-size:12px;font-weight:700;color:var(--red);white-space:nowrap}
 .tag.posible_trampa{color:var(--ink);border-style:dashed}
 .det td{background:var(--soft);font-size:14px}
 .det dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(15em,100%),1fr));gap:0 24px;margin:0}
@@ -148,7 +149,7 @@ tr.row:hover td{background:var(--soft)}
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const pct=(x,d=1)=>x==null?'–':(x*100).toLocaleString('es-ES',{minimumFractionDigits:d,maximumFractionDigits:d})+' %';
-const usd=x=>x==null?'–':x.toLocaleString('es-ES',{style:'currency',currency:'USD',maximumFractionDigits:0});
+const usd=x=>x==null?'–':x.toLocaleString('es-ES',{style:'currency',currency:'USD',minimumFractionDigits:Math.abs(x)<100?2:0,maximumFractionDigits:Math.abs(x)<100?2:0});
 const num=(x,d=2)=>x==null?'–':x.toLocaleString('es-ES',{maximumFractionDigits:d});
 const TAG={oportunidad_fuerte:'Oportunidad fuerte',interesante:'Interesante',vigilar:'Vigilar',posible_trampa:'Posible trampa'};
 const NOMBRES={payout:'Payout',cobertura_caja:'Cobertura con caja',deuda:'Deuda',historial:'Historial',crecimiento:'Crecimiento',rentabilidad_relativa:'Rentabilidad vs media',per_relativo:'PER vs histórico',caida_maximo:'Caída desde máximo',comision:'Comisión',historial_fondo:'Años del fondo',tamano:'Tamaño'};
@@ -157,6 +158,7 @@ const KEY='labolsa-cartera';
 let data={valores:[]},view='acc',open=null,cartera=[];
 const store={get(){try{return JSON.parse(localStorage.getItem(KEY))}catch(e){return null}},set(v){try{localStorage.setItem(KEY,JSON.stringify(v))}catch(e){}}};
 const byT=t=>data.valores.find(v=>v.ticker===t);
+const mia=t=>cartera.some(c=>c.t===t);
 
 function kpis(){
   const u=data.valores.filter(v=>v.en_universo);
@@ -168,11 +170,11 @@ function kpis(){
 function ranking(){
   const q=$('fq').value.trim().toLowerCase(),e=$('fe').value,s=$('fs').value,r=+$('fr').value,d=$('fd').checked;
   const orden=v=>(v.en_universo?2000:0)+(v.etiqueta==='posible_trampa'?0:1000)+v.total;
-  const rows=data.valores.slice().sort((a,b)=>orden(b)-orden(a)).filter(v=>(view==='etf')===(v.tipo==='etf')&&(d||v.en_universo)&&(!e||v.etiqueta===e)&&(!s||v.sector===s)&&((v.metricas.rentabilidad||0)>=r)&&(!q||v.ticker.toLowerCase().includes(q)||v.nombre.toLowerCase().includes(q)));
+  const rows=data.valores.slice().sort((a,b)=>orden(b)-orden(a)).filter(v=>(view==='etf')===(v.tipo==='etf')&&(d||v.en_universo||mia(v.ticker))&&(!e||v.etiqueta===e)&&(!s||v.sector===s)&&((v.metricas.rentabilidad||0)>=r)&&(!q||v.ticker.toLowerCase().includes(q)||v.nombre.toLowerCase().includes(q)));
   $('none').hidden=rows.length>0;
   $('tb').innerHTML=rows.map((v,k)=>{
     const m=v.metricas,rel=m.rentabilidad&&m.rentabilidad_media_5a?m.rentabilidad/m.rentabilidad_media_5a-1:null;
-    let h=`<tr class="row" data-t="${esc(v.ticker)}"><td class="rank">${k+1}</td><td><span class="tk">${esc(v.ticker)}</span><span class="nm">${esc(v.nombre)}</span></td>
+    let h=`<tr class="row" data-t="${esc(v.ticker)}"><td class="rank">${k+1}</td><td><span class="tk">${esc(v.ticker)}</span>${mia(v.ticker)?' <span class="mine">en tu cartera</span>':''}<span class="nm">${esc(v.nombre)}</span></td>
     <td><div class="bar" title="Seguridad ${v.seguridad} + precio ${v.precio}"><i class="s" style="width:${v.seguridad}%"></i><i class="p" style="width:${v.precio}%"></i></div></td>
     <td class="n score ${esc(v.etiqueta)}">${v.total}</td><td class="n">${pct(m.rentabilidad)}</td><td class="n hide ${rel>0?'pos':''}">${rel==null?'–':(rel>0?'+':'')+pct(rel,0)}</td><td class="n hide">${m.anios_subiendo??'–'}</td>
     <td class="hide">${v.en_universo?`<span class="tag ${esc(v.etiqueta)}">${TAG[v.etiqueta]}</span>`:`<span class="nm">Fuera: ${esc(v.descartado_por)}</span>`}</td></tr>`;
@@ -195,7 +197,7 @@ function carteraView(){
     if(dv){div+=dv;const ms=v.metricas.meses_pago||[];ms.forEach(x=>mes[x-1]+=dv/ms.length)}
     if(v&&(v.etiqueta==='oportunidad_fuerte'||v.etiqueta==='interesante')&&v.en_universo)al.push(v);
     const g=va!=null?va/co-1:null;
-    return `<tr><td><span class="tk">${esc(c.t)}</span><span class="nm">${v?esc(v.nombre):'Sin datos en el ranking'}</span></td><td class="n hide">${num(c.n,4)}</td><td class="n hide">${usd(co)}</td><td class="n">${usd(va)}</td><td class="n ${g>0?'pos':g<0?'neg':''}">${g==null?'–':(g>0?'+':'')+pct(g)}</td><td class="n">${usd(dv)}</td><td class="n hide">${dv?pct(dv/co):'–'}</td><td>${v?`<span class="tag ${esc(v.etiqueta)}">${TAG[v.etiqueta]}</span>`:''}</td><td><button class="x" data-i="${i}" aria-label="Quitar ${esc(c.t)}">×</button></td></tr>`}).join('')
+    return `<tr><td><span class="tk">${esc(c.t)}</span><span class="nm">${v?esc(v.nombre):'Sin datos en el ranking'}</span></td><td class="n hide">${num(c.n,4)}</td><td class="n hide">${usd(co)}</td><td class="n">${usd(va)}</td><td class="n ${g>0?'pos':g<0?'neg':''}">${g==null?'–':(g>0?'+':'')+pct(g)}</td><td class="n">${usd(dv)}</td><td class="n hide">${dv?pct(dv/co):'–'}</td><td>${!v?'':v.en_universo?`<span class="tag ${esc(v.etiqueta)}">${TAG[v.etiqueta]}</span>`:`<span class="nm" title="${esc(v.descartado_por)}">Fuera del ranking: ${esc(v.descartado_por)}</span>`}</td><td><button class="x" data-i="${i}" aria-label="Quitar ${esc(c.t)}">×</button></td></tr>`}).join('')
     +(cartera.length?`<tr><td><b>Total</b></td><td class="hide"></td><td class="n hide"><b>${usd(coste)}</b></td><td class="n"><b>${usd(valor)}</b></td><td class="n ${valor>=coste?'pos':'neg'}"><b>${coste?(valor>=coste?'+':'')+pct(valor/coste-1):'–'}</b></td><td class="n"><b>${usd(div)}</b></td><td class="n hide"><b>${coste?pct(div/coste):'–'}</b></td><td colspan="2"></td></tr>`:'');
   $('cmsg').textContent=cartera.length?`Cobrarás unos ${usd(div)} al año (${usd(div/12)} al mes de media). Rentabilidad por dividendo de la cartera: ${valor?pct(div/valor):'–'}.`:'';
   $('alerts').innerHTML=al.map(v=>`<div class="alert"><b>${esc(v.ticker)}</b> está en zona de compra: ${TAG[v.etiqueta].toLowerCase()} con ${v.total} puntos y rentabilidad del ${pct(v.metricas.rentabilidad)}.</div>`).join('');

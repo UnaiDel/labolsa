@@ -42,7 +42,11 @@ def puntos_cobertura(v):
     return _escala(v, [(lambda x: x < 0.60, 15), (lambda x: x < 0.80, 10), (lambda x: x <= 1.00, 4)])
 
 
-def puntos_deuda(v):
+def puntos_deuda(v, intensivo=False):
+    """Deuda neta / EBITDA. Utilities y REITs financian sus activos con deuda
+    por la naturaleza del negocio (5-6 veces es lo normal), así que tienen su escala."""
+    if intensivo:
+        return _escala(v, [(lambda x: x < 4.5, 10), (lambda x: x < 5.5, 6), (lambda x: x < 6.5, 3)])
     return _escala(v, [(lambda x: x < 2, 10), (lambda x: x < 3, 6), (lambda x: x < 4, 3)])
 
 
@@ -101,7 +105,8 @@ def puntuar_accion(datos: dict, m: dict) -> dict:
         # Bancos y aseguradoras: el payout de 3 años sustituye a deuda/EBITDA.
         seg["deuda"] = puntos_payout(m.get("payout_3a"))
     else:
-        seg["deuda"] = puntos_deuda(m.get("deuda_ebitda"))
+        intensivo = reit or datos.get("sector") == "Utilities"
+        seg["deuda"] = puntos_deuda(m.get("deuda_ebitda"), intensivo)
     pre = {
         "rentabilidad_relativa": puntos_rentabilidad_relativa(_ratio(m.get("rentabilidad"), m.get("rentabilidad_media_5a"))),
         "per_relativo": puntos_per(_ratio(m.get("per"), m.get("per_mediano_5a"))),

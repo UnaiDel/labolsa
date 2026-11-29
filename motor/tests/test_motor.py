@@ -106,3 +106,21 @@ def test_motor_completo_sin_internet(tmp_path, monkeypatch):
     assert (tmp_path / "ranking.json").exists()
     for v in salida["valores"]:
         assert v["en_universo"] and 0 <= v["total"] <= 100
+
+
+def test_racha_con_pagos_mensuales_desplazados():
+    """Pagador mensual que sube cada año pero tiene 13 pagos un año y 11 el siguiente."""
+    filas = {}
+    for anio in range(2010, 2026):
+        importe = 0.20 * 1.03 ** (anio - 2010)
+        for mes in range(1, 13):
+            filas[pd.Timestamp(anio, mes, 1)] = importe
+    filas[pd.Timestamp(2023, 12, 30)] = 0.20 * 1.03 ** 14  # pago de enero 2024 adelantado
+    del filas[pd.Timestamp(2024, 1, 1)]
+    # 2024 queda plano (no suma) pero no rompe la racha: 15 años menos ese = 14
+    assert metricas.anios_subiendo(pd.Series(filas), HOY) == 14
+
+
+def test_deuda_utilities_y_reits():
+    assert puntuacion.puntos_deuda(5.0) == 0
+    assert puntuacion.puntos_deuda(5.0, intensivo=True) == 6

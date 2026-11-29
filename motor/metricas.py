@@ -40,26 +40,38 @@ def dividendos_anuales(divs: pd.Series, hoy: date | None = None) -> pd.Series:
     return anual[anual.index < hoy.year]
 
 
-def anios_subiendo(divs: pd.Series, hoy: date | None = None) -> int:
-    """Años naturales seguidos (hasta el último completo) con dividendo mayor que el anterior.
+def _serie(divs: pd.Series) -> pd.Series:
+    idx = pd.to_datetime(divs.index)
+    if getattr(idx, "tz", None) is not None:
+        idx = idx.tz_localize(None)
+    return pd.Series(divs.values, index=idx)
 
-    Se tolera una bajada de menos del 1 % para no penalizar redondeos o un pago
-    que cae en otro año por calendario.
+
+def anios_subiendo(divs: pd.Series, hoy: date | None = None) -> int:
+    """Años naturales seguidos (hasta el último completo) en que la empresa subió el dividendo.
+
+    Un año cuenta como subida si sube la suma anual o si sube el pago más alto
+    del año. Así no fallan los casos en que un pago cae en otro año por
+    calendario (por ejemplo, 13 pagos mensuales un año y 11 el siguiente).
+    La racha solo se rompe si ambas cosas bajan más de un 1 %.
     """
     anual = dividendos_anuales(divs, hoy)
     if len(anual) < 2:
         return 0
-    valores = list(anual.sort_index().values)
+    hoy = hoy or date.today()
+    s = _serie(divs)
+    maximo = s[s.index.year < hoy.year].groupby(s.index.year[s.index.year < hoy.year]).max()
+    anios = sorted(anual.index)
     racha = 0
-    for i in range(len(valores) - 1, 0, -1):
-        actual, previo = valores[i], valores[i - 1]
-        if actual <= 0:
-            break
-        if actual > previo:
+    for i in range(len(anios) - 1, 0, -1):
+        a, b = anios[i], anios[i - 1]
+        if b != a - 1 or anual[a] <= 0:
+            break  # un año sin pagos rompe la racha
+        sube = anual[a] > anual[b] * 1.001 or maximo[a] > maximo[b] * 1.001
+        cae = anual[a] < anual[b] * 0.99 and maximo[a] < maximo[b] * 0.99
+        if sube:
             racha += 1
-        elif actual >= previo * 0.99:
-            continue  # año plano por calendario: no suma, pero no rompe la racha
-        else:
+        elif cae:
             break
     return racha
 
