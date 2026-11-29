@@ -101,7 +101,9 @@ td.st{min-width:9em;max-width:16em}
 .tono.positiva{color:var(--ok)}.tono.negativa{color:var(--red)}.tono.neutra{color:var(--grey)}
 @media(max-width:800px){.alerts{grid-template-columns:minmax(0,1fr)}.news li{grid-template-columns:minmax(0,1fr)}}
 .note{font-size:13px;color:var(--grey);margin-top:24px}
+@media(max-width:1100px){.h11{display:none}}
 @media(max-width:900px){.h9{display:none}}
+td.st .nm{white-space:normal;max-width:14em}
 @media(max-width:800px){.top,.pf{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.score.oportunidad_fuerte,.score.interesante{color:var(--red)}table{font-size:13px}th,td{padding:6px 4px}.hide{display:none}.nm{max-width:14ch}.bar{min-width:70px}.score,.rank{font-size:18px}}
 </style>
@@ -154,7 +156,7 @@ td.st{min-width:9em;max-width:16em}
     <p class="sub" id="cmsg"></p>
     <div class="alerts"><div><h3>Alertas positivas</h3><div id="alPos"></div></div><div><h3>Alertas negativas</h3><div id="alNeg"></div></div></div>
     <div class="scroll" style="margin-top:16px"><table>
-      <thead><tr><th>Valor</th><th class="n hide">Acciones</th><th class="n hide">Coste</th><th class="n">Valor</th><th class="n">+/-</th><th class="n">Div./año</th><th class="n hide">Rent. s/coste</th><th>Estado</th><th></th></tr></thead>
+      <thead><tr><th>Valor</th><th class="n hide">Acciones</th><th class="n h11">Precio medio</th><th class="n">Precio hoy</th><th class="n h9">Coste total</th><th class="n">Valor total</th><th class="n">+/-</th><th class="n">Div./año</th><th class="n h9">Rent. s/coste</th><th>Estado</th><th></th></tr></thead>
       <tbody id="pb"></tbody>
     </table></div>
     <p class="empty" id="pnone" hidden>Aún no has añadido activos. Escribe el ticker, cuántas acciones tienes y a qué precio medio las compraste.</p>
@@ -194,6 +196,7 @@ const store={get(){try{return JSON.parse(localStorage.getItem(KEY))}catch(e){ret
 const byT=t=>data.valores.find(v=>v.ticker===t)||data.valores.find(v=>v.ticker.split('.')[0]===t);
 const mia=t=>cartera.some(c=>c.t===t||c.t===t.split('.')[0]);
 const tick=t=>{const c=cartera.find(c=>c.t===t||c.t===t.split('.')[0]);return c?c.t:t};
+const usd2=x=>x==null?'–':x.toLocaleString('es-ES',{style:'currency',currency:'USD',minimumFractionDigits:2,maximumFractionDigits:2});
 const monedaDe=(c,v)=>c.m||v?.moneda_original||'USD';
 const safe=u=>/^https?:\/\//i.test(u||'')?u:'#';
 
@@ -239,8 +242,8 @@ function carteraView(){
     if(v&&(v.avisos||[]).includes('beneficio_cayendo'))neg.push(`<b>${esc(c.t)}</b> tiene el beneficio por acción a la baja (${pct(v.metricas.tendencia_bpa,0)} en 3 años).`);
     if(news)news.filter(n=>tick(n.ticker)===c.t&&n.tono!=='neutra'&&Date.now()-new Date(n.fecha)<7*864e5).forEach(n=>(n.tono==='positiva'?pos:neg).push(`<b>${esc(c.t)}</b> · noticia: <a href="${esc(safe(n.url))}" target="_blank" rel="noopener">${esc(n.titulo)}</a> <span class="meta">(${esc(n.motivos.join(', '))})</span>`));
     const g=va!=null&&co?va/co-1:null;
-    return `<tr><td><span class="tk">${esc(c.t)}</span><span class="nm">${v?esc(v.nombre):'Sin datos en el ranking'}</span></td><td class="n hide">${num(c.n,4)}</td><td class="n hide">${usd(co)}${mo!=='USD'?`<span class="nm">${num(c.p*c.n)} ${esc(mo)}</span>`:''}</td><td class="n">${usd(va)}</td><td class="n ${g>0?'pos':g<0?'neg':''}">${g==null?'–':(g>0?'+':'')+pct(g)}</td><td class="n">${usd(dv)}</td><td class="n hide">${dv&&co?pct(dv/co):'–'}</td><td>${!v?'':v.en_universo?`<span class="tag ${esc(v.etiqueta)}">${TAG[v.etiqueta]}</span>`:`<span class="nm" title="${esc(v.descartado_por)}">Fuera del ranking: ${esc(v.descartado_por)}</span>`}</td><td><button class="x" data-i="${i}" aria-label="Quitar ${esc(c.t)}">×</button></td></tr>`}).join('')
-    +(cartera.length?`<tr><td><b>Total</b></td><td class="hide"></td><td class="n hide"><b>${usd(coste)}</b></td><td class="n"><b>${usd(valor)}</b></td><td class="n ${valor>=coste?'pos':'neg'}"><b>${coste?(valor>=coste?'+':'')+pct(valor/coste-1):'–'}</b></td><td class="n"><b>${usd(div)}</b></td><td class="n hide"><b>${coste?pct(div/coste):'–'}</b></td><td colspan="2"></td></tr>`:'');
+    return `<tr><td><span class="tk">${esc(c.t)}</span><span class="nm">${v?esc(v.nombre):'Sin datos en el ranking'}</span></td><td class="n hide">${num(c.n,4)}</td><td class="n h11">${mo==='USD'?usd2(c.p):num(c.p,2)+' '+esc(mo)}</td><td class="n">${usd2(px)}</td><td class="n h9">${usd(co)}${mo!=='USD'?`<span class="nm">${num(c.p*c.n)} ${esc(mo)}</span>`:''}</td><td class="n">${usd(va)}</td><td class="n ${g>0?'pos':g<0?'neg':''}">${g==null?'–':(g>0?'+':'')+pct(g)}</td><td class="n">${usd(dv)}</td><td class="n h9">${dv&&co?pct(dv/co):'–'}</td><td class="st">${!v?'':v.en_universo?`<span class="tag ${esc(v.etiqueta)}">${TAG[v.etiqueta]}</span>`:`<span class="nm" title="${esc(v.descartado_por)}">Fuera del ranking: ${esc(v.descartado_por)}</span>`}</td><td><button class="x" data-i="${i}" aria-label="Quitar ${esc(c.t)}">×</button></td></tr>`}).join('')
+    +(cartera.length?`<tr><td><b>Total</b></td><td class="hide"></td><td class="h11"></td><td></td><td class="n h9"><b>${usd(coste)}</b></td><td class="n"><b>${usd(valor)}</b></td><td class="n ${valor>=coste?'pos':'neg'}"><b>${coste?(valor>=coste?'+':'')+pct(valor/coste-1):'–'}</b></td><td class="n"><b>${usd(div)}</b></td><td class="n h9"><b>${coste?pct(div/coste):'–'}</b></td><td colspan="2"></td></tr>`:'');
   $('cmsg').textContent=cartera.length?`Cobrarás unos ${usd(div)} al año (${usd(div/12)} al mes de media). Rentabilidad por dividendo de la cartera: ${valor?pct(div/valor):'–'}.`:'';
   Object.entries(sec).forEach(([k,x])=>{if(valor&&x/valor>.25)neg.push(`Concentración: <b>${esc(k)}</b> pesa un ${pct(x/valor,0)} de la cartera (máximo recomendado 25 %).`)});
   vals.forEach(([t,x])=>{if(valor&&x/valor>.10)neg.push(`Concentración: <b>${esc(t)}</b> pesa un ${pct(x/valor,0)} de la cartera (máximo recomendado 10 %).`)});
