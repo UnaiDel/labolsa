@@ -8,6 +8,7 @@ Si el traductor falla, el titular se queda en inglés y se reintenta otro día.
 from __future__ import annotations
 
 import json
+import os
 import time
 from pathlib import Path
 
@@ -49,6 +50,10 @@ def traducir(textos: list[str], cache: dict, traductor=None) -> dict:
     """
     pendientes = [t for t in dict.fromkeys(textos) if t and t not in cache]
     if not pendientes:
+        return cache
+    if traductor is None and not os.environ.get("TRADUCIR"):
+        # Desactivado (29-11-2026): el traductor gratuito bloquea a GitHub y Unai
+        # prefirió el botón «Traducir» de la web. Se activa con TRADUCIR=1.
         return cache
     if traductor is None:
         try:
