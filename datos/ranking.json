@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T01:47+00:00",
+ "actualizado": "2026-11-29T01:55+00:00",
  "valores": [
   {
    "ticker": "INTU",
@@ -6131,6 +6131,48 @@
    "faltan": []
   },
   {
+   "ticker": "ITX.MC",
+   "nombre": "Industria de Diseño Textil, S.A.",
+   "tipo": "accion",
+   "sector": "Consumer Cyclical",
+   "cotizacion": 64.3406,
+   "metricas": {
+    "rentabilidad": 0.0298,
+    "rentabilidad_media_5a": 0.0319,
+    "anios_subiendo": 15,
+    "crecimiento_5a": 0.1914,
+    "caida_maximo": 0.0355,
+    "dividendo_12m": 1.9201,
+    "meses_pago": [
+     4,
+     10
+    ],
+    "payout": 0.8416,
+    "per": 29.3935,
+    "per_mediano_5a": 25.2879,
+    "cobertura_caja": 0.8029,
+    "deuda_ebitda": 0.0709,
+    "payout_3a": 0.7851
+   },
+   "en_universo": true,
+   "descartado_por": null,
+   "seguridad": 29,
+   "precio": 4,
+   "total": 33,
+   "etiqueta": "posible_trampa",
+   "detalle": {
+    "payout": 3,
+    "cobertura_caja": 4,
+    "historial": 7,
+    "crecimiento": 5,
+    "deuda": 10,
+    "rentabilidad_relativa": 4,
+    "per_relativo": 0,
+    "caida_maximo": 0
+   },
+   "faltan": []
+  },
+  {
    "ticker": "AMGN",
    "nombre": "Amgen Inc.",
    "tipo": "accion",
@@ -9494,7 +9536,7 @@
      5
     ],
     "payout": 0.3665,
-    "per": 32.3871,
+    "per": 29.5176,
     "per_mediano_5a": null,
     "cobertura_caja": 0.6508,
     "deuda_ebitda": 1.5588,
