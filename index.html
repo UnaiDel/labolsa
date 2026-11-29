@@ -98,6 +98,7 @@ td.st{min-width:9em;max-width:16em}
 .news a:hover{text-decoration:underline}
 .news .meta{font-size:13px;color:var(--grey)}
 .tono{font-size:12px;font-weight:700;padding:1px 6px;border:1px solid currentColor;white-space:nowrap}
+.news a.tr{font-size:13px;font-weight:400;color:var(--grey);text-decoration:underline}
 .mov{font-size:13px;font-weight:700;white-space:nowrap;margin-left:6px}
 .mov.pos{color:var(--ok)}.mov.neg{color:var(--red)}
 .tono.positiva{color:var(--ok)}.tono.negativa{color:var(--red)}.tono.neutra{color:var(--grey)}
@@ -277,7 +278,7 @@ function carteraView(){
 
 let patron=null;
 const movTxt=(x,d)=>x==null?'':`<span class="mov ${x>0?'pos':'neg'}">${x>0?'+':''}${pct(x)} ${d}</span>`;
-const titulo=n=>`<a href="${esc(safe(n.url))}" target="_blank" rel="noopener" title="${esc('Original: '+n.titulo)}">${esc(n.titulo_es||n.titulo)}</a>`;
+const titulo=n=>`<a href="${esc(safe(n.url))}" target="_blank" rel="noopener" title="${esc('Original: '+n.titulo)}">${esc(n.titulo_es||n.titulo)}</a>`+(n.titulo_es?'':` <a class="tr" href="https://translate.google.com/?sl=en&tl=es&op=translate&text=${encodeURIComponent(n.titulo)}" target="_blank" rel="noopener">Traducir</a>`);
 const itemNoticia=n=>`<li><div class="meta">${new Date(n.fecha).toLocaleDateString('es-ES',{day:'numeric',month:'short'})}<br><span class="tk">${esc(tick(n.ticker))}</span></div><div><span class="tono ${esc(n.tono)}">${n.tono[0].toUpperCase()+n.tono.slice(1)}</span> ${titulo(n)}<div class="meta">${esc(n.fuente||'')}${(n.motivos||[]).length?' · '+esc(n.motivos.join(', ')):''} ${movTxt(n.mov1_aj,'en 1 día')} ${movTxt(n.mov3_aj,'en 3 días')}</div></div></li>`;
 function patronView(){
   if(!patron){$('pupd').textContent='El patrón aparecerá tras la próxima actualización diaria.';$('pt').innerHTML='';return}
