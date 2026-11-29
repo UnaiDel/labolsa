@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>La Bolsa: dividendos</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: herramienta personal de inversión, tono de mesa de mercados
+   IDEA un tablón de cotizaciones suizo: ranking estricto, números grandes colgando a la izquierda
+   PICTURE el propio ranking: cada valor con su barra de nota (seguridad negro + precio rojo) sobre 100
+   COLOUR blanco, negro, rojo señal #e4002b, un gris; noche #0e0e0e
+   TYPE Archivo ancho 112 peso 800 para cifras y títulos + Archivo para texto
+   LAYOUT portátil: título y cifras clave en una fila, filtros, ranking a todo el ancho; móvil: apilado, filas compactas */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#0b0b0b,#f2f2f2);--grey:light-dark(#6b6b6b,#9a9a9a);--line:light-dark(#dcdcdc,#2c2c2c);--soft:light-dark(#f4f4f4,#191919);--red:#e4002b;--seg:light-dark(#0b0b0b,#f2f2f2);--ok:light-dark(#0a7a3d,#3fc27a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 Archivo,system-ui,sans-serif;overflow-x:clip;margin:0}
+.band{padding-block:clamp(20px,3vw,40px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+header{border-top:8px solid var(--ink)}
+.top{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px;align-items:end}
+h1{font-stretch:112%;font-weight:800;font-size:clamp(32px,4.4vw,50px);line-height:1.05;letter-spacing:-.02em;margin:0}
+h2{font-stretch:112%;font-weight:800;font-size:24px;letter-spacing:-.01em;margin:0 0 12px}
+.sub{color:var(--grey);margin:8px 0 0}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(8em,1fr));gap:16px}
+.kpi b{display:block;font-stretch:112%;font-weight:800;font-size:clamp(28px,3.4vw,40px);line-height:1;font-variant-numeric:tabular-nums}
+.kpi span{color:var(--grey);font-size:14px}
+.kpi.r b{color:var(--red)}
+.demo{background:var(--red);color:#fff;padding:8px 12px;font-size:14px;margin-top:16px}
+nav{display:flex;gap:0;border-bottom:2px solid var(--ink);margin-top:24px;flex-wrap:wrap}
+nav button{font:inherit;font-weight:700;background:none;border:0;color:var(--grey);padding:12px 16px;cursor:pointer;border-bottom:4px solid transparent;margin-bottom:-2px;min-height:44px}
+nav button[aria-selected=true]{color:var(--ink);border-color:var(--red)}
+nav button:hover{color:var(--ink)}
+.filters{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin:16px 0}
+label{font-size:14px;color:var(--grey);display:grid;gap:4px}
+input,select{font:16px Archivo,system-ui,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--ink);padding:8px 10px;min-height:44px}
+input[type=checkbox]{min-height:0;width:18px;height:18px}
+.chk{display:flex;align-items:center;gap:8px;color:var(--ink)}
+.btn{font:inherit;font-weight:700;background:var(--ink);color:var(--bg);border:0;padding:10px 16px;min-height:44px;cursor:pointer}
+.btn.ghost{background:none;color:var(--ink);border:1px solid var(--ink)}
+.btn:hover{background:var(--red);color:#fff}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th{text-align:left;font-weight:700;font-size:13px;color:var(--grey);padding:8px 10px;border-bottom:1px solid var(--ink);white-space:nowrap}
+td{padding:10px;border-bottom:1px solid var(--line);vertical-align:middle}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.row{cursor:pointer}
+tr.row:hover td{background:var(--soft)}
+.rank{font-stretch:112%;font-weight:800;font-size:22px;color:var(--grey);width:3ch}
+.tk{font-weight:800;font-stretch:112%;font-size:17px}
+.nm{color:var(--grey);font-size:13px;display:block;max-width:26ch;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bar{display:flex;height:14px;width:100%;min-width:120px;background:var(--soft)}
+.bar i{display:block;height:100%}
+.bar .s{background:var(--seg)}.bar .p{background:var(--red)}
+.score{font-stretch:112%;font-weight:800;font-size:22px}
+.tag{font-size:13px;font-weight:700;padding:2px 8px;white-space:nowrap;border:1px solid currentColor}
+.tag.oportunidad_fuerte{background:var(--red);color:#fff;border-color:var(--red)}
+.tag.interesante{color:var(--red)}
+.tag.vigilar{color:var(--grey)}
+.tag.posible_trampa{color:var(--ink);border-style:dashed}
+.det td{background:var(--soft);font-size:14px}
+.det dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(15em,100%),1fr));gap:0 24px;margin:0}
+.det dl div{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding:4px 0}
+.det dt{color:var(--grey)}.det dd{margin:0;font-variant-numeric:tabular-nums;font-weight:700}
+.legend{display:flex;gap:16px;font-size:14px;color:var(--grey);flex-wrap:wrap}
+.legend i{display:inline-block;width:12px;height:12px;margin-right:6px;vertical-align:-1px}
+.empty{padding:32px 0;color:var(--grey)}
+.pf{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;margin-top:24px}
+.months{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;align-items:end;height:160px;border-bottom:1px solid var(--ink)}
+.months div{background:var(--ink);position:relative}
+.months div.hi{background:var(--red)}
+.mlab{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;font-size:13px;color:var(--grey);text-align:center;margin-top:4px}
+.hbar{display:grid;grid-template-columns:9em minmax(0,1fr) 4em;gap:10px;align-items:center;font-size:14px;margin-bottom:6px}
+.hbar span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.hbar b{display:block;height:12px;background:var(--ink)}
+.add{display:flex;flex-wrap:wrap;gap:12px;align-items:end}
+.add input{width:9em}
+.pos{color:var(--ok)}.neg{color:var(--red)}
+.x{background:none;border:0;color:var(--grey);font-size:20px;cursor:pointer;min-width:44px;min-height:44px}
+.x:hover{color:var(--red)}
+.alert{border-left:6px solid var(--red);padding:10px 14px;background:var(--soft);margin:16px 0}
+.note{font-size:13px;color:var(--grey);margin-top:24px}
+@media(max-width:800px){.top,.pf{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.score.oportunidad_fuerte,.score.interesante{color:var(--red)}table{font-size:13px}th,td{padding:6px 4px}.hide{display:none}.nm{max-width:14ch}.bar{min-width:70px}.score,.rank{font-size:18px}}
+</style>
+
+<header class="band"><div class="wrap">
+  <div class="top">
+    <div>
+      <h1 id="title">Oportunidades por dividendo en EE. UU.</h1>
+      <p class="sub" id="upd">Cargando datos…</p>
+    </div>
+    <div class="kpis" id="kpis"></div>
+  </div>
+  <div class="demo" id="demo" hidden>Datos de ejemplo con empresas inventadas (EJA, EJB…). Se sustituirán por datos reales cuando el motor se ejecute cada noche.</div>
+  <nav role="tablist">
+    <button role="tab" data-v="acc" aria-selected="true">Acciones y REITs</button>
+    <button role="tab" data-v="etf" aria-selected="false">ETFs</button>
+    <button role="tab" data-v="cartera" aria-selected="false">Mi cartera</button>
+  </nav>
+</div></header>
+
+<main class="band" style="padding-top:0"><div class="wrap">
+  <section id="vRanking">
+    <div class="filters">
+      <label>Buscar<input id="fq" placeholder="Ticker o nombre"></label>
+      <label>Nota<select id="fe"><option value="">Todas</option><option value="oportunidad_fuerte">Oportunidad fuerte</option><option value="interesante">Interesante</option><option value="vigilar">Vigilar</option><option value="posible_trampa">Posible trampa</option></select></label>
+      <label>Sector<select id="fs"><option value="">Todos</option></select></label>
+      <label>Rentabilidad mín.<select id="fr"><option value="0">Cualquiera</option><option value="0.02">2 %</option><option value="0.03">3 %</option><option value="0.04">4 %</option><option value="0.05">5 %</option></select></label>
+      <label class="chk"><input type="checkbox" id="fd"> Ver descartados</label>
+    </div>
+    <div class="legend"><span><i style="background:var(--seg)"></i>Seguridad (máx. 50)</span><span><i style="background:var(--red)"></i>Precio (máx. 50)</span><span>Pulsa una fila para ver el detalle</span></div>
+    <div class="scroll"><table>
+      <thead><tr><th>#</th><th>Valor</th><th style="width:30%">Nota</th><th class="n"></th><th class="n">Rent.</th><th class="n hide">vs media 5a</th><th class="n hide">Años</th><th class="hide">Estado</th></tr></thead>
+      <tbody id="tb"></tbody>
+    </table></div>
+    <p class="empty" id="none" hidden>Ningún valor cumple estos filtros.</p>
+  </section>
+
+  <section id="vCartera" hidden>
+    <form class="add" id="addf" style="margin-top:20px">
+      <label>Ticker<input id="at" required placeholder="KO" autocomplete="off"></label>
+      <label>Acciones<input id="an" type="number" step="any" min="0" required placeholder="10"></label>
+      <label>Precio medio ($)<input id="ap" type="number" step="any" min="0" required placeholder="58,40"></label>
+      <button class="btn">Añadir</button>
+      <button class="btn ghost" type="button" id="exp">Copiar cartera</button>
+      <label class="btn ghost" style="color:var(--ink);display:inline-flex;align-items:center">Importar<input type="file" id="imp" accept=".json" hidden></label>
+    </form>
+    <p class="sub" id="cmsg"></p>
+    <div id="alerts"></div>
+    <div class="scroll" style="margin-top:16px"><table>
+      <thead><tr><th>Valor</th><th class="n hide">Acciones</th><th class="n hide">Coste</th><th class="n">Valor</th><th class="n">+/-</th><th class="n">Div./año</th><th class="n hide">Rent. s/coste</th><th>Estado</th><th></th></tr></thead>
+      <tbody id="pb"></tbody>
+    </table></div>
+    <p class="empty" id="pnone" hidden>Aún no has añadido activos. Escribe el ticker, cuántas acciones tienes y a qué precio medio las compraste.</p>
+    <div class="pf">
+      <div><h2>Dividendos por mes</h2><div class="months" id="mo"></div><div class="mlab" id="ml"></div></div>
+      <div><h2>Peso por sector</h2><div id="sec"></div></div>
+    </div>
+  </section>
+  <p class="note">Herramienta de filtrado, no recomendación de inversión. Datos de Yahoo Finance, actualizados una vez al día tras el cierre de Wall Street.</p>
+</div></main>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pct=(x,d=1)=>x==null?'–':(x*100).toLocaleString('es-ES',{minimumFractionDigits:d,maximumFractionDigits:d})+' %';
+const usd=x=>x==null?'–':x.toLocaleString('es-ES',{style:'currency',currency:'USD',maximumFractionDigits:0});
+const num=(x,d=2)=>x==null?'–':x.toLocaleString('es-ES',{maximumFractionDigits:d});
+const TAG={oportunidad_fuerte:'Oportunidad fuerte',interesante:'Interesante',vigilar:'Vigilar',posible_trampa:'Posible trampa'};
+const NOMBRES={payout:'Payout',cobertura_caja:'Cobertura con caja',deuda:'Deuda',historial:'Historial',crecimiento:'Crecimiento',rentabilidad_relativa:'Rentabilidad vs media',per_relativo:'PER vs histórico',caida_maximo:'Caída desde máximo',comision:'Comisión',historial_fondo:'Años del fondo',tamano:'Tamaño'};
+const MESES=['E','F','M','A','M','J','J','A','S','O','N','D'];
+const KEY='labolsa-cartera';
+let data={valores:[]},view='acc',open=null,cartera=[];
+const store={get(){try{return JSON.parse(localStorage.getItem(KEY))}catch(e){return null}},set(v){try{localStorage.setItem(KEY,JSON.stringify(v))}catch(e){}}};
+const byT=t=>data.valores.find(v=>v.ticker===t);
+
+function kpis(){
+  const u=data.valores.filter(v=>v.en_universo);
+  const f=u.filter(v=>v.etiqueta==='oportunidad_fuerte').length,i=u.filter(v=>v.etiqueta==='interesante').length;
+  $('kpis').innerHTML=`<div class="kpi r"><b>${f}</b><span>oportunidades fuertes</span></div><div class="kpi"><b>${i}</b><span>interesantes</span></div><div class="kpi"><b>${u.length}</b><span>valores analizados</span></div>`;
+  $('title').textContent=f===1?'1 oportunidad fuerte por dividendo hoy':f?`${f} oportunidades fuertes por dividendo hoy`:'Oportunidades por dividendo en EE. UU.';
+}
+
+function ranking(){
+  const q=$('fq').value.trim().toLowerCase(),e=$('fe').value,s=$('fs').value,r=+$('fr').value,d=$('fd').checked;
+  const orden=v=>(v.en_universo?2000:0)+(v.etiqueta==='posible_trampa'?0:1000)+v.total;
+  const rows=data.valores.slice().sort((a,b)=>orden(b)-orden(a)).filter(v=>(view==='etf')===(v.tipo==='etf')&&(d||v.en_universo)&&(!e||v.etiqueta===e)&&(!s||v.sector===s)&&((v.metricas.rentabilidad||0)>=r)&&(!q||v.ticker.toLowerCase().includes(q)||v.nombre.toLowerCase().includes(q)));
+  $('none').hidden=rows.length>0;
+  $('tb').innerHTML=rows.map((v,k)=>{
+    const m=v.metricas,rel=m.rentabilidad&&m.rentabilidad_media_5a?m.rentabilidad/m.rentabilidad_media_5a-1:null;
+    let h=`<tr class="row" data-t="${esc(v.ticker)}"><td class="rank">${k+1}</td><td><span class="tk">${esc(v.ticker)}</span><span class="nm">${esc(v.nombre)}</span></td>
+    <td><div class="bar" title="Seguridad ${v.seguridad} + precio ${v.precio}"><i class="s" style="width:${v.seguridad}%"></i><i class="p" style="width:${v.precio}%"></i></div></td>
+    <td class="n score ${esc(v.etiqueta)}">${v.total}</td><td class="n">${pct(m.rentabilidad)}</td><td class="n hide ${rel>0?'pos':''}">${rel==null?'–':(rel>0?'+':'')+pct(rel,0)}</td><td class="n hide">${m.anios_subiendo??'–'}</td>
+    <td class="hide">${v.en_universo?`<span class="tag ${esc(v.etiqueta)}">${TAG[v.etiqueta]}</span>`:`<span class="nm">Fuera: ${esc(v.descartado_por)}</span>`}</td></tr>`;
+    if(open===v.ticker)h+=`<tr class="det"><td colspan="8">${detalle(v)}</td></tr>`;
+    return h}).join('');
+}
+
+function detalle(v){
+  const m=v.metricas,p=Object.entries(v.detalle).map(([k,x])=>`<div><dt>${NOMBRES[k]||esc(k)}</dt><dd>${x==null?'sin dato':x+' pts'}</dd></div>`).join('');
+  const dato=[['Cotización',usd(v.cotizacion)],['Dividendo 12 meses',m.dividendo_12m?'$'+num(m.dividendo_12m):'–'],['Rentabilidad media 5 años',pct(m.rentabilidad_media_5a)],['Crecimiento dividendo 5a',pct(m.crecimiento_5a)],['Payout',pct(m.payout,0)],['Cobertura con caja',pct(m.cobertura_caja,0)],['Deuda neta / EBITDA',num(m.deuda_ebitda,1)],['PER / mediana',m.per?num(m.per,1)+' / '+num(m.per_mediano_5a,1):'–'],['Caída desde máximo 52s',pct(m.caida_maximo,0)]].filter(x=>x[1]!=='–').map(([a,b])=>`<div><dt>${a}</dt><dd>${b}</dd></div>`).join('');
+  return `<dl>${dato}</dl><h2 style="font-size:16px;margin:12px 0 6px">Puntos: seguridad ${v.seguridad}, precio ${v.precio}</h2><dl>${p}</dl>${v.faltan.length?`<p class="sub">Faltan datos para: ${v.faltan.map(k=>NOMBRES[k]||esc(k)).join(', ')} (puntúan 0).</p>`:''}`;
+}
+
+function carteraView(){
+  let coste=0,valor=0,div=0;const mes=Array(12).fill(0),sec={},al=[];
+  $('pnone').hidden=cartera.length>0;
+  $('pb').innerHTML=cartera.map((c,i)=>{
+    const v=byT(c.t),px=v?.cotizacion,va=px!=null?px*c.n:null,co=c.p*c.n,dv=v?(v.metricas.dividendo_12m||0)*c.n:null;
+    coste+=co;if(va!=null){valor+=va;const sk=v.sector||'Otros';sec[sk]=(sec[sk]||0)+va}
+    if(dv){div+=dv;const ms=v.metricas.meses_pago||[];ms.forEach(x=>mes[x-1]+=dv/ms.length)}
+    if(v&&(v.etiqueta==='oportunidad_fuerte'||v.etiqueta==='interesante')&&v.en_universo)al.push(v);
+    const g=va!=null?va/co-1:null;
+    return `<tr><td><span class="tk">${esc(c.t)}</span><span class="nm">${v?esc(v.nombre):'Sin datos en el ranking'}</span></td><td class="n hide">${num(c.n,4)}</td><td class="n hide">${usd(co)}</td><td class="n">${usd(va)}</td><td class="n ${g>0?'pos':g<0?'neg':''}">${g==null?'–':(g>0?'+':'')+pct(g)}</td><td class="n">${usd(dv)}</td><td class="n hide">${dv?pct(dv/co):'–'}</td><td>${v?`<span class="tag ${esc(v.etiqueta)}">${TAG[v.etiqueta]}</span>`:''}</td><td><button class="x" data-i="${i}" aria-label="Quitar ${esc(c.t)}">×</button></td></tr>`}).join('')
+    +(cartera.length?`<tr><td><b>Total</b></td><td class="hide"></td><td class="n hide"><b>${usd(coste)}</b></td><td class="n"><b>${usd(valor)}</b></td><td class="n ${valor>=coste?'pos':'neg'}"><b>${coste?(valor>=coste?'+':'')+pct(valor/coste-1):'–'}</b></td><td class="n"><b>${usd(div)}</b></td><td class="n hide"><b>${coste?pct(div/coste):'–'}</b></td><td colspan="2"></td></tr>`:'');
+  $('cmsg').textContent=cartera.length?`Cobrarás unos ${usd(div)} al año (${usd(div/12)} al mes de media). Rentabilidad por dividendo de la cartera: ${valor?pct(div/valor):'–'}.`:'';
+  $('alerts').innerHTML=al.map(v=>`<div class="alert"><b>${esc(v.ticker)}</b> está en zona de compra: ${TAG[v.etiqueta].toLowerCase()} con ${v.total} puntos y rentabilidad del ${pct(v.metricas.rentabilidad)}.</div>`).join('');
+  const mx=Math.max(...mes,1),top=mes.indexOf(Math.max(...mes));
+  $('mo').innerHTML=mes.map((x,i)=>`<div class="${i===top&&x>0?'hi':''}" style="height:${x/mx*100}%" title="${usd(x)}"></div>`).join('');
+  $('ml').innerHTML=MESES.map(x=>`<span>${x}</span>`).join('');
+  const se=Object.entries(sec).sort((a,b)=>b[1]-a[1]);
+  $('sec').innerHTML=se.length?se.map(([k,x])=>`<div class="hbar"><span>${esc(k)}</span><b style="width:${x/valor*100}%"></b><span>${pct(x/valor,0)}</span></div>`).join(''):'<p class="sub">Aparecerá al añadir activos.</p>';
+}
+
+function setView(v){view=v;document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-selected',b.dataset.v===v));$('vRanking').hidden=v==='cartera';$('vCartera').hidden=v!=='cartera';v==='cartera'?carteraView():ranking();if(location.hash!=='#'+v)history.replaceState(null,'','#'+v)}
+
+document.querySelector('nav').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setView(b.dataset.v)});
+['fq','fe','fs','fr','fd'].forEach(id=>$(id).addEventListener('input',ranking));
+$('tb').addEventListener('click',e=>{const r=e.target.closest('tr.row');if(!r)return;open=open===r.dataset.t?null:r.dataset.t;ranking()});
+$('addf').addEventListener('submit',e=>{e.preventDefault();const t=$('at').value.trim().toUpperCase(),n=+$('an').value,p=+$('ap').value;if(!t||!(n>0))return;const ex=cartera.find(c=>c.t===t);if(ex){const tot=ex.n+n;ex.p=(ex.p*ex.n+p*n)/tot;ex.n=tot}else cartera.push({t,n,p});store.set(cartera);e.target.reset();carteraView()});
+$('pb').addEventListener('click',e=>{const b=e.target.closest('.x');if(!b)return;cartera.splice(+b.dataset.i,1);store.set(cartera);carteraView()});
+$('exp').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(JSON.stringify(cartera));$('exp').textContent='Copiada'}catch(e){$('exp').textContent='No se pudo copiar'}setTimeout(()=>$('exp').textContent='Copiar cartera',2000)});
+$('imp').addEventListener('change',async e=>{try{const v=JSON.parse(await e.target.files[0].text());if(Array.isArray(v)){cartera=v.filter(c=>c.t&&c.n>0);store.set(cartera);carteraView()}}catch(err){$('cmsg').textContent='El archivo no es una cartera válida.'}});
+
+fetch('datos/ranking.json').then(r=>r.json()).then(d=>{
+  data=d;$('demo').hidden=!d.ejemplo;
+  const f=new Date(d.actualizado);$('upd').textContent=`Actualizado el ${f.toLocaleDateString('es-ES',{day:'numeric',month:'long'})} a las ${f.toLocaleTimeString('es-ES',{hour:'2-digit',minute:'2-digit'})}. Nota de 0 a 100: mitad seguridad del dividendo, mitad precio frente a su propia historia.`;
+  [...new Set(d.valores.map(v=>v.sector).filter(Boolean))].sort().forEach(s=>{const o=document.createElement('option');o.value=s;o.textContent=s;$('fs').append(o)});
+  cartera=store.get()||(d.ejemplo?[['EJA',40,.95],['EJR',25,1.12],['EJP',60,.9],['ETFC',12,.85]].map(([t,n,k])=>({t,n,p:Math.round((byT(t)?.cotizacion||100)*k*100)/100})):[]);
+  kpis();const h=location.hash.slice(1);setView(['acc','etf','cartera'].includes(h)?h:'acc');
+}).catch(()=>{$('upd').textContent='No se pudieron cargar los datos del ranking.'});
+}
+</script>
