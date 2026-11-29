@@ -37,7 +37,7 @@ jobs:
         run: |
           git config user.name "labolsa-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add datos/ranking.json datos/noticias.json
+          git add datos/ranking.json datos/noticias.json datos/historial_noticias.json datos/patrones.json datos/traducciones.json
           git diff --cached --quiet || git commit -m "Datos del $(date -u +%Y-%m-%d)"
           git pull --rebase origin main
           git push

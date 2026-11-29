@@ -98,6 +98,8 @@ td.st{min-width:9em;max-width:16em}
 .news a:hover{text-decoration:underline}
 .news .meta{font-size:13px;color:var(--grey)}
 .tono{font-size:12px;font-weight:700;padding:1px 6px;border:1px solid currentColor;white-space:nowrap}
+.mov{font-size:13px;font-weight:700;white-space:nowrap;margin-left:6px}
+.mov.pos{color:var(--ok)}.mov.neg{color:var(--red)}
 .tono.positiva{color:var(--ok)}.tono.negativa{color:var(--red)}.tono.neutra{color:var(--grey)}
 @media(max-width:800px){.alerts{grid-template-columns:minmax(0,1fr)}.news li{grid-template-columns:minmax(0,1fr)}}
 .note{font-size:13px;color:var(--grey);margin-top:24px}
@@ -122,6 +124,7 @@ td.st .nm{white-space:normal;max-width:14em}
     <button role="tab" data-v="etf" aria-selected="false">ETFs</button>
     <button role="tab" data-v="cartera" aria-selected="false">Mi cartera</button>
     <button role="tab" data-v="noticias" aria-selected="false">Noticias</button>
+    <button role="tab" data-v="patron" aria-selected="false">Patrón</button>
   </nav>
 </div></header>
 
@@ -169,10 +172,26 @@ td.st .nm{white-space:normal;max-width:14em}
     <div class="filters">
       <label>Tono<select id="nt"><option value="">Todas</option><option value="positiva">Positivas</option><option value="negativa">Negativas</option><option value="neutra">Neutras</option></select></label>
       <label>Valores<select id="na"><option value="cartera">Mi cartera</option><option value="op">Mi cartera y oportunidades</option><option value="todo">Todos</option></select></label>
+      <label class="chk"><input type="checkbox" id="ng"> Solo grandes movimientos</label>
     </div>
     <p class="sub" id="nupd"></p>
     <ul class="news" id="nl"></ul>
-    <p class="note">El tono se decide por palabras clave del titular (subida o recorte del dividendo, previsiones, rebajas de rating, demandas…). Es orientativo: lee la noticia antes de decidir.</p>
+    <p class="note">El tono se decide por palabras clave del titular original en inglés (subida o recorte del dividendo, previsiones, rebajas de rating, demandas…). La traducción es automática; pasa el ratón por el titular para ver el original. El movimiento es el de la acción tras la noticia, descontando lo que hizo el mercado (SPY).</p>
+  </section>
+  <section id="vPatron" hidden>
+    <p class="sub" id="pupd" style="margin-top:20px"></p>
+    <h2 style="margin-top:20px">Qué tipo de noticia mueve el precio</h2>
+    <div class="scroll"><table>
+      <thead><tr><th>Tipo de noticia</th><th class="n">Noticias</th><th class="n">Mov. medio 1 día</th><th class="n h9">3 días</th><th class="n">Grandes movimientos</th><th class="n h9">Acierto del tono</th></tr></thead>
+      <tbody id="pt"></tbody>
+    </table></div>
+    <div class="pf">
+      <div><h2>Palabras de las grandes subidas</h2><div id="pws"></div></div>
+      <div><h2>Palabras de las grandes bajadas</h2><div id="pwb"></div></div>
+    </div>
+    <h2 style="margin-top:28px">Noticias con grandes movimientos</h2>
+    <ul class="news" id="pg"></ul>
+    <p class="note">Gran movimiento: más de ±5 % al día siguiente o ±8 % a 3 sesiones, descontando el mercado. "Acierto del tono" es el porcentaje de veces que una noticia positiva fue seguida de subida, o una negativa de bajada. Las palabras salen de los titulares originales en inglés; "×2,5" significa que aparecen 2,5 veces más en esos titulares que en el resto. El patrón se acumula día a día: con pocas semanas de historial, tómalo como orientativo.</p>
   </section>
   <p class="note">Herramienta de filtrado, no recomendación de inversión. Datos de Yahoo Finance, actualizados una vez al día tras el cierre de Wall Street.</p>
 </div></main>
@@ -240,7 +259,7 @@ function carteraView(){
     if(v&&v.en_universo&&v.etiqueta==='posible_trampa')neg.push(`<b>${esc(c.t)}</b> es posible trampa de dividendo: seguridad ${v.seguridad} de 50.`);
     if(v&&(v.avisos||[]).includes('cuchillo'))neg.push(`<b>${esc(c.t)}</b> ha caído más de un 40 % desde su máximo: revisa por qué.`);
     if(v&&(v.avisos||[]).includes('beneficio_cayendo'))neg.push(`<b>${esc(c.t)}</b> tiene el beneficio por acción a la baja (${pct(v.metricas.tendencia_bpa,0)} en 3 años).`);
-    if(news)news.filter(n=>tick(n.ticker)===c.t&&n.tono!=='neutra'&&Date.now()-new Date(n.fecha)<7*864e5).forEach(n=>(n.tono==='positiva'?pos:neg).push(`<b>${esc(c.t)}</b> · noticia: <a href="${esc(safe(n.url))}" target="_blank" rel="noopener">${esc(n.titulo)}</a> <span class="meta">(${esc(n.motivos.join(', '))})</span>`));
+    if(news)news.filter(n=>tick(n.ticker)===c.t&&n.tono!=='neutra'&&Date.now()-new Date(n.fecha)<7*864e5).forEach(n=>(n.tono==='positiva'?pos:neg).push(`<b>${esc(c.t)}</b> · noticia: <a href="${esc(safe(n.url))}" target="_blank" rel="noopener">${esc(n.titulo_es||n.titulo)}</a> <span class="meta">(${esc(n.motivos.join(', '))})</span>`));
     const g=va!=null&&co?va/co-1:null;
     return `<tr><td><span class="tk">${esc(c.t)}</span><span class="nm">${v?esc(v.nombre):'Sin datos en el ranking'}</span></td><td class="n hide">${num(c.n,4)}</td><td class="n h11">${mo==='USD'?usd2(c.p):num(c.p,2)+' '+esc(mo)}</td><td class="n">${usd2(px)}</td><td class="n h9">${usd(co)}${mo!=='USD'?`<span class="nm">${num(c.p*c.n)} ${esc(mo)}</span>`:''}</td><td class="n">${usd(va)}</td><td class="n ${g>0?'pos':g<0?'neg':''}">${g==null?'–':(g>0?'+':'')+pct(g)}</td><td class="n">${usd(dv)}</td><td class="n h9">${dv&&co?pct(dv/co):'–'}</td><td class="st">${!v?'':v.en_universo?`<span class="tag ${esc(v.etiqueta)}">${TAG[v.etiqueta]}</span>`:`<span class="nm" title="${esc(v.descartado_por)}">Fuera del ranking: ${esc(v.descartado_por)}</span>`}</td><td><button class="x" data-i="${i}" aria-label="Quitar ${esc(c.t)}">×</button></td></tr>`}).join('')
     +(cartera.length?`<tr><td><b>Total</b></td><td class="hide"></td><td class="h11"></td><td></td><td class="n h9"><b>${usd(coste)}</b></td><td class="n"><b>${usd(valor)}</b></td><td class="n ${valor>=coste?'pos':'neg'}"><b>${coste?(valor>=coste?'+':'')+pct(valor/coste-1):'–'}</b></td><td class="n"><b>${usd(div)}</b></td><td class="n h9"><b>${coste?pct(div/coste):'–'}</b></td><td colspan="2"></td></tr>`:'');
@@ -256,18 +275,32 @@ function carteraView(){
   $('sec').innerHTML=se.length?se.map(([k,x])=>`<div class="hbar"><span>${esc(k)}</span><b style="width:${x/valor*100}%"></b><span>${pct(x/valor,0)}</span></div>`).join(''):'<p class="sub">Aparecerá al añadir activos.</p>';
 }
 
+let patron=null;
+const movTxt=(x,d)=>x==null?'':`<span class="mov ${x>0?'pos':'neg'}">${x>0?'+':''}${pct(x)} ${d}</span>`;
+const titulo=n=>`<a href="${esc(safe(n.url))}" target="_blank" rel="noopener" title="${esc('Original: '+n.titulo)}">${esc(n.titulo_es||n.titulo)}</a>`;
+const itemNoticia=n=>`<li><div class="meta">${new Date(n.fecha).toLocaleDateString('es-ES',{day:'numeric',month:'short'})}<br><span class="tk">${esc(tick(n.ticker))}</span></div><div><span class="tono ${esc(n.tono)}">${n.tono[0].toUpperCase()+n.tono.slice(1)}</span> ${titulo(n)}<div class="meta">${esc(n.fuente||'')}${(n.motivos||[]).length?' · '+esc(n.motivos.join(', ')):''} ${movTxt(n.mov1_aj,'en 1 día')} ${movTxt(n.mov3_aj,'en 3 días')}</div></div></li>`;
+function patronView(){
+  if(!patron){$('pupd').textContent='El patrón aparecerá tras la próxima actualización diaria.';$('pt').innerHTML='';return}
+  const P=patron,f=new Date(P.actualizado);
+  $('pupd').textContent=`${P.noticias_medidas} noticias medidas desde el ${P.desde?new Date(P.desde).toLocaleDateString('es-ES',{day:'numeric',month:'long'}):'–'}; ${P.grandes_movimientos} acompañaron a un gran movimiento, y de esas, ${P.grandes_con_tono} tenían un tono claro. Actualizado el ${f.toLocaleDateString('es-ES',{day:'numeric',month:'long'})}.`;
+  const sg=x=>x==null?'–':`<span class="${x>0?'pos':x<0?'neg':''}">${x>0?'+':''}${pct(x)}</span>`;
+  $('pt').innerHTML=P.por_motivo.map(r=>`<tr><td>${r.motivo==='sin clasificar'?'<span class="nm">Sin tono claro</span>':`<span class="tono ${esc(r.tono)}">${esc(r.motivo)}</span>`}</td><td class="n">${r.n}</td><td class="n">${sg(r.mov1_medio)}</td><td class="n h9">${sg(r.mov3_medio)}</td><td class="n">${pct(r.pct_grandes,0)}</td><td class="n h9">${r.acierto==null?'–':pct(r.acierto,0)}</td></tr>`).join('');
+  const pal=L=>{const mx=Math.max(...L.map(p=>p.lift),1);return L.length?L.map(p=>`<div class="hbar"><span title="${esc(p.palabra)}">${esc(p.es||p.palabra)}</span><b style="width:${p.lift/mx*100}%"></b><span>×${num(p.lift,1)}</span></div>`).join(''):'<p class="sub">Aún no hay suficientes casos.</p>'};
+  $('pws').innerHTML=pal(P.palabras_subidas);$('pwb').innerHTML=pal(P.palabras_bajadas);
+  $('pg').innerHTML=P.grandes.length?P.grandes.map(itemNoticia).join(''):'<li class="empty">Aún no hay grandes movimientos medidos.</li>';
+}
 function noticiasView(){
   if(!news){$('nl').innerHTML='';$('nupd').textContent='Las noticias aparecerán tras la próxima actualización diaria.';return}
   const t=$('nt').value,a=$('na').value,ops=new Set(data.valores.filter(v=>v.en_universo&&(v.etiqueta==='oportunidad_fuerte'||v.etiqueta==='interesante')).map(v=>v.ticker));
-  const L=news.filter(n=>(!t||n.tono===t)&&(a==='todo'||mia(n.ticker)||(a==='op'&&ops.has(n.ticker))));
+  const g=$('ng').checked,L=news.filter(n=>(!t||n.tono===t)&&(!g||n.grande)&&(a==='todo'||mia(n.ticker)||(a==='op'&&ops.has(n.ticker))));
   const f=new Date(news.actualizado);$('nupd').textContent=`${L.length} noticias de los últimos 14 días. Actualizado el ${f.toLocaleDateString('es-ES',{day:'numeric',month:'long'})}.`;
-  $('nl').innerHTML=L.length?L.slice(0,200).map(n=>`<li><div class="meta">${new Date(n.fecha).toLocaleDateString('es-ES',{day:'numeric',month:'short'})}<br><span class="tk">${esc(tick(n.ticker))}</span></div><div><span class="tono ${esc(n.tono)}">${n.tono[0].toUpperCase()+n.tono.slice(1)}</span> <a href="${esc(safe(n.url))}" target="_blank" rel="noopener">${esc(n.titulo)}</a><div class="meta">${esc(n.fuente||'')}${n.motivos.length?' · '+esc(n.motivos.join(', ')):''}</div></div></li>`).join(''):'<li class="empty">No hay noticias con estos filtros.</li>';
+  $('nl').innerHTML=L.length?L.slice(0,200).map(itemNoticia).join(''):'<li class="empty">No hay noticias con estos filtros.</li>';
 }
-function setView(v){view=v;document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-selected',b.dataset.v===v));$('vRanking').hidden=v==='cartera'||v==='noticias';$('vCartera').hidden=v!=='cartera';$('vNoticias').hidden=v!=='noticias';v==='cartera'?carteraView():v==='noticias'?noticiasView():ranking();if(location.hash!=='#'+v)history.replaceState(null,'','#'+v)}
+function setView(v){view=v;document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-selected',b.dataset.v===v));$('vRanking').hidden=!['acc','etf'].includes(v);$('vCartera').hidden=v!=='cartera';$('vNoticias').hidden=v!=='noticias';$('vPatron').hidden=v!=='patron';v==='cartera'?carteraView():v==='noticias'?noticiasView():v==='patron'?patronView():ranking();if(location.hash!=='#'+v)history.replaceState(null,'','#'+v)}
 
 document.querySelector('nav').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setView(b.dataset.v)});
 ['fq','fe','fs','fr','fd','fc'].forEach(id=>$(id).addEventListener('input',ranking));
-['nt','na'].forEach(id=>$(id).addEventListener('input',noticiasView));
+['nt','na','ng'].forEach(id=>$(id).addEventListener('input',noticiasView));
 $('tb').addEventListener('click',e=>{const r=e.target.closest('tr.row');if(!r)return;open=open===r.dataset.t?null:r.dataset.t;ranking()});
 $('addf').addEventListener('submit',e=>{e.preventDefault();const t=$('at').value.trim().toUpperCase(),n=+$('an').value,p=+$('ap').value,mo=$('am').value;if(!t||!(n>0))return;const ex=cartera.find(c=>c.t===t);if(ex){const tot=ex.n+n;ex.p=(ex.p*ex.n+p*n)/tot;ex.n=tot}else cartera.push(mo==='USD'?{t,n,p}:{t,n,p,m:mo});store.set(cartera);e.target.reset();carteraView()});
 $('pb').addEventListener('click',e=>{const b=e.target.closest('.x');if(!b)return;cartera.splice(+b.dataset.i,1);store.set(cartera);carteraView()});
@@ -279,8 +312,9 @@ fetch('datos/ranking.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.json()).t
   const f=new Date(d.actualizado);$('upd').textContent=`Actualizado el ${f.toLocaleDateString('es-ES',{day:'numeric',month:'long'})} a las ${f.toLocaleTimeString('es-ES',{hour:'2-digit',minute:'2-digit'})}. Nota de 0 a 100: mitad seguridad del dividendo, mitad precio frente a su propia historia.`;
   [...new Set(d.valores.map(v=>v.sector).filter(Boolean))].sort().forEach(s=>{const o=document.createElement('option');o.value=s;o.textContent=s;$('fs').append(o)});
   cartera=store.get()||(d.ejemplo?[['EJA',40,.95],['EJR',25,1.12],['EJP',60,.9],['ETFC',12,.85]].map(([t,n,k])=>({t,n,p:Math.round((byT(t)?.cotizacion||100)*k*100)/100})):[]);
-  kpis();const h=location.hash.slice(1);setView(['acc','etf','cartera','noticias'].includes(h)?h:'acc');
+  kpis();const h=location.hash.slice(1);setView(['acc','etf','cartera','noticias','patron'].includes(h)?h:'acc');
   fetch('datos/noticias.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(n=>{if(!n)return;news=n.noticias;news.actualizado=n.actualizado;if(view==='cartera')carteraView();if(view==='noticias')noticiasView()}).catch(()=>{});
+  fetch('datos/patrones.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(p=>{if(!p)return;patron=p;if(view==='patron')patronView()}).catch(()=>{});
 }).catch(()=>{$('upd').textContent='No se pudieron cargar los datos del ranking.'});
 }
 </script>

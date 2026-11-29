@@ -20,6 +20,9 @@ import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+import patrones
+import traduccion
+
 RAIZ = Path(__file__).resolve().parent.parent
 SALIDA = RAIZ / "datos" / "noticias.json"
 DIAS = 14
@@ -151,6 +154,70 @@ def noticias_de(ticker: str, nombre: str | None = None) -> list[dict]:
     return salida[:POR_VALOR]
 
 
+HISTORIAL = RAIZ / "datos" / "historial_noticias.json"
+PATRONES = RAIZ / "datos" / "patrones.json"
+
+
+def descargar_precios(tickers: list[str]) -> tuple[dict, "pd.Series | None"]:
+    """Cierres diarios de los últimos 3 meses (una sola descarga para todos)."""
+    import pandas as pd
+    import yfinance as yf
+
+    lista = sorted(set(tickers) | {"SPY"})
+    precios = {}
+    for i in range(0, len(lista), 100):
+        df = yf.download(lista[i:i + 100], period="3mo", auto_adjust=True, progress=False, threads=True)["Close"]
+        if isinstance(df, pd.Series):
+            df = df.to_frame(lista[i])
+        for t in df.columns:
+            s = df[t].dropna()
+            if len(s):
+                precios[t] = patrones._serie(s)
+    return precios, precios.pop("SPY", None)
+
+
+def enriquecer(todas: list[dict]) -> None:
+    """Traduce, mide el movimiento del precio y actualiza historial y patrón."""
+    try:
+        historial = json.loads(HISTORIAL.read_text())
+    except Exception:
+        historial = []
+    # Traducción
+    cache = traduccion.cargar()
+    titulos = [n["titulo"] for n in todas] + [n["titulo"] for n in historial]
+    cache = traduccion.traducir(titulos, cache)
+    for n in todas + historial:
+        if n["titulo"] in cache:
+            n["titulo_es"] = cache[n["titulo"]]
+    traduccion.guardar(cache, set(titulos))
+    # Movimientos del precio
+    try:
+        pendientes = [n["ticker"] for n in todas] + [n["ticker"] for n in historial if n.get("mov3") is None]
+        precios, mercado = descargar_precios(pendientes)
+    except Exception as e:
+        print(f"No se pudieron descargar precios para el patrón: {e}")
+        return
+    for n in todas:
+        n.update(patrones.medir(n, precios, mercado))
+    historial = patrones.actualizar_historial(historial, todas, precios, mercado)
+    HISTORIAL.write_text(json.dumps(historial, ensure_ascii=False, indent=0))
+    ranking = json.loads((RAIZ / "datos" / "ranking.json").read_text())
+    excluir = set()
+    for v in ranking["valores"]:
+        excluir |= patrones._palabras(f'{v["ticker"]} {v["nombre"]}')
+        excluir.add(v["ticker"].lower())
+    resultado = patrones.calcular(historial, excluir)
+    palabras = [f["palabra"] for k in ("palabras_subidas", "palabras_bajadas") for f in resultado[k]]
+    cache = traduccion.traducir(palabras, cache)
+    for k in ("palabras_subidas", "palabras_bajadas"):
+        for f in resultado[k]:
+            f["es"] = cache.get(f["palabra"])
+    traduccion.guardar(cache, set(titulos) | set(palabras))
+    resultado["actualizado"] = datetime.now(timezone.utc).isoformat(timespec="minutes")
+    PATRONES.write_text(json.dumps(resultado, ensure_ascii=False, indent=1))
+    print(f"Patrón: {resultado['noticias_medidas']} noticias medidas, {resultado['grandes_movimientos']} grandes movimientos")
+
+
 def main(args):
     ranking = json.loads((RAIZ / "datos" / "ranking.json").read_text())
     nombres = {v["ticker"]: v["nombre"] for v in ranking["valores"]}
@@ -169,6 +236,7 @@ def main(args):
             print(f"{i}/{len(tickers)} valores, {len(todas)} noticias")
         time.sleep(0.2)
     todas.sort(key=lambda n: n["fecha"], reverse=True)
+    enriquecer(todas)
     SALIDA.write_text(json.dumps({
         "actualizado": datetime.now(timezone.utc).isoformat(timespec="minutes"),
         "noticias": todas, "errores": errores,

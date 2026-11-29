@@ -203,3 +203,44 @@ def test_noticias_solo_si_hablan_de_la_empresa():
     assert noticias.evaluar("Cisco (CSCO) Upgraded to Strong Buy", "CSCO", "Cisco Systems, Inc.")[0] == "positiva"
     assert noticias.evaluar("Are Analysts Predicting Parker-Hannifin Stock Will Climb or Sink?",
                             "PH", "Parker-Hannifin Corporation")[0] == "neutra"
+
+
+def test_movimiento_tras_noticia():
+    import patrones
+    fechas = pd.bdate_range("2026-11-02", "2026-11-13")
+    s = pd.Series([100.0] * 5 + [90.0, 88.0, 87.0, 87.0, 87.0], index=fechas)
+    # Noticia el viernes 6 tras el cierre (22:00 UTC): base = cierre del viernes (100), lunes = 90
+    n = {"ticker": "X", "fecha": "2026-11-06T22:00:00+00:00", "titulo": "X cuts dividend"}
+    m = patrones.medir(n, {"X": patrones._serie(s)}, None)
+    assert abs(m["mov1"] - (-0.10)) < 1e-9 and abs(m["mov3"] - (-0.13)) < 1e-9 and m["grande"]
+    # Antes de la apertura del lunes 9: base = viernes, reacción el mismo lunes
+    n2 = {**n, "fecha": "2026-11-09T12:00:00+00:00"}
+    assert abs(patrones.medir(n2, {"X": patrones._serie(s)}, None)["mov1"] - (-0.10)) < 1e-9
+    # Descontando el mercado
+    spy = patrones._serie(pd.Series([100.0] * 5 + [95.0] * 5, index=fechas))
+    assert abs(patrones.medir(n, {"X": patrones._serie(s)}, spy)["mov1_aj"] - (-0.05)) < 1e-9
+
+
+def test_patron_por_motivo_y_palabras():
+    import patrones
+    hist = []
+    for i in range(6):
+        hist.append({"ticker": f"A{i}", "fecha": f"2026-11-0{i+1}T10:00:00+00:00", "titulo": f"A{i} slashes dividend amid probe",
+                     "tono": "negativa", "motivos": ["recorta el dividendo"], "mov1_aj": -0.07, "mov3_aj": -0.09, "grande": True})
+        hist.append({"ticker": f"B{i}", "fecha": f"2026-11-0{i+1}T10:00:00+00:00", "titulo": f"B{i} presents at conference",
+                     "tono": "neutra", "motivos": [], "mov1_aj": 0.001, "mov3_aj": 0.0, "grande": False})
+    r = patrones.calcular(hist)
+    fila = next(f for f in r["por_motivo"] if f["motivo"] == "recorta el dividendo")
+    assert fila["n"] == 6 and fila["acierto"] == 1.0 and fila["pct_grandes"] == 1.0
+    assert {"slashes", "probe"} <= {p["palabra"] for p in r["palabras_bajadas"]}
+    assert r["grandes_movimientos"] == 6
+
+
+def test_traduccion_con_cache():
+    import traduccion
+    llamadas = []
+    def falso(lote):
+        llamadas.append(len(lote))
+        return [f"ES:{t}" for t in lote]
+    cache = traduccion.traducir(["Hello", "World", "Hello"], {"World": "Mundo"}, traductor=falso)
+    assert cache["Hello"] == "ES:Hello" and cache["World"] == "Mundo" and llamadas == [1]
