@@ -29,11 +29,16 @@ SCHD VIG DGRO VYM HDV NOBL SDY DVY SPYD DGRW FDVV RDVY VIGI SCHY JEPI
 """.split()
 
 
+# Valores de la cartera de Unai que no están en las listas anteriores:
+# se descargan siempre para que Mi cartera tenga cotización y dividendo.
+CARTERA = "PHG NVDA META MAIN BAM".split()
+
+
 def todos():
     """Devuelve [(ticker, tipo_esperado)]; el tipo real se confirma al descargar."""
     vistos = set()
     salida = []
-    for lista, tipo in ((ACCIONES, "accion"), (REITS, "reit"), (ETFS, "etf")):
+    for lista, tipo in ((ACCIONES, "accion"), (REITS, "reit"), (ETFS, "etf"), (CARTERA, "accion")):
         for t in lista:
             if t not in vistos:
                 vistos.add(t)
