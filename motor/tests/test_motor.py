@@ -193,3 +193,13 @@ def test_clasificar_noticias():
                                           "provider": {"displayName": "Reuters"},
                                           "canonicalUrl": {"url": "https://x"}}})
     assert n["fuente"] == "Reuters" and n["url"] == "https://x"
+
+
+def test_noticias_solo_si_hablan_de_la_empresa():
+    import noticias
+    assert noticias.evaluar("A $600,000 portfolio in Simon Property and Dominion that raises dividends",
+                            "NEE", "NextEra Energy, Inc.")[0] == "neutra"
+    assert noticias.evaluar("Kroger Just Raised Its Dividend 11%", "KR", "The Kroger Co.")[0] == "positiva"
+    assert noticias.evaluar("Cisco (CSCO) Upgraded to Strong Buy", "CSCO", "Cisco Systems, Inc.")[0] == "positiva"
+    assert noticias.evaluar("Are Analysts Predicting Parker-Hannifin Stock Will Climb or Sink?",
+                            "PH", "Parker-Hannifin Corporation")[0] == "neutra"

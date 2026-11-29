@@ -29,7 +29,7 @@ POR_VALOR = 5
 REGLAS = [
     # Dividendo: lo más importante para esta estrategia
     (r"\b(raises?|raised|hikes?|hiked|boosts?|boosted|increases?|increased|lifts?)\b[^.]{0,40}\bdividend", 3, "sube el dividendo"),
-    (r"\bdividend (increase|hike|raise|growth)\b", 3, "sube el dividendo"),
+    (r"\bdividend (increase|hike|raise)\b", 3, "sube el dividendo"),
     (r"\bspecial dividend\b", 2, "dividendo extraordinario"),
     (r"\b(cuts?|slash(es|ed)?|reduces?|reduced|lowers?|lowered)\b[^.]{0,40}\bdividend", -3, "recorta el dividendo"),
     (r"\bdividend (cut|reduction)\b", -3, "recorta el dividendo"),
@@ -82,6 +82,38 @@ def clasificar(texto: str) -> tuple[str, float, list[str]]:
     return tono, puntos, motivos
 
 
+SUFIJOS = re.compile(r"[,.]|\b(inc|incorporated|corp|corporation|company|co|plc|ltd|limited|n\.?v|s\.?a|ag|se|holdings?|group|trust|the|class [a-c])\b", re.I)
+GENERICAS = {"american", "general", "united", "first", "home", "public", "real", "international", "national",
+             "southern", "eastern", "western", "global", "applied", "main", "street", "realty", "kimberly"}
+
+
+def claves_empresa(ticker: str, nombre: str | None) -> list[re.Pattern]:
+    """Formas de reconocer que un titular habla de esta empresa."""
+    base = ticker.split(".")[0]
+    claves = [re.compile(rf"(?<![A-Za-z]){re.escape(base)}(?![A-Za-z])")]  # ticker en mayúsculas
+    if nombre:
+        limpio = " ".join(SUFIJOS.sub(" ", nombre).split())
+        if limpio:
+            claves.append(re.compile(rf"\b{re.escape(limpio)}", re.I))
+            primera = limpio.split()[0]
+            if len(primera) >= 4 and primera.lower() not in GENERICAS:
+                claves.append(re.compile(rf"\b{re.escape(primera)}", re.I))
+    return claves
+
+
+def evaluar(titulo: str, ticker: str, nombre: str | None) -> tuple[str, float, list[str]]:
+    """Clasifica solo con el titular y solo si el titular habla de la empresa.
+
+    Los artículos generales («una cartera de 600.000 $ en...») mencionan muchas
+    empresas y su tono no dice nada de cada una, así que se dejan como neutros.
+    """
+    if not any(c.search(titulo) for c in claves_empresa(ticker, nombre)):
+        return "neutra", 0.0, []
+    if re.search(r"\b(climb|rise|rebound) or (sink|fall|drop)\b", titulo, re.I):
+        return "neutra", 0.0, []  # pregunta abierta, no una noticia
+    return clasificar(titulo)
+
+
 def _normalizar(item: dict) -> dict | None:
     """yfinance ha cambiado el formato de las noticias; aceptamos el viejo y el nuevo."""
     c = item.get("content") or item
@@ -97,7 +129,7 @@ def _normalizar(item: dict) -> dict | None:
     return {"titulo": titulo, "resumen": (c.get("summary") or "")[:300], "fecha": fecha, "url": url, "fuente": fuente}
 
 
-def noticias_de(ticker: str) -> list[dict]:
+def noticias_de(ticker: str, nombre: str | None = None) -> list[dict]:
     import yfinance as yf
 
     limite = datetime.now(timezone.utc) - timedelta(days=DIAS)
@@ -112,7 +144,7 @@ def noticias_de(ticker: str) -> list[dict]:
             continue
         if f < limite:
             continue
-        tono, puntos, motivos = clasificar(n["titulo"] + ". " + n["resumen"])
+        tono, puntos, motivos = evaluar(n["titulo"], ticker, nombre)
         salida.append({**n, "ticker": ticker, "fecha": f.isoformat(timespec="minutes"),
                        "tono": tono, "puntos": puntos, "motivos": motivos})
     salida.sort(key=lambda n: n["fecha"], reverse=True)
@@ -120,15 +152,13 @@ def noticias_de(ticker: str) -> list[dict]:
 
 
 def main(args):
-    if args:
-        tickers = [t.upper() for t in args]
-    else:
-        ranking = json.loads((RAIZ / "datos" / "ranking.json").read_text())
-        tickers = [v["ticker"] for v in ranking["valores"]]
+    ranking = json.loads((RAIZ / "datos" / "ranking.json").read_text())
+    nombres = {v["ticker"]: v["nombre"] for v in ranking["valores"]}
+    tickers = [t.upper() for t in args] if args else list(nombres)
     todas, errores, vistas = [], [], set()
     for i, t in enumerate(tickers, 1):
         try:
-            for n in noticias_de(t):
+            for n in noticias_de(t, nombres.get(t)):
                 clave = n["url"] or n["titulo"]
                 if (t, clave) not in vistas:
                     vistas.add((t, clave))
