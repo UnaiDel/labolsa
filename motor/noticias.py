@@ -148,6 +148,7 @@ def noticias_de(ticker: str, nombre: str | None = None) -> list[dict]:
         if f < limite:
             continue
         tono, puntos, motivos = evaluar(n["titulo"], ticker, nombre)
+        n["sobre_empresa"] = any(c.search(n["titulo"]) for c in claves_empresa(ticker, nombre))
         salida.append({**n, "ticker": ticker, "fecha": f.isoformat(timespec="minutes"),
                        "tono": tono, "puntos": puntos, "motivos": motivos})
     salida.sort(key=lambda n: n["fecha"], reverse=True)
@@ -199,6 +200,7 @@ def enriquecer(todas: list[dict]) -> None:
         return
     for n in todas:
         n.update(patrones.medir(n, precios, mercado))
+        n["grande"] = n["grande"] and n.get("sobre_empresa", True)
     historial = patrones.actualizar_historial(historial, todas, precios, mercado)
     HISTORIAL.write_text(json.dumps(historial, ensure_ascii=False, indent=0))
     ranking = json.loads((RAIZ / "datos" / "ranking.json").read_text())
@@ -206,6 +208,11 @@ def enriquecer(todas: list[dict]) -> None:
     for v in ranking["valores"]:
         excluir |= patrones._palabras(f'{v["ticker"]} {v["nombre"]}')
         excluir.add(v["ticker"].lower())
+    nombres = {v["ticker"]: v["nombre"] for v in ranking["valores"]}
+    for n in historial:
+        if "sobre_empresa" not in n:
+            n["sobre_empresa"] = any(c.search(n["titulo"]) for c in claves_empresa(n["ticker"], nombres.get(n["ticker"])))
+    HISTORIAL.write_text(json.dumps(historial, ensure_ascii=False, indent=0))
     resultado = patrones.calcular(historial, excluir)
     palabras = [f["palabra"] for k in ("palabras_subidas", "palabras_bajadas") for f in resultado[k]]
     cache = traduccion.traducir(palabras, cache)

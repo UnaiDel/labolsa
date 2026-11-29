@@ -6,6 +6,7 @@ descontando lo que hizo el mercado (SPY) en esos mismos días:
 - mov1: del último cierre antes de la noticia al cierre siguiente.
 - mov3: lo mismo, a 3 sesiones.
 
+Solo se usan las noticias cuyo titular nombra a la empresa.
 Una noticia es de «gran movimiento» si mov1 ajustado supera ±5 % o mov3 ajustado ±8 %.
 
 Como Yahoo solo da las noticias de los últimos días, cada ejecución añade las
@@ -131,7 +132,9 @@ def _palabras(texto: str) -> set[str]:
 def calcular(historial: list[dict], excluir: set[str] | None = None) -> dict:
     """`excluir`: palabras que no cuentan para el patrón (nombres de empresas y tickers)."""
     excluir = excluir or set()
-    medidas = [n for n in historial if n.get("mov1_aj") is not None]
+    # Solo cuentan las noticias cuyo titular habla de la empresa: Yahoo mezcla en el
+    # feed de cada valor artículos de otras empresas o del mercado en general.
+    medidas = [n for n in historial if n.get("mov1_aj") is not None and n.get("sobre_empresa", True)]
     grandes = [n for n in medidas if n.get("grande")]
 
     # 1. Por tipo de noticia (motivo de la clasificación)

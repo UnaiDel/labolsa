@@ -12,7 +12,6 @@ import time
 from pathlib import Path
 
 CACHE = Path(__file__).resolve().parent.parent / "datos" / "traducciones.json"
-LOTE = 40
 
 
 def cargar() -> dict:
@@ -27,31 +26,57 @@ def guardar(cache: dict, vigentes: set[str]) -> None:
     CACHE.write_text(json.dumps({k: v for k, v in cache.items() if k in vigentes}, ensure_ascii=False, indent=0))
 
 
+def _lotes(textos: list[str], max_chars: int = 4000):
+    """Agrupa titulares en bloques de texto de menos de `max_chars`, uno por línea."""
+    lote, largo = [], 0
+    for t in textos:
+        t1 = " ".join(t.split())
+        if lote and largo + len(t1) + 1 > max_chars:
+            yield lote
+            lote, largo = [], 0
+        lote.append(t1)
+        largo += len(t1) + 1
+    if lote:
+        yield lote
+
+
 def traducir(textos: list[str], cache: dict, traductor=None) -> dict:
+    """Traduce los textos que no estén en caché.
+
+    Se envía un bloque de muchos titulares por petición (uno por línea), para no
+    pasar del límite de peticiones por segundo del traductor gratuito.
+    `traductor` recibe un texto y devuelve su traducción (inyectable en las pruebas).
+    """
     pendientes = [t for t in dict.fromkeys(textos) if t and t not in cache]
     if not pendientes:
         return cache
     if traductor is None:
         try:
             from deep_translator import GoogleTranslator
-            g = GoogleTranslator(source="en", target="es")
-            traductor = g.translate_batch
+            traductor = GoogleTranslator(source="en", target="es").translate
         except Exception as e:
             print(f"Traductor no disponible: {e}")
             return cache
-    hechos = 0
-    for i in range(0, len(pendientes), LOTE):
-        lote = pendientes[i:i + LOTE]
+    originales = {" ".join(t.split()): t for t in pendientes}
+    hechos, fallos = 0, 0
+    for lote in _lotes(list(originales)):
         try:
-            resultado = traductor(lote)
+            resultado = traductor("\n".join(lote))
+            lineas = [x.strip() for x in (resultado or "").split("\n")]
         except Exception as e:
-            print(f"Fallo traduciendo un lote ({e}); se reintentará mañana")
-            time.sleep(2)
+            fallos += 1
+            print(f"Fallo traduciendo un bloque ({str(e)[:80]}); se reintentará mañana")
+            if fallos >= 3:
+                break
+            time.sleep(5)
             continue
-        for original, es in zip(lote, resultado):
-            if es and es.strip() and es.strip() != original:
-                cache[original] = es.strip()
+        if len(lineas) != len(lote):
+            # El traductor juntó o partió líneas: no sabemos emparejarlas, se reintenta mañana.
+            continue
+        for original, es in zip(lote, lineas):
+            if es and es != original:
+                cache[originales[original]] = es
                 hechos += 1
-        time.sleep(0.5)
-    print(f"Traducidos {hechos} de {len(pendientes)} titulares nuevos")
+        time.sleep(1.5)
+    print(f"Traducidos {hechos} de {len(pendientes)} textos nuevos")
     return cache

@@ -239,8 +239,9 @@ def test_patron_por_motivo_y_palabras():
 def test_traduccion_con_cache():
     import traduccion
     llamadas = []
-    def falso(lote):
-        llamadas.append(len(lote))
-        return [f"ES:{t}" for t in lote]
-    cache = traduccion.traducir(["Hello", "World", "Hello"], {"World": "Mundo"}, traductor=falso)
-    assert cache["Hello"] == "ES:Hello" and cache["World"] == "Mundo" and llamadas == [1]
+    def falso(texto):
+        llamadas.append(texto)
+        return "\n".join(f"ES:{t}" for t in texto.split("\n"))
+    cache = traduccion.traducir(["Hello", "World", "Hello", "Good  news"], {"World": "Mundo"}, traductor=falso)
+    assert cache["Hello"] == "ES:Hello" and cache["World"] == "Mundo" and cache["Good  news"] == "ES:Good news"
+    assert len(llamadas) == 1  # un solo bloque
