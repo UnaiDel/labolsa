@@ -1,6 +1,17 @@
 {
- "actualizado": "2026-11-29T02:22+00:00",
+ "actualizado": "2026-11-29T03:07+00:00",
  "noticias": [
+  {
+   "titulo": "The S&P 500 Index Recently Fell to Its Lowest Level Since the 2022 Bear Market. Here's What History Says About Whether You Should Buy Stocks Right Now.",
+   "resumen": "The S&P 500 had its worst sell-off in 18 months during the week ending Nov. 20.",
+   "fecha": "2026-11-29T02:26+00:00",
+   "url": "https://www.fool.com/investing/2026/11/28/the-s-and-p-500-index-recently-fell-to-its-lowest-level-since-the-2022-bear-market-here-s-what-history-says-about-whether-you-should-buy-stocks-right-now/",
+   "fuente": "Motley Fool",
+   "ticker": "NVDA",
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
+  },
   {
    "titulo": "Huge Market Rebound Shows Why It Pays to Stay Invested",
    "resumen": "The stock market surged after a tough stretch.",
@@ -140,17 +151,6 @@
    "url": "https://www.thestreet.com/investing/goldman-sachs-just-flagged-a-worrying-divide-in-the-market",
    "fuente": "TheStreet",
    "ticker": "GS",
-   "tono": "neutra",
-   "puntos": 0.0,
-   "motivos": []
-  },
-  {
-   "titulo": "Nvidia Is Headed for Its Worst Month Since April 2022. History Says What the Stock Usually Did Next.",
-   "resumen": "The chipmaker's stock gained in the year after seven of its nine worse months. Six months in, it was more often down than up.",
-   "fecha": "2026-11-29T00:07+00:00",
-   "url": "https://www.fool.com/investing/2026/11/28/nvidia-is-headed-for-its-worst-month-since-april-2022-history-says-what-the-stock-usually-did-next/",
-   "fuente": "Motley Fool",
-   "ticker": "NVDA",
    "tono": "neutra",
    "puntos": 0.0,
    "motivos": []

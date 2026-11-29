@@ -1,11 +1,15 @@
 {
- "actualizado": "2026-11-29T02:20+00:00",
+ "actualizado": "2026-11-29T03:05+00:00",
+ "cambios": {
+  "EUR": 1.097213
+ },
  "valores": [
   {
    "ticker": "ZTS",
    "nombre": "Zoetis Inc.",
    "tipo": "accion",
    "sector": "Healthcare",
+   "moneda_original": null,
    "cotizacion": 82.45,
    "metricas": {
     "rentabilidad": 0.0257,
@@ -53,6 +57,7 @@
    "nombre": "Comcast Corporation",
    "tipo": "accion",
    "sector": "Communication Services",
+   "moneda_original": null,
    "cotizacion": 26.08,
    "metricas": {
     "rentabilidad": 0.0506,
@@ -100,6 +105,7 @@
    "nombre": "Broadridge Financial Solutions, Inc.",
    "tipo": "accion",
    "sector": "Technology",
+   "moneda_original": null,
    "cotizacion": 186.79,
    "metricas": {
     "rentabilidad": 0.0215,
@@ -147,6 +153,7 @@
    "nombre": "McCormick & Company, Incorporated",
    "tipo": "accion",
    "sector": "Consumer Defensive",
+   "moneda_original": null,
    "cotizacion": 49.66,
    "metricas": {
     "rentabilidad": 0.0387,
@@ -194,6 +201,7 @@
    "nombre": "Tractor Supply Company",
    "tipo": "accion",
    "sector": "Consumer Cyclical",
+   "moneda_original": null,
    "cotizacion": 40.01,
    "metricas": {
     "rentabilidad": 0.024,
@@ -241,6 +249,7 @@
    "nombre": "Edison International",
    "tipo": "accion",
    "sector": "Utilities",
+   "moneda_original": null,
    "cotizacion": 63.53,
    "metricas": {
     "rentabilidad": 0.0553,
@@ -288,6 +297,7 @@
    "nombre": "Intuit Inc.",
    "tipo": "accion",
    "sector": "Technology",
+   "moneda_original": null,
    "cotizacion": 271.94,
    "metricas": {
     "rentabilidad": 0.0183,
@@ -337,6 +347,7 @@
    "nombre": "A. O. Smith Corporation",
    "tipo": "accion",
    "sector": "Industrials",
+   "moneda_original": null,
    "cotizacion": 67.4,
    "metricas": {
     "rentabilidad": 0.0217,
@@ -384,6 +395,7 @@
    "nombre": "Domino's Pizza, Inc.",
    "tipo": "accion",
    "sector": "Consumer Cyclical",
+   "moneda_original": null,
    "cotizacion": 358.3,
    "metricas": {
     "rentabilidad": 0.0215,
@@ -431,6 +443,7 @@
    "nombre": "Pool Corporation",
    "tipo": "accion",
    "sector": "Industrials",
+   "moneda_original": null,
    "cotizacion": 218.2,
    "metricas": {
     "rentabilidad": 0.0236,
@@ -481,6 +494,7 @@
    "nombre": "VICI Properties Inc.",
    "tipo": "reit",
    "sector": "Real Estate",
+   "moneda_original": null,
    "cotizacion": 25.12,
    "metricas": {
     "rentabilidad": 0.0721,
@@ -528,6 +542,7 @@
    "nombre": "Mid-America Apartment Communities, Inc.",
    "tipo": "reit",
    "sector": "Real Estate",
+   "moneda_original": null,
    "cotizacion": 117.49,
    "metricas": {
     "rentabilidad": 0.0521,
@@ -575,6 +590,7 @@
    "nombre": "Invitation Homes Inc.",
    "tipo": "reit",
    "sector": "Real Estate",
+   "moneda_original": null,
    "cotizacion": 27.85,
    "metricas": {
     "rentabilidad": 0.0431,
@@ -622,6 +638,7 @@
    "nombre": "PPG Industries, Inc.",
    "tipo": "accion",
    "sector": "Basic Materials",
+   "moneda_original": null,
    "cotizacion": 124.88,
    "metricas": {
     "rentabilidad": 0.0232,
@@ -669,6 +686,7 @@
    "nombre": "QUALCOMM Incorporated",
    "tipo": "accion",
    "sector": "Technology",
+   "moneda_original": null,
    "cotizacion": 179.27,
    "metricas": {
     "rentabilidad": 0.0202,
@@ -716,6 +734,7 @@
    "nombre": "Abbott Laboratories",
    "tipo": "accion",
    "sector": "Healthcare",
+   "moneda_original": null,
    "cotizacion": 108.07,
    "metricas": {
     "rentabilidad": 0.0233,
@@ -763,6 +782,7 @@
    "nombre": "Northrop Grumman Corporation",
    "tipo": "accion",
    "sector": "Industrials",
+   "moneda_original": null,
    "cotizacion": 561.47,
    "metricas": {
     "rentabilidad": 0.017,
@@ -810,6 +830,7 @@
    "nombre": "RPM International Inc.",
    "tipo": "accion",
    "sector": "Basic Materials",
+   "moneda_original": null,
    "cotizacion": 107.67,
    "metricas": {
     "rentabilidad": 0.0203,
@@ -857,6 +878,7 @@
    "nombre": "Commerce Bancshares, Inc.",
    "tipo": "accion",
    "sector": "Financial Services",
+   "moneda_original": null,
    "cotizacion": 54.16,
    "metricas": {
     "rentabilidad": 0.0201,
@@ -904,6 +926,7 @@
    "nombre": "Lowe's Companies, Inc.",
    "tipo": "accion",
    "sector": "Consumer Cyclical",
+   "moneda_original": null,
    "cotizacion": 236.46,
    "metricas": {
     "rentabilidad": 0.0207,
@@ -951,6 +974,7 @@
    "nombre": "Snap-on Incorporated",
    "tipo": "accion",
    "sector": "Industrials",
+   "moneda_original": null,
    "cotizacion": 362.98,
    "metricas": {
     "rentabilidad": 0.0277,
@@ -998,6 +1022,7 @@
    "nombre": "McDonald's Corporation",
    "tipo": "accion",
    "sector": "Consumer Cyclical",
+   "moneda_original": null,
    "cotizacion": 282.62,
    "metricas": {
     "rentabilidad": 0.0263,
@@ -1045,6 +1070,7 @@
    "nombre": "Eversource Energy",
    "tipo": "accion",
    "sector": "Utilities",
+   "moneda_original": null,
    "cotizacion": 73.02,
    "metricas": {
     "rentabilidad": 0.0427,
@@ -1092,6 +1118,7 @@
    "nombre": "Oracle Corporation",
    "tipo": "accion",
    "sector": "Technology",
+   "moneda_original": null,
    "cotizacion": 107.13,
    "metricas": {
     "rentabilidad": 0.0187,
@@ -1143,6 +1170,7 @@
    "nombre": "Paychex, Inc.",
    "tipo": "accion",
    "sector": "Technology",
+   "moneda_original": null,
    "cotizacion": 118.13,
    "metricas": {
     "rentabilidad": 0.0394,
@@ -1190,6 +1218,7 @@
    "nombre": "UnitedHealth Group Incorporated",
    "tipo": "accion",
    "sector": "Healthcare",
+   "moneda_original": null,
    "cotizacion": 351.41,
    "metricas": {
     "rentabilidad": 0.0258,
@@ -1240,6 +1269,7 @@
    "nombre": "Watsco, Inc.",
    "tipo": "accion",
    "sector": "Industrials",
+   "moneda_original": null,
    "cotizacion": 312.0,
    "metricas": {
     "rentabilidad": 0.0413,
@@ -1290,6 +1320,7 @@
    "nombre": "Rexford Industrial Realty, Inc.",
    "tipo": "reit",
    "sector": "Real Estate",
+   "moneda_original": null,
    "cotizacion": 36.64,
    "metricas": {
     "rentabilidad": 0.0474,
@@ -1337,6 +1368,7 @@
    "nombre": "International Business Machines Corporation",
    "tipo": "accion",
    "sector": "Technology",
+   "moneda_original": null,
    "cotizacion": 248.08,
    "metricas": {
     "rentabilidad": 0.0272,
@@ -1384,6 +1416,7 @@
    "nombre": "Molson Coors Beverage Company",
    "tipo": "accion",
    "sector": "Consumer Defensive",
+   "moneda_original": null,
    "cotizacion": 40.4,
    "metricas": {
     "rentabilidad": 0.0473,
@@ -1435,6 +1468,7 @@
    "nombre": "Equity LifeStyle Properties, Inc.",
    "tipo": "reit",
    "sector": "Real Estate",
+   "moneda_original": null,
    "cotizacion": 63.53,
    "metricas": {
     "rentabilidad": 0.0337,
@@ -1482,6 +1516,7 @@
    "nombre": "Atmos Energy Corporation",
    "tipo": "accion",
    "sector": "Utilities",
+   "moneda_original": null,
    "cotizacion": 173.16,
    "metricas": {
     "rentabilidad": 0.0236,
@@ -1529,6 +1564,7 @@
    "nombre": "UGI Corporation",
    "tipo": "accion",
    "sector": "Utilities",
+   "moneda_original": null,
    "cotizacion": 34.44,
    "metricas": {
     "rentabilidad": 0.0436,
@@ -1576,6 +1612,7 @@
    "nombre": "NIKE, Inc.",
    "tipo": "accion",
    "sector": "Consumer Cyclical",
+   "moneda_original": null,
    "cotizacion": 37.32,
    "metricas": {
     "rentabilidad": 0.0439,
@@ -1627,6 +1664,7 @@
    "nombre": "Prologis, Inc.",
    "tipo": "reit",
    "sector": "Real Estate",
+   "moneda_original": null,
    "cotizacion": 126.95,
    "metricas": {
     "rentabilidad": 0.0332,
@@ -1674,6 +1712,7 @@
    "nombre": "Sun Communities, Inc.",
    "tipo": "reit",
    "sector": "Real Estate",
+   "moneda_original": null,
    "cotizacion": 119.57,
    "metricas": {
     "rentabilidad": 0.0368,
@@ -1721,6 +1760,7 @@
    "nombre": "NextEra Energy, Inc.",
    "tipo": "accion",
    "sector": "Utilities",
+   "moneda_original": null,
    "cotizacion": 84.95,
    "metricas": {
     "rentabilidad": 0.0293,
@@ -1768,6 +1808,7 @@
    "nombre": "HP Inc.",
    "tipo": "accion",
    "sector": "Technology",
+   "moneda_original": null,
    "cotizacion": 32.15,
    "metricas": {
     "rentabilidad": 0.0373,
@@ -1815,6 +1856,7 @@
    "nombre": "The Hershey Company",
    "tipo": "accion",
    "sector": "Consumer Defensive",
+   "moneda_original": null,
    "cotizacion": 182.77,
    "metricas": {
     "rentabilidad": 0.0318,
@@ -1865,6 +1907,7 @@
    "nombre": "Prudential Financial, Inc.",
    "tipo": "accion",
    "sector": "Financial Services",
+   "moneda_original": null,
    "cotizacion": 122.07,
    "metricas": {
     "rentabilidad": 0.0459,
@@ -1912,6 +1955,7 @@
    "nombre": "NNN REIT, Inc.",
    "tipo": "reit",
    "sector": "Real Estate",
+   "moneda_original": null,
    "cotizacion": 42.04,
    "metricas": {
     "rentabilidad": 0.058,
@@ -1959,6 +2003,7 @@
    "nombre": "American Tower Corporation",
    "tipo": "reit",
    "sector": "Real Estate",
+   "moneda_original": null,
    "cotizacion": 184.93,
    "metricas": {
     "rentabilidad": 0.0382,
@@ -2006,6 +2051,7 @@
    "nombre": "UDR, Inc.",
    "tipo": "reit",
    "sector": "Real Estate",
+   "moneda_original": null,
    "cotizacion": 36.77,
    "metricas": {
     "rentabilidad": 0.0432,
@@ -2056,6 +2102,7 @@
    "nombre": "Automatic Data Processing, Inc.",
    "tipo": "accion",
    "sector": "Technology",
+   "moneda_original": null,
    "cotizacion": 319.43,
    "metricas": {
     "rentabilidad": 0.0213,
@@ -2103,6 +2150,7 @@
    "nombre": "PepsiCo, Inc.",
    "tipo": "accion",
    "sector": "Consumer Defensive",
+   "moneda_original": null,
    "cotizacion": 144.6,
    "metricas": {
     "rentabilidad": 0.0402,
@@ -2150,6 +2198,7 @@
    "nombre": "Essex Property Trust, Inc.",
    "tipo": "reit",
    "sector": "Real Estate",
+   "moneda_original": null,
    "cotizacion": 280.79,
    "metricas": {
     "rentabilidad": 0.0368,
@@ -2197,6 +2246,7 @@
    "nombre": "American Water Works Company, Inc.",
    "tipo": "accion",
    "sector": "Utilities",
+   "moneda_original": null,
    "cotizacion": 153.76,
    "metricas": {
     "rentabilidad": 0.0228,
@@ -2244,6 +2294,7 @@
    "nombre": "Bank of America Corporation",
    "tipo": "accion",
    "sector": "Financial Services",
+   "moneda_original": null,
    "cotizacion": 49.07,
    "metricas": {
     "rentabilidad": 0.0236,
@@ -2291,6 +2342,7 @@
    "nombre": "The Clorox Company",
    "tipo": "accion",
    "sector": "Consumer Defensive",
+   "moneda_original": null,
    "cotizacion": 111.26,
    "metricas": {
     "rentabilidad": 0.0448,
@@ -2338,6 +2390,7 @@
    "nombre": "Camden Property Trust",
    "tipo": "reit",
    "sector": "Real Estate",
+   "moneda_original": null,
    "cotizacion": 98.95,
    "metricas": {
     "rentabilidad": 0.0427,
@@ -2388,6 +2441,7 @@
    "nombre": "Regency Centers Corporation",
    "tipo": "reit",
    "sector": "Real Estate",
+   "moneda_original": null,
    "cotizacion": 75.78,
    "metricas": {
     "rentabilidad": 0.0399,
@@ -2435,6 +2489,7 @@
    "nombre": "Aflac Incorporated",
    "tipo": "accion",
    "sector": "Financial Services",
+   "moneda_original": null,
    "cotizacion": 127.44,
    "metricas": {
     "rentabilidad": 0.0191,
@@ -2482,6 +2537,7 @@
    "nombre": "Cummins Inc.",
    "tipo": "accion",
    "sector": "Industrials",
+   "moneda_original": null,
    "cotizacion": 431.16,
    "metricas": {
     "rentabilidad": 0.0195,
@@ -2531,6 +2587,7 @@
    "nombre": "General Dynamics Corporation",
    "tipo": "accion",
    "sector": "Industrials",
+   "moneda_original": null,
    "cotizacion": 363.36,
    "metricas": {
     "rentabilidad": 0.0173,
@@ -2578,6 +2635,7 @@
    "nombre": "The Home Depot, Inc.",
    "tipo": "accion",
    "sector": "Consumer Cyclical",
+   "moneda_original": null,
    "cotizacion": 362.15,
    "metricas": {
     "rentabilidad": 0.0257,
@@ -2625,6 +2683,7 @@
    "nombre": "Illinois Tool Works Inc.",
    "tipo": "accion",
    "sector": "Industrials",
+   "moneda_original": null,
    "cotizacion": 284.14,
    "metricas": {
     "rentabilidad": 0.0231,
@@ -2672,6 +2731,7 @@
    "nombre": "Cisco Systems, Inc.",
    "tipo": "accion",
    "sector": "Technology",
+   "moneda_original": null,
    "cotizacion": 97.04,
    "metricas": {
     "rentabilidad": 0.0172,
@@ -2719,6 +2779,7 @@
    "nombre": "The Hartford Insurance Group, Inc.",
    "tipo": "accion",
    "sector": "Financial Services",
+   "moneda_original": null,
    "cotizacion": 139.58,
    "metricas": {
     "rentabilidad": 0.0172,
@@ -2766,6 +2827,7 @@
    "nombre": "CMS Energy Corporation",
    "tipo": "accion",
    "sector": "Utilities",
+   "moneda_original": null,
    "cotizacion": 71.8,
    "metricas": {
     "rentabilidad": 0.0318,
@@ -2813,6 +2875,7 @@
    "nombre": "State Street Corporation",
    "tipo": "accion",
    "sector": "Financial Services",
+   "moneda_original": null,
    "cotizacion": 164.69,
    "metricas": {
     "rentabilidad": 0.0209,
@@ -2860,6 +2923,7 @@
    "nombre": "Schwab U.S. Dividend Equity ETF",
    "tipo": "etf",
    "sector": "ETF",
+   "moneda_original": null,
    "cotizacion": 35.67,
    "metricas": {
     "rentabilidad": 0.0296,
@@ -2898,6 +2962,7 @@
    "nombre": "State Street SPDR Portfolio S&P 500 High Dividend ETF",
    "tipo": "etf",
    "sector": "ETF",
+   "moneda_original": null,
    "cotizacion": 49.94,
    "metricas": {
     "rentabilidad": 0.0412,
@@ -2936,6 +3001,7 @@
    "nombre": "Vanguard International Dividend Appreciation Index Fund ETF Shares",
    "tipo": "etf",
    "sector": "ETF",
+   "moneda_original": null,
    "cotizacion": 97.64,
    "metricas": {
     "rentabilidad": 0.0214,
@@ -2974,6 +3040,7 @@
    "nombre": "Archer-Daniels-Midland Company",
    "tipo": "accion",
    "sector": "Consumer Defensive",
+   "moneda_original": null,
    "cotizacion": 67.82,
    "metricas": {
     "rentabilidad": 0.0307,
@@ -3024,6 +3091,7 @@
    "nombre": "Cincinnati Financial Corporation",
    "tipo": "accion",
    "sector": "Financial Services",
+   "moneda_original": null,
    "cotizacion": 193.12,
    "metricas": {
     "rentabilidad": 0.0191,
@@ -3071,6 +3139,7 @@
    "nombre": "Fifth Third Bancorp",
    "tipo": "accion",
    "sector": "Financial Services",
+   "moneda_original": null,
    "cotizacion": 52.07,
    "metricas": {
     "rentabilidad": 0.0311,
@@ -3118,6 +3187,7 @@
    "nombre": "Kimberly-Clark Corporation",
    "tipo": "accion",
    "sector": "Consumer Defensive",
+   "moneda_original": null,
    "cotizacion": 109.11,
    "metricas": {
     "rentabilidad": 0.0467,
@@ -3165,6 +3235,7 @@
    "nombre": "iShares Core Dividend Growth ETF",
    "tipo": "etf",
    "sector": "ETF",
+   "moneda_original": null,
    "cotizacion": 80.39,
    "metricas": {
     "rentabilidad": 0.0186,
@@ -3203,6 +3274,7 @@
    "nombre": "Bristol-Myers Squibb Company",
    "tipo": "accion",
    "sector": "Healthcare",
+   "moneda_original": null,
    "cotizacion": 61.12,
    "metricas": {
     "rentabilidad": 0.0412,
@@ -3250,6 +3322,7 @@
    "nombre": "The Goldman Sachs Group, Inc.",
    "tipo": "accion",
    "sector": "Financial Services",
+   "moneda_original": null,
    "cotizacion": 812.87,
    "metricas": {
     "rentabilidad": 0.0221,
@@ -3299,6 +3372,7 @@
    "nombre": "The PNC Financial Services Group, Inc.",
    "tipo": "accion",
    "sector": "Financial Services",
+   "moneda_original": null,
    "cotizacion": 222.7,
    "metricas": {
     "rentabilidad": 0.0332,
@@ -3346,6 +3420,7 @@
    "nombre": "Sysco Corporation",
    "tipo": "accion",
    "sector": "Consumer Defensive",
+   "moneda_original": null,
    "cotizacion": 83.31,
    "metricas": {
     "rentabilidad": 0.0262,
@@ -3393,6 +3468,7 @@
    "nombre": "C.H. Robinson Worldwide, Inc.",
    "tipo": "accion",
    "sector": "Industrials",
+   "moneda_original": null,
    "cotizacion": 146.98,
    "metricas": {
     "rentabilidad": 0.0171,
@@ -3443,6 +3519,7 @@
    "nombre": "Becton, Dickinson and Company",
    "tipo": "accion",
    "sector": "Healthcare",
+   "moneda_original": null,
    "cotizacion": 219.36,
    "metricas": {
     "rentabilidad": 0.0181,
@@ -3490,6 +3567,7 @@
    "nombre": "Lockheed Martin Corporation",
    "tipo": "accion",
    "sector": "Industrials",
+   "moneda_original": null,
    "cotizacion": 605.88,
    "metricas": {
     "rentabilidad": 0.0228,
@@ -3537,6 +3615,7 @@
    "nombre": "Fidelity High Dividend ETF",
    "tipo": "etf",
    "sector": "ETF",
+   "moneda_original": null,
    "cotizacion": 61.15,
    "metricas": {
     "rentabilidad": 0.028,
@@ -3575,6 +3654,7 @@
    "nombre": "Fidelity National Financial, Inc.",
    "tipo": "accion",
    "sector": "Financial Services",
+   "moneda_original": null,
    "cotizacion": 45.58,
    "metricas": {
     "rentabilidad": 0.0456,
@@ -3625,6 +3705,7 @@
    "nombre": "Johnson & Johnson",
    "tipo": "accion",
    "sector": "Healthcare",
+   "moneda_original": null,
    "cotizacion": 275.51,
    "metricas": {
     "rentabilidad": 0.0193,
@@ -3672,6 +3753,7 @@
    "nombre": "The Procter & Gamble Company",
    "tipo": "accion",
    "sector": "Consumer Defensive",
+   "moneda_original": null,
    "cotizacion": 172.86,
    "metricas": {
     "rentabilidad": 0.025,
@@ -3719,6 +3801,7 @@
    "nombre": "Consolidated Edison, Inc.",
    "tipo": "accion",
    "sector": "Utilities",
+   "moneda_original": null,
    "cotizacion": 120.18,
    "metricas": {
     "rentabilidad": 0.0296,
@@ -3766,6 +3849,7 @@
    "nombre": "Medtronic plc",
    "tipo": "accion",
    "sector": "Healthcare",
+   "moneda_original": null,
    "cotizacion": 95.41,
    "metricas": {
     "rentabilidad": 0.03,
@@ -3813,6 +3897,7 @@
    "nombre": "Essential Utilities, Inc.",
    "tipo": "accion",
    "sector": "Utilities",
+   "moneda_original": null,
    "cotizacion": 46.64,
    "metricas": {
     "rentabilidad": 0.0302,
@@ -3860,6 +3945,7 @@
    "nombre": "Equinix, Inc.",
    "tipo": "reit",
    "sector": "Real Estate",
+   "moneda_original": null,
    "cotizacion": 984.87,
    "metricas": {
     "rentabilidad": 0.021,
@@ -3909,6 +3995,7 @@
    "nombre": "iShares Core High Dividend ETF",
    "tipo": "etf",
    "sector": "ETF",
+   "moneda_original": null,
    "cotizacion": 30.64,
    "metricas": {
     "rentabilidad": 0.0334,
@@ -3951,6 +4038,7 @@
    "nombre": "Merck & Co., Inc.",
    "tipo": "accion",
    "sector": "Healthcare",
+   "moneda_original": null,
    "cotizacion": 141.32,
    "metricas": {
     "rentabilidad": 0.0241,
@@ -3998,6 +4086,7 @@
    "nombre": "NXP Semiconductors N.V.",
    "tipo": "accion",
    "sector": "Technology",
+   "moneda_original": null,
    "cotizacion": 253.19,
    "metricas": {
     "rentabilidad": 0.016,
@@ -4048,6 +4137,7 @@
    "nombre": "U.S. Bancorp",
    "tipo": "accion",
    "sector": "Financial Services",
+   "moneda_original": null,
    "cotizacion": 59.29,
    "metricas": {
     "rentabilidad": 0.0354,
@@ -4095,6 +4185,7 @@
    "nombre": "Xcel Energy Inc.",
    "tipo": "accion",
    "sector": "Utilities",
+   "moneda_original": null,
    "cotizacion": 81.47,
    "metricas": {
     "rentabilidad": 0.0288,
@@ -4142,6 +4233,7 @@
    "nombre": "Digital Realty Trust, Inc.",
    "tipo": "reit",
    "sector": "Real Estate",
+   "moneda_original": null,
    "cotizacion": 167.16,
    "metricas": {
     "rentabilidad": 0.0292,
@@ -4189,6 +4281,7 @@
    "nombre": "Vanguard High Dividend Yield Index Fund ETF Shares",
    "tipo": "etf",
    "sector": "ETF",
+   "moneda_original": null,
    "cotizacion": 160.37,
    "metricas": {
     "rentabilidad": 0.0229,
@@ -4227,6 +4320,7 @@
    "nombre": "JPMorgan Equity Premium Income ETF",
    "tipo": "etf",
    "sector": "ETF",
+   "moneda_original": null,
    "cotizacion": 56.73,
    "metricas": {
     "rentabilidad": 0.0805,
@@ -4272,6 +4366,7 @@
    "nombre": "Entergy Corporation",
    "tipo": "accion",
    "sector": "Utilities",
+   "moneda_original": null,
    "cotizacion": 107.95,
    "metricas": {
     "rentabilidad": 0.0241,
@@ -4319,6 +4414,7 @@
    "nombre": "General Mills, Inc.",
    "tipo": "accion",
    "sector": "Consumer Defensive",
+   "moneda_original": null,
    "cotizacion": 35.85,
    "metricas": {
     "rentabilidad": 0.0681,
@@ -4372,6 +4468,7 @@
    "nombre": "Honeywell International Inc.",
    "tipo": "accion",
    "sector": "Industrials",
+   "moneda_original": null,
    "cotizacion": 228.48,
    "metricas": {
     "rentabilidad": 0.0171,
@@ -4419,6 +4516,7 @@
    "nombre": "Norfolk Southern Corporation",
    "tipo": "accion",
    "sector": "Industrials",
+   "moneda_original": null,
    "cotizacion": 327.4,
    "metricas": {
     "rentabilidad": 0.0165,
@@ -4466,6 +4564,7 @@
    "nombre": "Target Corporation",
    "tipo": "accion",
    "sector": "Consumer Defensive",
+   "moneda_original": null,
    "cotizacion": 171.97,
    "metricas": {
     "rentabilidad": 0.0267,
@@ -4513,6 +4612,7 @@
    "nombre": "Union Pacific Corporation",
    "tipo": "accion",
    "sector": "Industrials",
+   "moneda_original": null,
    "cotizacion": 297.89,
    "metricas": {
     "rentabilidad": 0.0187,
@@ -4560,6 +4660,7 @@
    "nombre": "Colgate-Palmolive Company",
    "tipo": "accion",
    "sector": "Consumer Defensive",
+   "moneda_original": null,
    "cotizacion": 99.76,
    "metricas": {
     "rentabilidad": 0.0212,
@@ -4607,6 +4708,7 @@
    "nombre": "Duke Energy Corporation",
    "tipo": "accion",
    "sector": "Utilities",
+   "moneda_original": null,
    "cotizacion": 131.91,
    "metricas": {
     "rentabilidad": 0.0326,
@@ -4654,6 +4756,7 @@
    "nombre": "The Southern Company",
    "tipo": "accion",
    "sector": "Utilities",
+   "moneda_original": null,
    "cotizacion": 95.04,
    "metricas": {
     "rentabilidad": 0.0318,
@@ -4701,6 +4804,7 @@
    "nombre": "WEC Energy Group, Inc.",
    "tipo": "accion",
    "sector": "Utilities",
+   "moneda_original": null,
    "cotizacion": 119.08,
    "metricas": {
     "rentabilidad": 0.032,
@@ -4748,6 +4852,7 @@
    "nombre": "Alexandria Real Estate Equities, Inc.",
    "tipo": "reit",
    "sector": "Real Estate",
+   "moneda_original": null,
    "cotizacion": 43.37,
    "metricas": {
     "rentabilidad": 0.0664,
@@ -4801,6 +4906,7 @@
    "nombre": "STAG Industrial, Inc.",
    "tipo": "reit",
    "sector": "Real Estate",
+   "moneda_original": null,
    "cotizacion": 37.68,
    "metricas": {
     "rentabilidad": 0.0342,
@@ -4848,6 +4954,7 @@
    "nombre": "ProShares S&P 500 Dividend Aristocrats ETF",
    "tipo": "etf",
    "sector": "ETF",
+   "moneda_original": null,
    "cotizacion": 61.07,
    "metricas": {
     "rentabilidad": 0.0192,
@@ -4886,6 +4993,7 @@
    "nombre": "Gilead Sciences, Inc.",
    "tipo": "accion",
    "sector": "Healthcare",
+   "moneda_original": null,
    "cotizacion": 177.0,
    "metricas": {
     "rentabilidad": 0.0184,
@@ -4933,6 +5041,7 @@
    "nombre": "MetLife, Inc.",
    "tipo": "accion",
    "sector": "Financial Services",
+   "moneda_original": null,
    "cotizacion": 101.07,
    "metricas": {
     "rentabilidad": 0.0232,
@@ -4980,6 +5089,7 @@
    "nombre": "Morgan Stanley",
    "tipo": "accion",
    "sector": "Financial Services",
+   "moneda_original": null,
    "cotizacion": 170.88,
    "metricas": {
     "rentabilidad": 0.0252,
@@ -5029,6 +5139,7 @@
    "nombre": "Pinnacle West Capital Corporation",
    "tipo": "accion",
    "sector": "Utilities",
+   "moneda_original": null,
    "cotizacion": 102.72,
    "metricas": {
     "rentabilidad": 0.0356,
@@ -5076,6 +5187,7 @@
    "nombre": "iShares Select Dividend ETF",
    "tipo": "etf",
    "sector": "ETF",
+   "moneda_original": null,
    "cotizacion": 162.07,
    "metricas": {
     "rentabilidad": 0.033,
@@ -5114,6 +5226,7 @@
    "nombre": "Hormel Foods Corporation",
    "tipo": "accion",
    "sector": "Consumer Defensive",
+   "moneda_original": null,
    "cotizacion": 22.72,
    "metricas": {
     "rentabilidad": 0.0516,
@@ -5164,6 +5277,7 @@
    "nombre": "Sempra",
    "tipo": "accion",
    "sector": "Utilities",
+   "moneda_original": null,
    "cotizacion": 79.05,
    "metricas": {
     "rentabilidad": 0.0331,
@@ -5214,6 +5328,7 @@
    "nombre": "Keurig Dr Pepper Inc.",
    "tipo": "accion",
    "sector": "Consumer Defensive",
+   "moneda_original": null,
    "cotizacion": 35.45,
    "metricas": {
     "rentabilidad": 0.026,
@@ -5261,6 +5376,7 @@
    "nombre": "Agree Realty Corporation",
    "tipo": "reit",
    "sector": "Real Estate",
+   "moneda_original": null,
    "cotizacion": 73.15,
    "metricas": {
     "rentabilidad": 0.0399,
@@ -5315,6 +5431,7 @@
    "nombre": "CubeSmart",
    "tipo": "reit",
    "sector": "Real Estate",
+   "moneda_original": null,
    "cotizacion": 45.65,
    "metricas": {
     "rentabilidad": 0.0464,
@@ -5362,6 +5479,7 @@
    "nombre": "State Street SPDR S&P Dividend ETF",
    "tipo": "etf",
    "sector": "ETF",
+   "moneda_original": null,
    "cotizacion": 164.43,
    "metricas": {
     "rentabilidad": 0.023,
@@ -5400,6 +5518,7 @@
    "nombre": "The Kroger Co.",
    "tipo": "accion",
    "sector": "Consumer Defensive",
+   "moneda_original": null,
    "cotizacion": 69.36,
    "metricas": {
     "rentabilidad": 0.0213,
@@ -5450,6 +5569,7 @@
    "nombre": "United Parcel Service, Inc.",
    "tipo": "accion",
    "sector": "Industrials",
+   "moneda_original": null,
    "cotizacion": 112.63,
    "metricas": {
     "rentabilidad": 0.0582,
@@ -5500,6 +5620,7 @@
    "nombre": "Albemarle Corporation",
    "tipo": "accion",
    "sector": "Basic Materials",
+   "moneda_original": null,
    "cotizacion": 82.93,
    "metricas": {
     "rentabilidad": 0.0196,
@@ -5554,6 +5675,7 @@
    "nombre": "Realty Income Corporation",
    "tipo": "reit",
    "sector": "Real Estate",
+   "moneda_original": null,
    "cotizacion": 60.51,
    "metricas": {
     "rentabilidad": 0.0492,
@@ -5608,6 +5730,7 @@
    "nombre": "Alliant Energy Corporation",
    "tipo": "accion",
    "sector": "Utilities",
+   "moneda_original": null,
    "cotizacion": 73.22,
    "metricas": {
     "rentabilidad": 0.0292,
@@ -5655,6 +5778,7 @@
    "nombre": "Tyson Foods, Inc.",
    "tipo": "accion",
    "sector": "Consumer Defensive",
+   "moneda_original": null,
    "cotizacion": 63.2,
    "metricas": {
     "rentabilidad": 0.0323,
@@ -5702,6 +5826,7 @@
    "nombre": "Evergy, Inc.",
    "tipo": "accion",
    "sector": "Utilities",
+   "moneda_original": null,
    "cotizacion": 87.64,
    "metricas": {
     "rentabilidad": 0.032,
@@ -5749,6 +5874,7 @@
    "nombre": "Mondelez International, Inc.",
    "tipo": "accion",
    "sector": "Consumer Defensive",
+   "moneda_original": null,
    "cotizacion": 67.77,
    "metricas": {
     "rentabilidad": 0.0298,
@@ -5796,6 +5922,7 @@
    "nombre": "Verizon Communications Inc.",
    "tipo": "accion",
    "sector": "Communication Services",
+   "moneda_original": null,
    "cotizacion": 47.54,
    "metricas": {
     "rentabilidad": 0.0592,
@@ -5846,6 +5973,7 @@
    "nombre": "Extra Space Storage Inc.",
    "tipo": "reit",
    "sector": "Real Estate",
+   "moneda_original": null,
    "cotizacion": 161.78,
    "metricas": {
     "rentabilidad": 0.0401,
@@ -5893,6 +6021,7 @@
    "nombre": "Federal Realty Investment Trust",
    "tipo": "reit",
    "sector": "Real Estate",
+   "moneda_original": null,
    "cotizacion": 114.49,
    "metricas": {
     "rentabilidad": 0.0397,
@@ -5940,6 +6069,7 @@
    "nombre": "JPMorgan Chase & Co.",
    "tipo": "accion",
    "sector": "Financial Services",
+   "moneda_original": null,
    "cotizacion": 322.96,
    "metricas": {
     "rentabilidad": 0.019,
@@ -5989,6 +6119,7 @@
    "nombre": "Amgen Inc.",
    "tipo": "accion",
    "sector": "Healthcare",
+   "moneda_original": null,
    "cotizacion": 474.08,
    "metricas": {
     "rentabilidad": 0.0213,
@@ -6036,6 +6167,7 @@
    "nombre": "Phillips 66",
    "tipo": "accion",
    "sector": "Energy",
+   "moneda_original": null,
    "cotizacion": 242.12,
    "metricas": {
     "rentabilidad": 0.0212,
@@ -6086,6 +6218,7 @@
    "nombre": "The J. M. Smucker Company",
    "tipo": "accion",
    "sector": "Consumer Defensive",
+   "moneda_original": null,
    "cotizacion": 126.86,
    "metricas": {
     "rentabilidad": 0.035,
@@ -6136,6 +6269,7 @@
    "nombre": "ExxonMobil Holdings Corporation",
    "tipo": "accion",
    "sector": "Energy",
+   "moneda_original": null,
    "cotizacion": 160.18,
    "metricas": {
     "rentabilidad": 0.026,
@@ -6186,6 +6320,7 @@
    "nombre": "Industria de Diseño Textil, S.A.",
    "tipo": "accion",
    "sector": "Consumer Cyclical",
+   "moneda_original": "EUR",
    "cotizacion": 64.3406,
    "metricas": {
     "rentabilidad": 0.0298,
@@ -6231,6 +6366,7 @@
    "nombre": "BlackRock, Inc.",
    "tipo": "accion",
    "sector": "Financial Services",
+   "moneda_original": null,
    "cotizacion": 1166.96,
    "metricas": {
     "rentabilidad": 0.0192,
@@ -6278,6 +6414,7 @@
    "nombre": "Principal Financial Group, Inc.",
    "tipo": "accion",
    "sector": "Financial Services",
+   "moneda_original": null,
    "cotizacion": 110.87,
    "metricas": {
     "rentabilidad": 0.0293,
@@ -6328,6 +6465,7 @@
    "nombre": "Main Street Capital Corporation",
    "tipo": "accion",
    "sector": "Financial Services",
+   "moneda_original": null,
    "cotizacion": 58.12,
    "metricas": {
     "rentabilidad": 0.0747,
@@ -6385,6 +6523,7 @@
    "nombre": "Schwab International Dividend Equity ETF",
    "tipo": "etf",
    "sector": "ETF",
+   "moneda_original": null,
    "cotizacion": 32.75,
    "metricas": {
     "rentabilidad": 0.0359,
@@ -6425,6 +6564,7 @@
    "nombre": "CVS Health Corporation",
    "tipo": "accion",
    "sector": "Healthcare",
+   "moneda_original": null,
    "cotizacion": 82.61,
    "metricas": {
     "rentabilidad": 0.0322,
@@ -6475,6 +6615,7 @@
    "nombre": "Genuine Parts Company",
    "tipo": "accion",
    "sector": "Consumer Cyclical",
+   "moneda_original": null,
    "cotizacion": 124.0,
    "metricas": {
     "rentabilidad": 0.034,
@@ -6525,6 +6666,7 @@
    "nombre": "Microchip Technology Incorporated",
    "tipo": "accion",
    "sector": "Technology",
+   "moneda_original": null,
    "cotizacion": 60.37,
    "metricas": {
     "rentabilidad": 0.0301,
@@ -6576,6 +6718,7 @@
    "nombre": "Philip Morris International Inc.",
    "tipo": "accion",
    "sector": "Consumer Defensive",
+   "moneda_original": null,
    "cotizacion": 187.8,
    "metricas": {
     "rentabilidad": 0.032,
@@ -6623,6 +6766,7 @@
    "nombre": "Best Buy Co., Inc.",
    "tipo": "accion",
    "sector": "Consumer Cyclical",
+   "moneda_original": null,
    "cotizacion": 104.18,
    "metricas": {
     "rentabilidad": 0.0368,
@@ -6673,6 +6817,7 @@
    "nombre": "Omnicom Group Inc.",
    "tipo": "accion",
    "sector": "Communication Services",
+   "moneda_original": null,
    "cotizacion": 92.23,
    "metricas": {
     "rentabilidad": 0.0347,
@@ -6726,6 +6871,7 @@
    "nombre": "Franklin Templeton Inc.",
    "tipo": "accion",
    "sector": "Financial Services",
+   "moneda_original": null,
    "cotizacion": 34.18,
    "metricas": {
     "rentabilidad": 0.0386,
@@ -6773,6 +6919,7 @@
    "nombre": "The Coca-Cola Company",
    "tipo": "accion",
    "sector": "Consumer Defensive",
+   "moneda_original": null,
    "cotizacion": 97.4,
    "metricas": {
     "rentabilidad": 0.0216,
@@ -6820,6 +6967,7 @@
    "nombre": "Altria Group, Inc.",
    "tipo": "accion",
    "sector": "Consumer Defensive",
+   "moneda_original": null,
    "cotizacion": 76.89,
    "metricas": {
     "rentabilidad": 0.0558,
@@ -6867,6 +7015,7 @@
    "nombre": "Chevron Corporation",
    "tipo": "accion",
    "sector": "Energy",
+   "moneda_original": null,
    "cotizacion": 212.45,
    "metricas": {
     "rentabilidad": 0.0335,
@@ -6917,6 +7066,7 @@
    "nombre": "Starbucks Corporation",
    "tipo": "accion",
    "sector": "Consumer Cyclical",
+   "moneda_original": null,
    "cotizacion": 108.8,
    "metricas": {
     "rentabilidad": 0.0229,
@@ -6967,6 +7117,7 @@
    "nombre": "ONEOK, Inc.",
    "tipo": "accion",
    "sector": "Energy",
+   "moneda_original": null,
    "cotizacion": 87.74,
    "metricas": {
     "rentabilidad": 0.0488,
@@ -7014,6 +7165,7 @@
    "nombre": "Iron Mountain Incorporated",
    "tipo": "reit",
    "sector": "Real Estate",
+   "moneda_original": null,
    "cotizacion": 104.36,
    "metricas": {
     "rentabilidad": 0.0331,
@@ -7063,6 +7215,7 @@
    "nombre": "Texas Instruments Incorporated",
    "tipo": "accion",
    "sector": "Technology",
+   "moneda_original": null,
    "cotizacion": 281.85,
    "metricas": {
     "rentabilidad": 0.0205,
@@ -7113,6 +7266,7 @@
    "nombre": "Pfizer Inc.",
    "tipo": "accion",
    "sector": "Healthcare",
+   "moneda_original": null,
    "cotizacion": 28.52,
    "metricas": {
     "rentabilidad": 0.0603,
@@ -7163,6 +7317,7 @@
    "nombre": "Stanley Black & Decker, Inc.",
    "tipo": "accion",
    "sector": "Industrials",
+   "moneda_original": null,
    "cotizacion": 110.92,
    "metricas": {
     "rentabilidad": 0.03,
@@ -7213,6 +7368,7 @@
    "nombre": "Hasbro, Inc.",
    "tipo": "accion",
    "sector": "Consumer Cyclical",
+   "moneda_original": null,
    "cotizacion": 109.09,
    "metricas": {
     "rentabilidad": 0.0257,
@@ -7266,6 +7422,7 @@
    "nombre": "AbbVie Inc.",
    "tipo": "accion",
    "sector": "Healthcare",
+   "moneda_original": null,
    "cotizacion": 291.88,
    "metricas": {
     "rentabilidad": 0.0237,
@@ -7316,6 +7473,7 @@
    "nombre": "Crown Castle Inc.",
    "tipo": "reit",
    "sector": "Real Estate",
+   "moneda_original": null,
    "cotizacion": 84.2,
    "metricas": {
     "rentabilidad": 0.0505,
@@ -7366,6 +7524,7 @@
    "nombre": "Air Products and Chemicals, Inc.",
    "tipo": "accion",
    "sector": "Basic Materials",
+   "moneda_original": null,
    "cotizacion": 319.09,
    "metricas": {
     "rentabilidad": 0.0226,
@@ -7416,6 +7575,7 @@
    "nombre": "NVIDIA Corporation",
    "tipo": "accion",
    "sector": "Technology",
+   "moneda_original": null,
    "cotizacion": 150.49,
    "metricas": {
     "rentabilidad": 0.0035,
@@ -7463,6 +7623,7 @@
    "nombre": "Pentair plc",
    "tipo": "accion",
    "sector": "Industrials",
+   "moneda_original": null,
    "cotizacion": 73.41,
    "metricas": {
     "rentabilidad": 0.0147,
@@ -7510,6 +7671,7 @@
    "nombre": "The Charles Schwab Corporation",
    "tipo": "accion",
    "sector": "Financial Services",
+   "moneda_original": null,
    "cotizacion": 94.06,
    "metricas": {
     "rentabilidad": 0.0136,
@@ -7557,6 +7719,7 @@
    "nombre": "Jack Henry & Associates, Inc.",
    "tipo": "accion",
    "sector": "Technology",
+   "moneda_original": null,
    "cotizacion": 182.035,
    "metricas": {
     "rentabilidad": 0.0132,
@@ -7604,6 +7767,7 @@
    "nombre": "FactSet Research Systems Inc.",
    "tipo": "accion",
    "sector": "Financial Services",
+   "moneda_original": null,
    "cotizacion": 323.12,
    "metricas": {
     "rentabilidad": 0.0106,
@@ -7650,6 +7814,7 @@
    "nombre": "Microsoft Corporation",
    "tipo": "accion",
    "sector": "Technology",
+   "moneda_original": null,
    "cotizacion": 492.85,
    "metricas": {
     "rentabilidad": 0.0075,
@@ -7697,6 +7862,7 @@
    "nombre": "Donaldson Company, Inc.",
    "tipo": "accion",
    "sector": "Industrials",
+   "moneda_original": null,
    "cotizacion": 84.75,
    "metricas": {
     "rentabilidad": 0.0146,
@@ -7744,6 +7910,7 @@
    "nombre": "S&P Global Inc.",
    "tipo": "accion",
    "sector": "Financial Services",
+   "moneda_original": null,
    "cotizacion": 461.24,
    "metricas": {
     "rentabilidad": 0.0082,
@@ -7791,6 +7958,7 @@
    "nombre": "Meta Platforms, Inc.",
    "tipo": "accion",
    "sector": "Communication Services",
+   "moneda_original": null,
    "cotizacion": 628.96,
    "metricas": {
     "rentabilidad": 0.0033,
@@ -7840,6 +8008,7 @@
    "nombre": "Costco Wholesale Corporation",
    "tipo": "accion",
    "sector": "Consumer Defensive",
+   "moneda_original": null,
    "cotizacion": 1097.81,
    "metricas": {
     "rentabilidad": 0.0325,
@@ -7890,6 +8059,7 @@
    "nombre": "Stryker Corporation",
    "tipo": "accion",
    "sector": "Healthcare",
+   "moneda_original": null,
    "cotizacion": 334.27,
    "metricas": {
     "rentabilidad": 0.0105,
@@ -7937,6 +8107,7 @@
    "nombre": "Eaton Corporation plc",
    "tipo": "accion",
    "sector": "Industrials",
+   "moneda_original": null,
    "cotizacion": 325.92,
    "metricas": {
     "rentabilidad": 0.0135,
@@ -7984,6 +8155,7 @@
    "nombre": "Fidelity National Information Services, Inc.",
    "tipo": "accion",
    "sector": "Technology",
+   "moneda_original": null,
    "cotizacion": 28.21,
    "metricas": {
     "rentabilidad": 0.061,
@@ -8033,6 +8205,7 @@
    "nombre": "Ameriprise Financial, Inc.",
    "tipo": "accion",
    "sector": "Financial Services",
+   "moneda_original": null,
    "cotizacion": 507.12,
    "metricas": {
     "rentabilidad": 0.0132,
@@ -8080,6 +8253,7 @@
    "nombre": "Hubbell Incorporated",
    "tipo": "accion",
    "sector": "Industrials",
+   "moneda_original": null,
    "cotizacion": 434.01,
    "metricas": {
     "rentabilidad": 0.0098,
@@ -8126,6 +8300,7 @@
    "nombre": "Rockwell Automation, Inc.",
    "tipo": "accion",
    "sector": "Industrials",
+   "moneda_original": null,
    "cotizacion": 394.25,
    "metricas": {
     "rentabilidad": 0.0142,
@@ -8173,6 +8348,7 @@
    "nombre": "Lincoln Electric Holdings, Inc.",
    "tipo": "accion",
    "sector": "Industrials",
+   "moneda_original": null,
    "cotizacion": 257.43,
    "metricas": {
     "rentabilidad": 0.0123,
@@ -8220,6 +8396,7 @@
    "nombre": "L3Harris Technologies, Inc.",
    "tipo": "accion",
    "sector": "Industrials",
+   "moneda_original": null,
    "cotizacion": 266.09,
    "metricas": {
     "rentabilidad": 0.0141,
@@ -8266,6 +8443,7 @@
    "nombre": "Danaher Corporation",
    "tipo": "accion",
    "sector": "Healthcare",
+   "moneda_original": null,
    "cotizacion": 228.89,
    "metricas": {
     "rentabilidad": 0.0066,
@@ -8316,6 +8494,7 @@
    "nombre": "Roper Technologies, Inc.",
    "tipo": "accion",
    "sector": "Technology",
+   "moneda_original": null,
    "cotizacion": 484.45,
    "metricas": {
     "rentabilidad": 0.0075,
@@ -8366,6 +8545,7 @@
    "nombre": "Parker-Hannifin Corporation",
    "tipo": "accion",
    "sector": "Industrials",
+   "moneda_original": null,
    "cotizacion": 912.36,
    "metricas": {
     "rentabilidad": 0.0085,
@@ -8413,6 +8593,7 @@
    "nombre": "Williams-Sonoma, Inc.",
    "tipo": "accion",
    "sector": "Consumer Cyclical",
+   "moneda_original": null,
    "cotizacion": 212.86,
    "metricas": {
     "rentabilidad": 0.0138,
@@ -8460,6 +8641,7 @@
    "nombre": "Church & Dwight Co., Inc.",
    "tipo": "accion",
    "sector": "Consumer Defensive",
+   "moneda_original": null,
    "cotizacion": 112.62,
    "metricas": {
     "rentabilidad": 0.0109,
@@ -8507,6 +8689,7 @@
    "nombre": "The Sherwin-Williams Company",
    "tipo": "accion",
    "sector": "Basic Materials",
+   "moneda_original": null,
    "cotizacion": 363.24,
    "metricas": {
     "rentabilidad": 0.0088,
@@ -8554,6 +8737,7 @@
    "nombre": "T. Rowe Price Group, Inc.",
    "tipo": "accion",
    "sector": "Financial Services",
+   "moneda_original": null,
    "cotizacion": 106.57,
    "metricas": {
     "rentabilidad": 0.0485,
@@ -8601,6 +8785,7 @@
    "nombre": "UMB Financial Corporation",
    "tipo": "accion",
    "sector": "Financial Services",
+   "moneda_original": null,
    "cotizacion": 130.11,
    "metricas": {
     "rentabilidad": 0.0138,
@@ -8648,6 +8833,7 @@
    "nombre": "Broadcom Inc.",
    "tipo": "accion",
    "sector": "Technology",
+   "moneda_original": null,
    "cotizacion": 312.34,
    "metricas": {
     "rentabilidad": 0.0083,
@@ -8695,6 +8881,7 @@
    "nombre": "EQT Corporation",
    "tipo": "accion",
    "sector": "Energy",
+   "moneda_original": null,
    "cotizacion": 51.86,
    "metricas": {
     "rentabilidad": 0.0128,
@@ -8745,6 +8932,7 @@
    "nombre": "TE Connectivity plc",
    "tipo": "accion",
    "sector": "Technology",
+   "moneda_original": null,
    "cotizacion": 217.82,
    "metricas": {
     "rentabilidad": 0.014,
@@ -8792,6 +8980,7 @@
    "nombre": "Tapestry, Inc.",
    "tipo": "accion",
    "sector": "Consumer Cyclical",
+   "moneda_original": null,
    "cotizacion": 128.02,
    "metricas": {
     "rentabilidad": 0.013,
@@ -8839,6 +9028,7 @@
    "nombre": "W.W. Grainger, Inc.",
    "tipo": "accion",
    "sector": "Industrials",
+   "moneda_original": null,
    "cotizacion": 1431.87,
    "metricas": {
     "rentabilidad": 0.0068,
@@ -8886,6 +9076,7 @@
    "nombre": "Linde plc",
    "tipo": "accion",
    "sector": "Basic Materials",
+   "moneda_original": null,
    "cotizacion": 532.61,
    "metricas": {
     "rentabilidad": 0.0118,
@@ -8933,6 +9124,7 @@
    "nombre": "RTX Corporation",
    "tipo": "accion",
    "sector": "Industrials",
+   "moneda_original": null,
    "cotizacion": 198.48,
    "metricas": {
     "rentabilidad": 0.0145,
@@ -8980,6 +9172,7 @@
    "nombre": "Dover Corporation",
    "tipo": "accion",
    "sector": "Industrials",
+   "moneda_original": null,
    "cotizacion": 206.92,
    "metricas": {
     "rentabilidad": 0.0076,
@@ -9026,6 +9219,7 @@
    "nombre": "Intercontinental Exchange, Inc.",
    "tipo": "accion",
    "sector": "Financial Services",
+   "moneda_original": null,
    "cotizacion": 178.49,
    "metricas": {
     "rentabilidad": 0.0114,
@@ -9073,6 +9267,7 @@
    "nombre": "Mastercard Incorporated",
    "tipo": "accion",
    "sector": "Financial Services",
+   "moneda_original": null,
    "cotizacion": 666.96,
    "metricas": {
     "rentabilidad": 0.0052,
@@ -9120,6 +9315,7 @@
    "nombre": "Vanguard Dividend Appreciation Index Fund ETF Shares",
    "tipo": "etf",
    "sector": "ETF",
+   "moneda_original": null,
    "cotizacion": 245.81,
    "metricas": {
     "rentabilidad": 0.0148,
@@ -9158,6 +9354,7 @@
    "nombre": "AT&T Inc.",
    "tipo": "accion",
    "sector": "Communication Services",
+   "moneda_original": null,
    "cotizacion": 23.21,
    "metricas": {
     "rentabilidad": 0.0479,
@@ -9205,6 +9402,7 @@
    "nombre": "Visa Inc.",
    "tipo": "accion",
    "sector": "Financial Services",
+   "moneda_original": null,
    "cotizacion": 429.56,
    "metricas": {
     "rentabilidad": 0.0065,
@@ -9252,6 +9450,7 @@
    "nombre": "Cintas Corporation",
    "tipo": "accion",
    "sector": "Industrials",
+   "moneda_original": null,
    "cotizacion": 228.58,
    "metricas": {
     "rentabilidad": 0.0085,
@@ -9299,6 +9498,7 @@
    "nombre": "Waste Management, Inc.",
    "tipo": "accion",
    "sector": "Industrials",
+   "moneda_original": null,
    "cotizacion": 246.49,
    "metricas": {
     "rentabilidad": 0.0148,
@@ -9346,6 +9546,7 @@
    "nombre": "Walmart Inc.",
    "tipo": "accion",
    "sector": "Consumer Defensive",
+   "moneda_original": null,
    "cotizacion": 133.13,
    "metricas": {
     "rentabilidad": 0.0074,
@@ -9393,6 +9594,7 @@
    "nombre": "Ecolab Inc.",
    "tipo": "accion",
    "sector": "Basic Materials",
+   "moneda_original": null,
    "cotizacion": 311.67,
    "metricas": {
     "rentabilidad": 0.0094,
@@ -9440,6 +9642,7 @@
    "nombre": "Caterpillar Inc.",
    "tipo": "accion",
    "sector": "Industrials",
+   "moneda_original": null,
    "cotizacion": 561.74,
    "metricas": {
     "rentabilidad": 0.0112,
@@ -9489,6 +9692,7 @@
    "nombre": "Expeditors International of Washington, Inc.",
    "tipo": "accion",
    "sector": "Industrials",
+   "moneda_original": null,
    "cotizacion": 199.46,
    "metricas": {
     "rentabilidad": 0.0079,
@@ -9537,6 +9741,7 @@
    "nombre": "SEI Investments Company",
    "tipo": "accion",
    "sector": "Financial Services",
+   "moneda_original": null,
    "cotizacion": 104.76,
    "metricas": {
     "rentabilidad": 0.0099,
@@ -9582,6 +9787,7 @@
    "nombre": "Chubb Limited",
    "tipo": "accion",
    "sector": "Financial Services",
+   "moneda_original": null,
    "cotizacion": 381.02,
    "metricas": {
     "rentabilidad": 0.0079,
@@ -9628,6 +9834,7 @@
    "nombre": "Lam Research Corporation",
    "tipo": "accion",
    "sector": "Technology",
+   "moneda_original": null,
    "cotizacion": 192.69,
    "metricas": {
     "rentabilidad": 0.0058,
@@ -9677,6 +9884,7 @@
    "nombre": "Nasdaq, Inc.",
    "tipo": "accion",
    "sector": "Financial Services",
+   "moneda_original": null,
    "cotizacion": 109.14,
    "metricas": {
     "rentabilidad": 0.0106,
@@ -9724,6 +9932,7 @@
    "nombre": "The Travelers Companies, Inc.",
    "tipo": "accion",
    "sector": "Financial Services",
+   "moneda_original": null,
    "cotizacion": 407.29,
    "metricas": {
     "rentabilidad": 0.0115,
@@ -9771,6 +9980,7 @@
    "nombre": "Masco Corporation",
    "tipo": "accion",
    "sector": "Industrials",
+   "moneda_original": null,
    "cotizacion": 87.23,
    "metricas": {
     "rentabilidad": 0.0147,
@@ -9818,6 +10028,7 @@
    "nombre": "Motorola Solutions, Inc.",
    "tipo": "accion",
    "sector": "Technology",
+   "moneda_original": null,
    "cotizacion": 544.83,
    "metricas": {
     "rentabilidad": 0.0089,
@@ -9865,6 +10076,7 @@
    "nombre": "Republic Services, Inc.",
    "tipo": "accion",
    "sector": "Industrials",
+   "moneda_original": null,
    "cotizacion": 253.26,
    "metricas": {
     "rentabilidad": 0.01,
@@ -9912,6 +10124,7 @@
    "nombre": "Cardinal Health, Inc.",
    "tipo": "accion",
    "sector": "Healthcare",
+   "moneda_original": null,
    "cotizacion": 282.86,
    "metricas": {
     "rentabilidad": 0.0073,
@@ -9959,6 +10172,7 @@
    "nombre": "Quest Diagnostics Incorporated",
    "tipo": "accion",
    "sector": "Healthcare",
+   "moneda_original": null,
    "cotizacion": 263.29,
    "metricas": {
     "rentabilidad": 0.0128,
@@ -10006,6 +10220,7 @@
    "nombre": "WisdomTree U.S. Quality Dividend Growth Fund",
    "tipo": "etf",
    "sector": "ETF",
+   "moneda_original": null,
    "cotizacion": 94.86,
    "metricas": {
     "rentabilidad": 0.0125,
@@ -10052,6 +10267,7 @@
    "nombre": "CSX Corporation",
    "tipo": "accion",
    "sector": "Industrials",
+   "moneda_original": null,
    "cotizacion": 51.38,
    "metricas": {
     "rentabilidad": 0.0082,
@@ -10101,6 +10317,7 @@
    "nombre": "Deere & Company",
    "tipo": "accion",
    "sector": "Industrials",
+   "moneda_original": null,
    "cotizacion": 654.24,
    "metricas": {
     "rentabilidad": 0.0099,
@@ -10151,6 +10368,7 @@
    "nombre": "Koninklijke Philips N.V.",
    "tipo": "accion",
    "sector": "Healthcare",
+   "moneda_original": null,
    "cotizacion": 30.12,
    "metricas": {
     "rentabilidad": 0.0336,
@@ -10197,6 +10415,7 @@
    "nombre": "Kimco Realty Corporation",
    "tipo": "reit",
    "sector": "Real Estate",
+   "moneda_original": null,
    "cotizacion": 26.03,
    "metricas": {
     "rentabilidad": 0.0407,
@@ -10244,6 +10463,7 @@
    "nombre": "Emerson Electric Co.",
    "tipo": "accion",
    "sector": "Industrials",
+   "moneda_original": null,
    "cotizacion": 162.29,
    "metricas": {
     "rentabilidad": 0.0139,
@@ -10294,6 +10514,7 @@
    "nombre": "Raymond James Financial, Inc.",
    "tipo": "accion",
    "sector": "Financial Services",
+   "moneda_original": null,
    "cotizacion": 165.15,
    "metricas": {
     "rentabilidad": 0.0131,
@@ -10344,6 +10565,7 @@
    "nombre": "EPR Properties",
    "tipo": "reit",
    "sector": "Real Estate",
+   "moneda_original": null,
    "cotizacion": 60.53,
    "metricas": {
     "rentabilidad": 0.0556,
@@ -10398,6 +10620,7 @@
    "nombre": "Equity Residential",
    "tipo": "reit",
    "sector": "Real Estate",
+   "moneda_original": null,
    "cotizacion": 63.66,
    "metricas": {
     "rentabilidad": null,
@@ -10444,6 +10667,7 @@
    "nombre": "AvalonBay Communities Inc",
    "tipo": "reit",
    "sector": "Real Estate",
+   "moneda_original": null,
    "cotizacion": 184.06,
    "metricas": {
     "rentabilidad": 0.0038,
@@ -10492,6 +10716,7 @@
    "nombre": "First Trust Rising Dividend Achievers ETF",
    "tipo": "etf",
    "sector": "ETF",
+   "moneda_original": null,
    "cotizacion": 77.62,
    "metricas": {
     "rentabilidad": 0.0088,
@@ -10530,6 +10755,7 @@
    "nombre": "Dominion Energy, Inc.",
    "tipo": "accion",
    "sector": "Utilities",
+   "moneda_original": null,
    "cotizacion": 67.94,
    "metricas": {
     "rentabilidad": 0.0393,
@@ -10577,6 +10803,7 @@
    "nombre": "Simon Property Group, Inc.",
    "tipo": "reit",
    "sector": "Real Estate",
+   "moneda_original": null,
    "cotizacion": 235.27,
    "metricas": {
     "rentabilidad": 0.0378,
@@ -10624,6 +10851,7 @@
    "nombre": "International Paper Company",
    "tipo": "accion",
    "sector": "Consumer Cyclical",
+   "moneda_original": null,
    "cotizacion": 34.29,
    "metricas": {
     "rentabilidad": 0.054,
@@ -10678,6 +10906,7 @@
    "nombre": "W. P. Carey Inc.",
    "tipo": "reit",
    "sector": "Real Estate",
+   "moneda_original": null,
    "cotizacion": 66.97,
    "metricas": {
     "rentabilidad": 0.0558,
@@ -10728,6 +10957,7 @@
    "nombre": "Welltower Inc.",
    "tipo": "reit",
    "sector": "Real Estate",
+   "moneda_original": null,
    "cotizacion": 249.69,
    "metricas": {
     "rentabilidad": 0.0127,
@@ -10775,6 +11005,7 @@
    "nombre": "Ventas, Inc.",
    "tipo": "reit",
    "sector": "Real Estate",
+   "moneda_original": null,
    "cotizacion": 88.59,
    "metricas": {
     "rentabilidad": 0.023,
@@ -10822,6 +11053,7 @@
    "nombre": "PACCAR Inc",
    "tipo": "accion",
    "sector": "Industrials",
+   "moneda_original": null,
    "cotizacion": 109.97,
    "metricas": {
     "rentabilidad": 0.0253,
@@ -10873,6 +11105,7 @@
    "nombre": "Nucor Corporation",
    "tipo": "accion",
    "sector": "Basic Materials",
+   "moneda_original": null,
    "cotizacion": 256.75,
    "metricas": {
     "rentabilidad": 0.0087,
@@ -10925,6 +11158,7 @@
    "nombre": "Fastenal Company",
    "tipo": "accion",
    "sector": "Industrials",
+   "moneda_original": null,
    "cotizacion": 53.41,
    "metricas": {
     "rentabilidad": 0.0187,
@@ -10972,6 +11206,7 @@
    "nombre": "Public Storage",
    "tipo": "reit",
    "sector": "Real Estate",
+   "moneda_original": null,
    "cotizacion": 338.2,
    "metricas": {
     "rentabilidad": 0.0355,
@@ -11022,6 +11257,7 @@
    "nombre": "3M Company",
    "tipo": "accion",
    "sector": "Industrials",
+   "moneda_original": null,
    "cotizacion": 191.23,
    "metricas": {
     "rentabilidad": 0.0163,
@@ -11072,6 +11308,7 @@
    "nombre": "The Kraft Heinz Company",
    "tipo": "accion",
    "sector": "Consumer Defensive",
+   "moneda_original": null,
    "cotizacion": 26.49,
    "metricas": {
     "rentabilidad": 0.0453,
@@ -11125,6 +11362,7 @@
    "nombre": "CME Group Inc.",
    "tipo": "accion",
    "sector": "Financial Services",
+   "moneda_original": null,
    "cotizacion": 313.1,
    "metricas": {
     "rentabilidad": 0.0361,
@@ -11172,6 +11410,7 @@
    "nombre": "Brookfield Asset Management Ltd.",
    "tipo": "accion",
    "sector": "Financial Services",
+   "moneda_original": null,
    "cotizacion": 53.56,
    "metricas": {
     "rentabilidad": 0.0281,
@@ -11223,6 +11462,7 @@
    "nombre": "BK",
    "tipo": "accion",
    "sector": null,
+   "moneda_original": null,
    "cotizacion": null,
    "metricas": {
     "rentabilidad": null,
@@ -11273,6 +11513,7 @@
    "nombre": "DFS",
    "tipo": "accion",
    "sector": null,
+   "moneda_original": null,
    "cotizacion": null,
    "metricas": {
     "rentabilidad": null,
@@ -11323,6 +11564,7 @@
    "nombre": "K",
    "tipo": "accion",
    "sector": null,
+   "moneda_original": null,
    "cotizacion": null,
    "metricas": {
     "rentabilidad": null,
@@ -11373,6 +11615,7 @@
    "nombre": "MMC",
    "tipo": "accion",
    "sector": null,
+   "moneda_original": null,
    "cotizacion": null,
    "metricas": {
     "rentabilidad": null,
@@ -11423,6 +11666,7 @@
    "nombre": "IPG",
    "tipo": "accion",
    "sector": null,
+   "moneda_original": null,
    "cotizacion": null,
    "metricas": {
     "rentabilidad": null,
@@ -11473,6 +11717,7 @@
    "nombre": "SNV",
    "tipo": "accion",
    "sector": null,
+   "moneda_original": null,
    "cotizacion": null,
    "metricas": {
     "rentabilidad": null,
@@ -11523,6 +11768,7 @@
    "nombre": "NSA",
    "tipo": "accion",
    "sector": null,
+   "moneda_original": null,
    "cotizacion": null,
    "metricas": {
     "rentabilidad": null,
