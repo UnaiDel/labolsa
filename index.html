@@ -145,7 +145,8 @@ td.st{min-width:9em;max-width:16em}
     <form class="add" id="addf" style="margin-top:20px">
       <label>Ticker<input id="at" required placeholder="KO" autocomplete="off"></label>
       <label>Acciones<input id="an" type="number" step="any" min="0" required placeholder="10"></label>
-      <label>Precio medio ($)<input id="ap" type="number" step="any" min="0" required placeholder="58,40"></label>
+      <label>Precio medio<input id="ap" type="number" step="any" min="0" required placeholder="58,40"></label>
+      <label>Moneda<select id="am"><option value="USD">$ USD</option><option value="EUR">€ EUR</option></select></label>
       <button class="btn">Añadir</button>
       <button class="btn ghost" type="button" id="exp">Copiar cartera</button>
       <label class="btn ghost" style="color:var(--ink);display:inline-flex;align-items:center">Importar<input type="file" id="imp" accept=".json" hidden></label>
@@ -193,6 +194,7 @@ const store={get(){try{return JSON.parse(localStorage.getItem(KEY))}catch(e){ret
 const byT=t=>data.valores.find(v=>v.ticker===t)||data.valores.find(v=>v.ticker.split('.')[0]===t);
 const mia=t=>cartera.some(c=>c.t===t||c.t===t.split('.')[0]);
 const tick=t=>{const c=cartera.find(c=>c.t===t||c.t===t.split('.')[0]);return c?c.t:t};
+const monedaDe=(c,v)=>c.m||v?.moneda_original||'USD';
 const safe=u=>/^https?:\/\//i.test(u||'')?u:'#';
 
 function kpis(){
@@ -227,8 +229,8 @@ function carteraView(){
   let coste=0,valor=0,div=0;const mes=Array(12).fill(0),sec={},al=[],pos=[],neg=[],vals=[];
   $('pnone').hidden=cartera.length>0;
   $('pb').innerHTML=cartera.map((c,i)=>{
-    const v=byT(c.t),px=v?.cotizacion,va=px!=null?px*c.n:null,co=c.p*c.n,dv=v?(v.metricas.dividendo_12m||0)*c.n:null;
-    coste+=co;if(va!=null){valor+=va;const sk=v.sector||'Otros';sec[sk]=(sec[sk]||0)+va}
+    const v=byT(c.t),px=v?.cotizacion,va=px!=null?px*c.n:null,mo=monedaDe(c,v),fx=mo==='USD'?1:(data.cambios||{})[mo],co=fx?c.p*c.n*fx:null,dv=v?(v.metricas.dividendo_12m||0)*c.n:null;
+    coste+=co||0;if(va!=null){valor+=va;const sk=v.sector||'Otros';sec[sk]=(sec[sk]||0)+va}
     if(dv){div+=dv;const ms=v.metricas.meses_pago||[];ms.forEach(x=>mes[x-1]+=dv/ms.length)}
     if(v&&va!=null)vals.push([c.t,va]);
     if(v&&v.en_universo&&(v.etiqueta==='oportunidad_fuerte'||v.etiqueta==='interesante'))pos.push(`<b>${esc(c.t)}</b> en zona de compra: ${TAG[v.etiqueta].toLowerCase()} con ${v.total} puntos y rentabilidad del ${pct(v.metricas.rentabilidad)}.`);
@@ -236,8 +238,8 @@ function carteraView(){
     if(v&&(v.avisos||[]).includes('cuchillo'))neg.push(`<b>${esc(c.t)}</b> ha caído más de un 40 % desde su máximo: revisa por qué.`);
     if(v&&(v.avisos||[]).includes('beneficio_cayendo'))neg.push(`<b>${esc(c.t)}</b> tiene el beneficio por acción a la baja (${pct(v.metricas.tendencia_bpa,0)} en 3 años).`);
     if(news)news.filter(n=>tick(n.ticker)===c.t&&n.tono!=='neutra'&&Date.now()-new Date(n.fecha)<7*864e5).forEach(n=>(n.tono==='positiva'?pos:neg).push(`<b>${esc(c.t)}</b> · noticia: <a href="${esc(safe(n.url))}" target="_blank" rel="noopener">${esc(n.titulo)}</a> <span class="meta">(${esc(n.motivos.join(', '))})</span>`));
-    const g=va!=null?va/co-1:null;
-    return `<tr><td><span class="tk">${esc(c.t)}</span><span class="nm">${v?esc(v.nombre):'Sin datos en el ranking'}</span></td><td class="n hide">${num(c.n,4)}</td><td class="n hide">${usd(co)}</td><td class="n">${usd(va)}</td><td class="n ${g>0?'pos':g<0?'neg':''}">${g==null?'–':(g>0?'+':'')+pct(g)}</td><td class="n">${usd(dv)}</td><td class="n hide">${dv?pct(dv/co):'–'}</td><td>${!v?'':v.en_universo?`<span class="tag ${esc(v.etiqueta)}">${TAG[v.etiqueta]}</span>`:`<span class="nm" title="${esc(v.descartado_por)}">Fuera del ranking: ${esc(v.descartado_por)}</span>`}</td><td><button class="x" data-i="${i}" aria-label="Quitar ${esc(c.t)}">×</button></td></tr>`}).join('')
+    const g=va!=null&&co?va/co-1:null;
+    return `<tr><td><span class="tk">${esc(c.t)}</span><span class="nm">${v?esc(v.nombre):'Sin datos en el ranking'}</span></td><td class="n hide">${num(c.n,4)}</td><td class="n hide">${usd(co)}${mo!=='USD'?`<span class="nm">${num(c.p*c.n)} ${esc(mo)}</span>`:''}</td><td class="n">${usd(va)}</td><td class="n ${g>0?'pos':g<0?'neg':''}">${g==null?'–':(g>0?'+':'')+pct(g)}</td><td class="n">${usd(dv)}</td><td class="n hide">${dv&&co?pct(dv/co):'–'}</td><td>${!v?'':v.en_universo?`<span class="tag ${esc(v.etiqueta)}">${TAG[v.etiqueta]}</span>`:`<span class="nm" title="${esc(v.descartado_por)}">Fuera del ranking: ${esc(v.descartado_por)}</span>`}</td><td><button class="x" data-i="${i}" aria-label="Quitar ${esc(c.t)}">×</button></td></tr>`}).join('')
     +(cartera.length?`<tr><td><b>Total</b></td><td class="hide"></td><td class="n hide"><b>${usd(coste)}</b></td><td class="n"><b>${usd(valor)}</b></td><td class="n ${valor>=coste?'pos':'neg'}"><b>${coste?(valor>=coste?'+':'')+pct(valor/coste-1):'–'}</b></td><td class="n"><b>${usd(div)}</b></td><td class="n hide"><b>${coste?pct(div/coste):'–'}</b></td><td colspan="2"></td></tr>`:'');
   $('cmsg').textContent=cartera.length?`Cobrarás unos ${usd(div)} al año (${usd(div/12)} al mes de media). Rentabilidad por dividendo de la cartera: ${valor?pct(div/valor):'–'}.`:'';
   Object.entries(sec).forEach(([k,x])=>{if(valor&&x/valor>.25)neg.push(`Concentración: <b>${esc(k)}</b> pesa un ${pct(x/valor,0)} de la cartera (máximo recomendado 25 %).`)});
@@ -264,7 +266,7 @@ document.querySelector('nav').addEventListener('click',e=>{const b=e.target.clos
 ['fq','fe','fs','fr','fd','fc'].forEach(id=>$(id).addEventListener('input',ranking));
 ['nt','na'].forEach(id=>$(id).addEventListener('input',noticiasView));
 $('tb').addEventListener('click',e=>{const r=e.target.closest('tr.row');if(!r)return;open=open===r.dataset.t?null:r.dataset.t;ranking()});
-$('addf').addEventListener('submit',e=>{e.preventDefault();const t=$('at').value.trim().toUpperCase(),n=+$('an').value,p=+$('ap').value;if(!t||!(n>0))return;const ex=cartera.find(c=>c.t===t);if(ex){const tot=ex.n+n;ex.p=(ex.p*ex.n+p*n)/tot;ex.n=tot}else cartera.push({t,n,p});store.set(cartera);e.target.reset();carteraView()});
+$('addf').addEventListener('submit',e=>{e.preventDefault();const t=$('at').value.trim().toUpperCase(),n=+$('an').value,p=+$('ap').value,mo=$('am').value;if(!t||!(n>0))return;const ex=cartera.find(c=>c.t===t);if(ex){const tot=ex.n+n;ex.p=(ex.p*ex.n+p*n)/tot;ex.n=tot}else cartera.push(mo==='USD'?{t,n,p}:{t,n,p,m:mo});store.set(cartera);e.target.reset();carteraView()});
 $('pb').addEventListener('click',e=>{const b=e.target.closest('.x');if(!b)return;cartera.splice(+b.dataset.i,1);store.set(cartera);carteraView()});
 $('exp').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(JSON.stringify(cartera));$('exp').textContent='Copiada'}catch(e){$('exp').textContent='No se pudo copiar'}setTimeout(()=>$('exp').textContent='Copiar cartera',2000)});
 $('imp').addEventListener('change',async e=>{try{const v=JSON.parse(await e.target.files[0].text());if(Array.isArray(v)){cartera=v.filter(c=>c.t&&c.n>0);store.set(cartera);carteraView()}}catch(err){$('cmsg').textContent='El archivo no es una cartera válida.'}});

@@ -34,6 +34,7 @@ def analizar(ticker, esperado, descargar):
         "nombre": datos["nombre"],
         "tipo": datos["tipo"],
         "sector": datos.get("sector"),
+        "moneda_original": datos.get("moneda_original"),
         "cotizacion": _limpio(datos.get("precio")),
         "metricas": {k: _limpio(v) for k, v in m.items()},
         "en_universo": pasa,
@@ -58,8 +59,14 @@ def main(args, descargar=None):
         if descargar.__module__ == "descarga":
             time.sleep(0.3)  # no saturar a Yahoo
     filas.sort(key=lambda f: (f["en_universo"], f["total"]), reverse=True)
+    try:
+        import descarga as _d
+        cambios = {k: round(v, 6) for k, v in _d._CAMBIOS.items()}
+    except Exception:
+        cambios = {}
     salida = {
         "actualizado": datetime.now(timezone.utc).isoformat(timespec="minutes"),
+        "cambios": cambios,  # 1 unidad de moneda = X dólares
         "valores": filas,
         "errores": errores,
     }
