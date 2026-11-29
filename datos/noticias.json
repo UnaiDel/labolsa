@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T02:13+00:00",
+ "actualizado": "2026-11-29T02:22+00:00",
  "noticias": [
   {
    "titulo": "Huge Market Rebound Shows Why It Pays to Stay Invested",
@@ -63,11 +63,9 @@
    "url": "https://www.tikr.com/blog/a-600000-portfolio-in-extra-space-storage-simon-property-and-dominion-pays-24333-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261128-w4cvxg2w",
    "fuente": "TIKR",
    "ticker": "NEE",
-   "tono": "positiva",
-   "puntos": 3.0,
-   "motivos": [
-    "sube el dividendo"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "A $600,000 Portfolio in Extra Space Storage, Simon Property and Dominion Pays $23,687 a Year in Dividends. Here’s What Happens if One Cuts",
@@ -76,11 +74,9 @@
    "url": "https://www.tikr.com/blog/a-600000-portfolio-in-extra-space-storage-simon-property-and-dominion-pays-24333-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261128-w4cvxg2w",
    "fuente": "TIKR",
    "ticker": "EXR",
-   "tono": "positiva",
-   "puntos": 3.0,
-   "motivos": [
-    "sube el dividendo"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "A Bear Market Is Coming Eventually. Warren Buffett Says This Is the Smartest Move Investors Can Make Right Now.",
@@ -100,11 +96,9 @@
    "url": "https://www.tikr.com/blog/a-600000-portfolio-in-extra-space-storage-simon-property-and-dominion-pays-24333-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261128-w4cvxg2w",
    "fuente": "TIKR",
    "ticker": "D",
-   "tono": "positiva",
-   "puntos": 3.0,
-   "motivos": [
-    "sube el dividendo"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "A $600,000 Portfolio in Extra Space Storage, Simon Property and Dominion Pays $23,687 a Year in Dividends. Here’s What Happens if One Cuts",
@@ -113,11 +107,9 @@
    "url": "https://www.tikr.com/blog/a-600000-portfolio-in-extra-space-storage-simon-property-and-dominion-pays-24333-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261128-w4cvxg2w",
    "fuente": "TIKR",
    "ticker": "SPG",
-   "tono": "positiva",
-   "puntos": 3.0,
-   "motivos": [
-    "sube el dividendo"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Costco's generous return policy has a major catch",
@@ -137,11 +129,9 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/dividend-growth-plans-wec-energy-001525108.html",
    "fuente": "Simply Wall St.",
    "ticker": "WEC",
-   "tono": "positiva",
-   "puntos": 3.0,
-   "motivos": [
-    "sube el dividendo"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Goldman Sachs just flagged a worrying divide in the market",
@@ -484,11 +474,9 @@
    "url": "https://www.fool.com/investing/2026/11/28/disney-s-beat-expectations-home-depot-s-new-ceo-and-the-defense-company-behind-the-grounding/",
    "fuente": "Motley Fool",
    "ticker": "LHX",
-   "tono": "positiva",
-   "puntos": 1.0,
-   "motivos": [
-    "supera previsiones"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "2 Stocks to Buy in the AI Chip Stock Sell-Off and Hold for 5 Years",
@@ -618,11 +606,9 @@
    "url": "https://247wallst.com/investing/2026/11/28/walmart-is-now-a-1-trillion-stock-at-51-times-earnings-time-to-take-profits/",
    "fuente": "24/7 Wall St.",
    "ticker": "COST",
-   "tono": "positiva",
-   "puntos": 1.0,
-   "motivos": [
-    "subida fuerte"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Walmart Is Now a $1 Trillion Stock at 51 Times Earnings. Time to Take Profits?",
@@ -631,11 +617,9 @@
    "url": "https://247wallst.com/investing/2026/11/28/walmart-is-now-a-1-trillion-stock-at-51-times-earnings-time-to-take-profits/",
    "fuente": "24/7 Wall St.",
    "ticker": "WMT",
-   "tono": "positiva",
-   "puntos": 1.0,
-   "motivos": [
-    "subida fuerte"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "How Many Shares of Gilead Sciences, Merck or Johnson & Johnson Pay $1,000 a Month in Dividends?",
@@ -800,11 +784,9 @@
    "url": "https://www.fool.com/coverage/better-buy/2026/11/28/eli-lilly-vs-pfizer-which-healthcare-stock-is-a-better-buy-for-2027/",
    "fuente": "Motley Fool",
    "ticker": "PFE",
-   "tono": "positiva",
-   "puntos": 1.0,
-   "motivos": [
-    "subida fuerte"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Eli Lilly vs. Pfizer: Which Healthcare Stock Is a Better Buy for 2027?",
@@ -813,11 +795,9 @@
    "url": "https://www.fool.com/coverage/better-buy/2026/11/28/eli-lilly-vs-pfizer-which-healthcare-stock-is-a-better-buy-for-2027/",
    "fuente": "Motley Fool",
    "ticker": "CAH",
-   "tono": "positiva",
-   "puntos": 1.0,
-   "motivos": [
-    "subida fuerte"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Florida man got Home Depot to refund him $149K for hundreds of products he never sent back — faces 20 years in prison",
@@ -826,11 +806,9 @@
    "url": "https://finance.yahoo.com/small-business/articles/florida-man-got-home-depot-170000595.html",
    "fuente": "Moneywise",
    "ticker": "HD",
-   "tono": "negativa",
-   "puntos": -2.5,
-   "motivos": [
-    "problemas contables"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Smartglasses Are Coming to Work. Is Your Office Ready?",
@@ -1149,11 +1127,9 @@
    "url": "https://www.tikr.com/blog/satya-nadella-if-amazon-doesnt-shop-will-shopify-just-gained-15-in-a-week-time-to-buy?ref=yahoofinance&tlnk=yf-261128-hfv5ff2x",
    "fuente": "TIKR",
    "ticker": "MSFT",
-   "tono": "positiva",
-   "puntos": 1.0,
-   "motivos": [
-    "mejora de recomendación"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Satya Nadella: “If Amazon Doesn’t, Shop Will.” Shopify Just Gained 15% in a Week. Time to Buy?",
@@ -1162,11 +1138,9 @@
    "url": "https://www.tikr.com/blog/satya-nadella-if-amazon-doesnt-shop-will-shopify-just-gained-15-in-a-week-time-to-buy?ref=yahoofinance&tlnk=yf-261128-hfv5ff2x",
    "fuente": "TIKR",
    "ticker": "META",
-   "tono": "positiva",
-   "puntos": 1.0,
-   "motivos": [
-    "mejora de recomendación"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "UnitedHealth Sinks 14% in a Month on a Medicare Advantage Audit Plan. Stephanie Link Calls It “Number One on Sale”",
@@ -1188,11 +1162,9 @@
    "url": "https://www.tikr.com/blog/unitedhealth-sinks-14-in-a-month-on-a-medicare-advantage-audit-plan-stephanie-link-calls-it-number-one-on-sale?ref=yahoofinance&tlnk=yf-261128-p5j9v9fr",
    "fuente": "TIKR",
    "ticker": "CVS",
-   "tono": "negativa",
-   "puntos": -1.0,
-   "motivos": [
-    "caída fuerte"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "How Many Shares of Lockheed Martin or General Dynamics Pay $1,000 a Month in Dividends?",
@@ -1245,11 +1217,9 @@
    "url": "https://www.euronews.com/2026/11/28/frances-credit-outlook-cut-to-negative-by-sp-economy-minister-calls-it-warning",
    "fuente": "Euronews",
    "ticker": "SPGI",
-   "tono": "negativa",
-   "puntos": -1.5,
-   "motivos": [
-    "rebaja de rating"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Marvell Stock Heads Into Tuesday’s Earnings on Pace for Its Worst November Since 2000",
@@ -1357,11 +1327,9 @@
    "url": "https://www.tikr.com/blog/amd-is-still-up-98-in-a-year-erste-group-says-thats-enough?ref=yahoofinance&tlnk=yf-261128-4vhgppmx",
    "fuente": "TIKR",
    "ticker": "ORCL",
-   "tono": "negativa",
-   "puntos": -1.0,
-   "motivos": [
-    "rebaja de recomendación"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Bad News for Anthropic: OpenAI Nearly Matches Claude Opus 5.5 at “Under a Fifth of the Cost,” per SemiAnalysis",
@@ -1449,11 +1417,9 @@
    "url": "https://www.tikr.com/blog/caterpillar-soars-10-in-a-week-as-jensen-huangs-return-revives-the-ai-trade-is-it-still-a-buy?ref=yahoofinance&tlnk=yf-261128-7rhfwrcg",
    "fuente": "TIKR",
    "ticker": "CMI",
-   "tono": "positiva",
-   "puntos": 1.0,
-   "motivos": [
-    "subida fuerte"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Caterpillar Soars 10% in a Week as Jensen Huang’s Return Revives the AI Trade. Is It Still a Buy?",
@@ -1475,12 +1441,9 @@
    "url": "https://www.wsj.com/world/europe/s-p-revises-outlook-on-french-credit-rating-to-negative-from-stable-eab7384f?siteid=yhoof2&yptr=yahoo",
    "fuente": "The Wall Street Journal",
    "ticker": "SPGI",
-   "tono": "negativa",
-   "puntos": -2.5,
-   "motivos": [
-    "rebaja de recomendación",
-    "rebaja de rating"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Siemens’ automation chief on Silicon Valley’s ‘toxic and self-serving’ AI jobs story and the exciting ‘greenfield’ era of data centers and factories",
@@ -1698,11 +1661,9 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/hormel-foods-hrl-just-gave-051312562.html",
    "fuente": "Simply Wall St.",
    "ticker": "HRL",
-   "tono": "positiva",
-   "puntos": 6.0,
-   "motivos": [
-    "sube el dividendo"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Top 3 Dividend Stocks To Watch In November 2026",
@@ -1711,11 +1672,9 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/top-3-dividend-stocks-watch-041115917.html",
    "fuente": "Simply Wall St.",
    "ticker": "ITW",
-   "tono": "positiva",
-   "puntos": 3.0,
-   "motivos": [
-    "sube el dividendo"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Top 3 Dividend Stocks To Watch In November 2026",
@@ -1724,11 +1683,9 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/top-3-dividend-stocks-watch-041115917.html",
    "fuente": "Simply Wall St.",
    "ticker": "AMGN",
-   "tono": "positiva",
-   "puntos": 3.0,
-   "motivos": [
-    "sube el dividendo"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "AbbVie (ABBV) Stock Could Trade Below Fair Value As Its 193% Run Continues",
@@ -1847,11 +1804,9 @@
    "url": "https://stocktwits.com/news-articles/markets/equity/us-fintech-weekly-payment-networks-rally-into-black-friday-as-wedbush-backs-brokerages/cNRRKmjR9Vj",
    "fuente": "Stocktwits",
    "ticker": "MA",
-   "tono": "positiva",
-   "puntos": 1.0,
-   "motivos": [
-    "subida fuerte"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "US Fintech Weekly: Payment Networks Rally Into Black Friday As Wedbush Backs Brokerages",
@@ -1860,11 +1815,9 @@
    "url": "https://stocktwits.com/news-articles/markets/equity/us-fintech-weekly-payment-networks-rally-into-black-friday-as-wedbush-backs-brokerages/cNRRKmjR9Vj",
    "fuente": "Stocktwits",
    "ticker": "V",
-   "tono": "positiva",
-   "puntos": 1.0,
-   "motivos": [
-    "subida fuerte"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Walmart vs. Target: One Has Triple the Dividend, and It's the Better Buy",
@@ -2546,11 +2499,9 @@
    "url": "https://stocktwits.com/news-articles/markets/equity/atex-stock-jumps-after-space-x-reportedly-eyes-900-m-hz-spectrum-for-direct-to-device-expansion-alternative-target-nn-climbs-double-digits/cNb6G6ER9VO",
    "fuente": "Stocktwits",
    "ticker": "VZ",
-   "tono": "positiva",
-   "puntos": 1.0,
-   "motivos": [
-    "subida fuerte"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Here's Why SpaceX’s Starship Could Lift Linde’s Space Revenue up to 700%",
@@ -2691,11 +2642,9 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/mega-fortune-mgrt-stock-15-171509865.html",
    "fuente": "GuruFocus.com",
    "ticker": "IBM",
-   "tono": "positiva",
-   "puntos": 1.0,
-   "motivos": [
-    "subida fuerte"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Columbus McKinnon (CMCO) Stock Is Up 8.6% Today in Broad Market Rally",
@@ -2704,11 +2653,9 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/columbus-mckinnon-cmco-stock-8-171509187.html",
    "fuente": "GuruFocus.com",
    "ticker": "CAT",
-   "tono": "positiva",
-   "puntos": 1.0,
-   "motivos": [
-    "subida fuerte"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Columbus McKinnon (CMCO) Stock Is Up 8.6% Today in Broad Market Rally",
@@ -2717,11 +2664,9 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/columbus-mckinnon-cmco-stock-8-171509187.html",
    "fuente": "GuruFocus.com",
    "ticker": "DE",
-   "tono": "positiva",
-   "puntos": 1.0,
-   "motivos": [
-    "subida fuerte"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Brookfield Asset Management (TSX:BAM) Stock Looks Hard To Call Following The PGP Glass Deal",
@@ -2873,11 +2818,9 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/skyworks-swks-stock-6-5-164537166.html",
    "fuente": "GuruFocus.com",
    "ticker": "TXN",
-   "tono": "positiva",
-   "puntos": 1.0,
-   "motivos": [
-    "subida fuerte"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Own SCHD? These 6 Dividend Aristocrats Are Protecting Your Income for 2027",
@@ -2963,11 +2906,9 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/liberty-global-lbtyb-stock-9-163009971.html",
    "fuente": "GuruFocus.com",
    "ticker": "CMCSA",
-   "tono": "positiva",
-   "puntos": 1.0,
-   "motivos": [
-    "subida fuerte"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "SEALSQ (LAES) Stock Is Up 22.0% Today Without Company News",
@@ -2998,11 +2939,9 @@
    "url": "https://247wallst.com/investing/2026/11/27/silver-prices-exploded-8-overnight-while-wall-street-was-closed-for-thanksgiving/",
    "fuente": "24/7 Wall St.",
    "ticker": "CME",
-   "tono": "positiva",
-   "puntos": 1.0,
-   "motivos": [
-    "subida fuerte"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Should Investors Hold CSX Stock Despite Its Higher Valuation?",
@@ -3055,11 +2994,9 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/banks-facing-bond-price-fixing-161219624.html",
    "fuente": "Bloomberg",
    "ticker": "GS",
-   "tono": "negativa",
-   "puntos": -1.0,
-   "motivos": [
-    "demanda"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Banks Facing Bond Price-Fixing Trial Agree to Pay Over $400 Million",
@@ -3068,11 +3005,9 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/banks-facing-bond-price-fixing-161219624.html",
    "fuente": "Bloomberg",
    "ticker": "MS",
-   "tono": "negativa",
-   "puntos": -1.0,
-   "motivos": [
-    "demanda"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "What Lockheed Martin Buyers Were Betting On",
@@ -3158,11 +3093,9 @@
    "url": "https://finance.yahoo.com/healthcare/articles/gmab-stock-soars-71-3-160800970.html",
    "fuente": "Zacks",
    "ticker": "JNJ",
-   "tono": "positiva",
-   "puntos": 1.0,
-   "motivos": [
-    "subida fuerte"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "GMAB Stock Soars 71% in 3 Months on Pipeline Progress & Sales Growth",
@@ -3171,11 +3104,9 @@
    "url": "https://finance.yahoo.com/healthcare/articles/gmab-stock-soars-71-3-160800970.html",
    "fuente": "Zacks",
    "ticker": "MRK",
-   "tono": "positiva",
-   "puntos": 1.0,
-   "motivos": [
-    "subida fuerte"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Plug Power Surges 8% Amid Turnaround Hope: Was $1 the Permanent Floor for PLUG Stock?",
@@ -3184,11 +3115,9 @@
    "url": "https://247wallst.com/investing/2026/11/27/plug-power-surges-8-amid-turnaround-hope-was-1-the-permanent-floor-for-plug-stock/",
    "fuente": "24/7 Wall St.",
    "ticker": "XOM",
-   "tono": "positiva",
-   "puntos": 1.0,
-   "motivos": [
-    "subida fuerte"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "GMAB Stock Soars 71% in 3 Months on Pipeline Progress & Sales Growth",
@@ -3197,11 +3126,9 @@
    "url": "https://finance.yahoo.com/healthcare/articles/gmab-stock-soars-71-3-160800970.html",
    "fuente": "Zacks",
    "ticker": "ABBV",
-   "tono": "positiva",
-   "puntos": 1.0,
-   "motivos": [
-    "subida fuerte"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "McDonald's makes key menu pricing changes",
@@ -3390,11 +3317,9 @@
    "url": "https://247wallst.com/investing/2026/11/27/ge-vernova-dropped-another-11-this-month-it-will-gain-95-within-12-months-predicts-one-wall-street-pro/",
    "fuente": "24/7 Wall St.",
    "ticker": "ETN",
-   "tono": "positiva",
-   "puntos": 1.5,
-   "motivos": [
-    "mejora previsiones"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "OPKO Health (OPK) Stock Is Up 6.3% Today Without Company News",
@@ -3977,11 +3902,9 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/pioneer-bancorp-pbfs-stock-4-150016544.html",
    "fuente": "GuruFocus.com",
    "ticker": "USB",
-   "tono": "positiva",
-   "puntos": 1.0,
-   "motivos": [
-    "subida fuerte"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Vinci Compass Investments (VINP) Stock Is Up 5.3% Today Without Company News",
@@ -4045,11 +3968,9 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/pre-markets-jump-end-holiday-144700074.html",
    "fuente": "Zacks",
    "ticker": "ADP",
-   "tono": "positiva",
-   "puntos": 1.0,
-   "motivos": [
-    "subida fuerte"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "The Dividend Portfolio It Takes to Pay $85,000 a Year",
@@ -4146,11 +4067,9 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-investors-surprising-shift-142353935.html",
    "fuente": "GuruFocus.com",
    "ticker": "PG",
-   "tono": "negativa",
-   "puntos": -1.0,
-   "motivos": [
-    "caída fuerte"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "JPMorgan Drops Stark Warning on Adidas, Puma Stocks",
@@ -4324,11 +4243,9 @@
    "url": "https://247wallst.com/investing/2026/11/27/forget-yield-chasing-these-5-dividend-stocks-have-raised-payouts-through-every-recession-since-the-1970s/",
    "fuente": "24/7 Wall St.",
    "ticker": "PEP",
-   "tono": "positiva",
-   "puntos": 3.0,
-   "motivos": [
-    "sube el dividendo"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "McDonald’s Joined the Dividend Kings in September, but These 4 Have Been Kings for Decades",
@@ -4348,11 +4265,9 @@
    "url": "https://247wallst.com/investing/2026/11/27/forget-yield-chasing-these-5-dividend-stocks-have-raised-payouts-through-every-recession-since-the-1970s/",
    "fuente": "24/7 Wall St.",
    "ticker": "PG",
-   "tono": "positiva",
-   "puntos": 3.0,
-   "motivos": [
-    "sube el dividendo"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "DE Q4 Earnings Call Points to a Gradual Farm Equipment Recovery",
@@ -4504,12 +4419,9 @@
    "url": "https://www.barchart.com/story/news/9032300/hubbell-stock-is-wall-street-bullish-or-bearish",
    "fuente": "Barchart",
    "ticker": "HUBB",
-   "tono": "positiva",
-   "puntos": 4.5,
-   "motivos": [
-    "sube el dividendo",
-    "mejora previsiones"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "JEPI Gets the Attention. JPMorgan’s 0.12% Quality ETF Has Quietly Grown Past $9 Billion",
@@ -4672,11 +4584,9 @@
    "url": "https://www.tikr.com/blog/berenberg-just-cut-its-ast-spacemobile-target-from-92-to-30?ref=yahoofinance&tlnk=yf-261127-gqgjmqwj",
    "fuente": "TIKR",
    "ticker": "T",
-   "tono": "negativa",
-   "puntos": -1.0,
-   "motivos": [
-    "rebaja de recomendación"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "ACMR's Wafer Cleaning Business Rebounds: Can New Products Fuel Growth?",
@@ -6249,11 +6159,9 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/did-record-backlog-just-shift-151407533.html",
    "fuente": "Simply Wall St.",
    "ticker": "LHX",
-   "tono": "positiva",
-   "puntos": 1.0,
-   "motivos": [
-    "subida fuerte"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Can Travelers Companies (TRV) Justify Its Price As Truist Flags Better Casualty Results?",
@@ -6273,11 +6181,9 @@
    "url": "https://247wallst.com/investing/2026/11/26/western-union-yields-nearly-15-these-3-high-yield-stocks-havent-raised-their-dividends-in-years/",
    "fuente": "24/7 Wall St.",
    "ticker": "KHC",
-   "tono": "positiva",
-   "puntos": 3.0,
-   "motivos": [
-    "sube el dividendo"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Michael Burry exits Nasdaq-100 short",
@@ -6387,11 +6293,9 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/br-stock-rises-27-3-134400705.html",
    "fuente": "Zacks",
    "ticker": "BR",
-   "tono": "positiva",
-   "puntos": 1.0,
-   "motivos": [
-    "subida fuerte"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Zoetis (ZTS) Just Flashed Golden Cross Signal: Do You Buy?",
@@ -6499,11 +6403,9 @@
    "url": "https://finance.yahoo.com/technology/articles/ge-wins-deal-malaysia-aviation-131100040.html",
    "fuente": "Zacks",
    "ticker": "GD",
-   "tono": "positiva",
-   "puntos": 1.0,
-   "motivos": [
-    "aprobación o contrato"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Equinix (EQIX) Could Be 42% Undervalued On Conflicting Fair Value Views",
@@ -7064,11 +6966,9 @@
    "url": "https://finance.yahoo.com/energy/articles/oil-little-changed-hormuz-attacks-031718598.html",
    "fuente": "Investing.com",
    "ticker": "CL",
-   "tono": "positiva",
-   "puntos": 1.0,
-   "motivos": [
-    "subida fuerte"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "LayerZero Adds Kakao Pay, Samsung Card and ZAN as Validators for Zero Blockchain",
@@ -7143,11 +7043,9 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/intercontinental-exchange-ice-could-7-011809042.html",
    "fuente": "Simply Wall St.",
    "ticker": "ICE",
-   "tono": "negativa",
-   "puntos": -3.0,
-   "motivos": [
-    "riesgo de quiebra"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "J. M. Smucker (SJM) Cannot Keep Up With Uncrustables Demand",
@@ -7189,11 +7087,9 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/earnings-beat-change-bull-case-011259843.html",
    "fuente": "Simply Wall St.",
    "ticker": "EXR",
-   "tono": "positiva",
-   "puntos": 1.0,
-   "motivos": [
-    "mejora de recomendación"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Microchip (MCHP) Stock May Be 17% Undervalued After Safety Certification",
@@ -7257,11 +7153,9 @@
    "url": "https://www.barrons.com/articles/bargains-s-p-500-companies-aggressively-buy-back-stock-ameriprise-gm-howmet-99e3611f?siteid=yhoof2&yptr=yahoo",
    "fuente": "Barrons.com",
    "ticker": "AMP",
-   "tono": "positiva",
-   "puntos": 1.0,
-   "motivos": [
-    "recompra de acciones"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Does Safety Certifications Change The Bull Case For Microchip Technology (MCHP)?",
@@ -7347,11 +7241,9 @@
    "url": "https://www.fool.com/investing/2026/11/25/the-best-dividend-stocks-to-buy-with-5000-in-november/",
    "fuente": "Motley Fool",
    "ticker": "FRT",
-   "tono": "positiva",
-   "puntos": 3.0,
-   "motivos": [
-    "sube el dividendo"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Jakks Pacific (JAKK) Stock Is Down 5.6% Today Without Company News",
@@ -7448,12 +7340,9 @@
    "url": "https://www.marketbeat.com/articles/smuckers-earnings-beat-comes-with-an-asteriskbut-the-dip-may-be-worth-buying/?utm_source=yahoofinance&utm_medium=yahoofinance",
    "fuente": "MarketBeat",
    "ticker": "SJM",
-   "tono": "positiva",
-   "puntos": 2.5,
-   "motivos": [
-    "supera previsiones",
-    "mejora previsiones"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Pizza chain franchisee files Chapter 11 bankruptcy with high debt",
@@ -7462,11 +7351,9 @@
    "url": "https://www.thestreet.com/restaurants/dominos-franchisee-performance-pizza-files-chapter-11-bankruptcy",
    "fuente": "TheStreet",
    "ticker": "DPZ",
-   "tono": "negativa",
-   "puntos": -3.0,
-   "motivos": [
-    "riesgo de quiebra"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Why Centuri (CTRI) Stock Is Up Today: Joining S&P SmallCap 600",
@@ -7543,11 +7430,9 @@
    "url": "https://247wallst.com/investing/2026/11/25/analog-devices-just-plunged-after-earnings-is-its-dividend-now-a-bargain/",
    "fuente": "24/7 Wall St.",
    "ticker": "NXPI",
-   "tono": "positiva",
-   "puntos": 1.0,
-   "motivos": [
-    "resultados récord"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Employers Holdings (EIG) Stock Is Down 4.2% Today Without Company News",
@@ -7798,11 +7683,9 @@
    "url": "https://www.barrons.com/articles/defensive-stocks-hershey-altria-rollins-ai-selloff-89682c26?siteid=yhoof2&yptr=yahoo",
    "fuente": "Barrons.com",
    "ticker": "HSY",
-   "tono": "negativa",
-   "puntos": -1.0,
-   "motivos": [
-    "caída fuerte"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Chocolate, Cigarettes, and Pest Control. These Anti-AI Stocks Are Dodging the Tech Slump.",
@@ -7811,11 +7694,9 @@
    "url": "https://www.barrons.com/articles/defensive-stocks-hershey-altria-rollins-ai-selloff-89682c26?siteid=yhoof2&yptr=yahoo",
    "fuente": "Barrons.com",
    "ticker": "IP",
-   "tono": "negativa",
-   "puntos": -1.0,
-   "motivos": [
-    "caída fuerte"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Kimberly-Clark Seen Offering Best Risk-Reward Among Staples Companies, RBC Says",
@@ -7868,11 +7749,9 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/ambarella-facing-broader-memory-squeeze-161442572.html",
    "fuente": "MT Newswires",
    "ticker": "FDS",
-   "tono": "negativa",
-   "puntos": -1.0,
-   "motivos": [
-    "no alcanza previsiones"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Has Becton Dickinson (BDX) Run Too Far After Its ESOP Share Filing?",
@@ -8083,11 +7962,9 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/embecta-embc-stock-down-9-150038364.html",
    "fuente": "GuruFocus.com",
    "ticker": "BDX",
-   "tono": "positiva",
-   "puntos": 1.0,
-   "motivos": [
-    "subida fuerte"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Ripple Signed Another Bank as XRP Hit a One-Year Low: Do the Deals Matter?",
@@ -8107,11 +7984,9 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/hca-healthcare-goodrx-downgraded-wall-144025827.html",
    "fuente": "The Fly",
    "ticker": "ES",
-   "tono": "negativa",
-   "puntos": -1.0,
-   "motivos": [
-    "rebaja de recomendación"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "URBN Q3 Earnings Beat Estimates, Sales & Margins Improve Y/Y",
@@ -8120,12 +7995,9 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/urbn-q3-earnings-beat-estimates-142200518.html",
    "fuente": "Zacks",
    "ticker": "TPR",
-   "tono": "positiva",
-   "puntos": 2.0,
-   "motivos": [
-    "supera previsiones",
-    "resultados récord"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Do Wall Street Analysts Like Principal Financial Stock?",
@@ -8266,11 +8138,9 @@
    "url": "https://www.barchart.com/story/news/9003076/are-wall-street-analysts-predicting-alexandria-real-estate-equities-stock-will-climb-or-sink",
    "fuente": "Barchart",
    "ticker": "ARE",
-   "tono": "negativa",
-   "puntos": -1.0,
-   "motivos": [
-    "caída fuerte"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "What Are Wall Street Analysts' Target Price for Quest Diagnostics Stock?",
@@ -8345,11 +8215,9 @@
    "url": "https://www.barchart.com/story/news/9002042/what-are-wall-street-analysts-target-price-for-cincinnati-financial-stock",
    "fuente": "Barchart",
    "ticker": "CINF",
-   "tono": "positiva",
-   "puntos": 3.0,
-   "motivos": [
-    "sube el dividendo"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Prudential Stock Tries To Overcome Scandal, Offers A 4.7% Yield",
@@ -8391,11 +8259,9 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/amphenols-65-sales-surge-momentum-125900793.html",
    "fuente": "Zacks",
    "ticker": "TEL",
-   "tono": "positiva",
-   "puntos": 1.0,
-   "motivos": [
-    "subida fuerte"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "NUE vs. STLD: Which US Steel Giant Deserves a Spot in Your Portfolio?",
@@ -8460,10 +8326,8 @@
    "fuente": "Zacks",
    "ticker": "CHD",
    "tono": "neutra",
-   "puntos": -0.5,
-   "motivos": [
-    "despidos o reestructuración"
-   ]
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Is Albemarle Stock A Buy For Its Cash?",
@@ -8505,11 +8369,9 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/deere-q4-earnings-miss-estimates-112001410.html",
    "fuente": "Zacks",
    "ticker": "DCI",
-   "tono": "negativa",
-   "puntos": -1.0,
-   "motivos": [
-    "no alcanza previsiones"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "What Invesco S&P MidCap Low Vol ETF (XMLV) Bought: Sun Communities Leads on Nov. 23",
@@ -8727,11 +8589,9 @@
    "url": "https://finance.yahoo.com/video/anthropic-falls-below-ipo-price-as-nvidia-gives-back-gains-214558309.html",
    "fuente": "Yahoo Finance Video",
    "ticker": "KMB",
-   "tono": "positiva",
-   "puntos": 1.0,
-   "motivos": [
-    "subida fuerte"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "A $1,200,000 Portfolio in National Health Investors, NNN REIT and Vail Resorts Pays $71,510 a Year in Dividends. Here’s What Happens if One Cuts",
@@ -8751,11 +8611,9 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/gas-prices-weak-eqt-eqt-213508285.html",
    "fuente": "Insider Monkey",
    "ticker": "EQT",
-   "tono": "positiva",
-   "puntos": 1.0,
-   "motivos": [
-    "subida fuerte"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Why PNC’s president is getting a one-time equity award",
@@ -8797,11 +8655,9 @@
    "url": "https://247wallst.com/personal-finance/2026/11/24/13000-month-in-dividend-income-the-simple-3-bucket-blueprint/",
    "fuente": "24/7 Wall St.",
    "ticker": "CHRW",
-   "tono": "negativa",
-   "puntos": -1.0,
-   "motivos": [
-    "caída fuerte"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "$13,000/Month in Dividend Income: The Simple 3-Bucket Blueprint",
@@ -8810,11 +8666,9 @@
    "url": "https://247wallst.com/personal-finance/2026/11/24/13000-month-in-dividend-income-the-simple-3-bucket-blueprint/",
    "fuente": "24/7 Wall St.",
    "ticker": "NDAQ",
-   "tono": "negativa",
-   "puntos": -1.0,
-   "motivos": [
-    "caída fuerte"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Bunge (BG) Stock Is Down 7.9% Today Without Company News",
@@ -8922,11 +8776,9 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/rico-lawsuit-major-freight-brokers-194531706.html",
    "fuente": "FreightWaves",
    "ticker": "CHRW",
-   "tono": "negativa",
-   "puntos": -1.0,
-   "motivos": [
-    "demanda"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "EEI 2026: Entergy CEO Drew Marsh Talks Economic Impact of Data Centers",
@@ -8979,11 +8831,9 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/why-dividend-growth-etfs-deserve-183300364.html",
    "fuente": "Zacks",
    "ticker": "NOBL",
-   "tono": "positiva",
-   "puntos": 3.0,
-   "motivos": [
-    "sube el dividendo"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Why Dividend Growth ETFs Deserve a Place in Tech-Heavy Portfolios",
@@ -8992,11 +8842,9 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/why-dividend-growth-etfs-deserve-183300364.html",
    "fuente": "Zacks",
    "ticker": "SDY",
-   "tono": "positiva",
-   "puntos": 3.0,
-   "motivos": [
-    "sube el dividendo"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "What Triggered The Move In Eaton Stock?",
@@ -9049,11 +8897,9 @@
    "url": "https://www.kiplinger.com/investing/stocks/dividend-stocks/best-dividend-stocks-you-can-count-on",
    "fuente": "Kiplinger",
    "ticker": "PPG",
-   "tono": "positiva",
-   "puntos": 3.0,
-   "motivos": [
-    "sube el dividendo"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Best Dividend Stocks to Buy for Dependable Dividend Growth",
@@ -9062,11 +8908,9 @@
    "url": "https://www.kiplinger.com/investing/stocks/dividend-stocks/best-dividend-stocks-you-can-count-on",
    "fuente": "Kiplinger",
    "ticker": "CLX",
-   "tono": "positiva",
-   "puntos": 3.0,
-   "motivos": [
-    "sube el dividendo"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Best Dividend Stocks to Buy for Dependable Dividend Growth",
@@ -9075,11 +8919,9 @@
    "url": "https://www.kiplinger.com/investing/stocks/dividend-stocks/best-dividend-stocks-you-can-count-on",
    "fuente": "Kiplinger",
    "ticker": "ITW",
-   "tono": "positiva",
-   "puntos": 3.0,
-   "motivos": [
-    "sube el dividendo"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Best Dividend Stocks to Buy for Dependable Dividend Growth",
@@ -9088,11 +8930,9 @@
    "url": "https://www.kiplinger.com/investing/stocks/dividend-stocks/best-dividend-stocks-you-can-count-on",
    "fuente": "Kiplinger",
    "ticker": "ADM",
-   "tono": "positiva",
-   "puntos": 3.0,
-   "motivos": [
-    "sube el dividendo"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Best Dividend Stocks to Buy for Dependable Dividend Growth",
@@ -9101,11 +8941,9 @@
    "url": "https://www.kiplinger.com/investing/stocks/dividend-stocks/best-dividend-stocks-you-can-count-on",
    "fuente": "Kiplinger",
    "ticker": "SYY",
-   "tono": "positiva",
-   "puntos": 3.0,
-   "motivos": [
-    "sube el dividendo"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Best Dividend Stocks to Buy for Dependable Dividend Growth",
@@ -9114,11 +8952,9 @@
    "url": "https://www.kiplinger.com/investing/stocks/dividend-stocks/best-dividend-stocks-you-can-count-on",
    "fuente": "Kiplinger",
    "ticker": "NOBL",
-   "tono": "positiva",
-   "puntos": 3.0,
-   "motivos": [
-    "sube el dividendo"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Best Dividend Stocks to Buy for Dependable Dividend Growth",
@@ -9127,11 +8963,9 @@
    "url": "https://www.kiplinger.com/investing/stocks/dividend-stocks/best-dividend-stocks-you-can-count-on",
    "fuente": "Kiplinger",
    "ticker": "ALB",
-   "tono": "positiva",
-   "puntos": 3.0,
-   "motivos": [
-    "sube el dividendo"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Best Dividend Stocks to Buy for Dependable Dividend Growth",
@@ -9140,11 +8974,9 @@
    "url": "https://www.kiplinger.com/investing/stocks/dividend-stocks/best-dividend-stocks-you-can-count-on",
    "fuente": "Kiplinger",
    "ticker": "GPC",
-   "tono": "positiva",
-   "puntos": 3.0,
-   "motivos": [
-    "sube el dividendo"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Best Dividend Stocks to Buy for Dependable Dividend Growth",
@@ -9153,11 +8985,9 @@
    "url": "https://www.kiplinger.com/investing/stocks/dividend-stocks/best-dividend-stocks-you-can-count-on",
    "fuente": "Kiplinger",
    "ticker": "SWK",
-   "tono": "positiva",
-   "puntos": 3.0,
-   "motivos": [
-    "sube el dividendo"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Best Dividend Stocks to Buy for Dependable Dividend Growth",
@@ -9166,11 +8996,9 @@
    "url": "https://www.kiplinger.com/investing/stocks/dividend-stocks/best-dividend-stocks-you-can-count-on",
    "fuente": "Kiplinger",
    "ticker": "APD",
-   "tono": "positiva",
-   "puntos": 3.0,
-   "motivos": [
-    "sube el dividendo"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Best Dividend Stocks to Buy for Dependable Dividend Growth",
@@ -9179,11 +9007,9 @@
    "url": "https://www.kiplinger.com/investing/stocks/dividend-stocks/best-dividend-stocks-you-can-count-on",
    "fuente": "Kiplinger",
    "ticker": "SHW",
-   "tono": "positiva",
-   "puntos": 3.0,
-   "motivos": [
-    "sube el dividendo"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Best Dividend Stocks to Buy for Dependable Dividend Growth",
@@ -9192,11 +9018,9 @@
    "url": "https://www.kiplinger.com/investing/stocks/dividend-stocks/best-dividend-stocks-you-can-count-on",
    "fuente": "Kiplinger",
    "ticker": "LIN",
-   "tono": "positiva",
-   "puntos": 3.0,
-   "motivos": [
-    "sube el dividendo"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Best Dividend Stocks to Buy for Dependable Dividend Growth",
@@ -9205,11 +9029,9 @@
    "url": "https://www.kiplinger.com/investing/stocks/dividend-stocks/best-dividend-stocks-you-can-count-on",
    "fuente": "Kiplinger",
    "ticker": "EMR",
-   "tono": "positiva",
-   "puntos": 3.0,
-   "motivos": [
-    "sube el dividendo"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Best Dividend Stocks to Buy for Dependable Dividend Growth",
@@ -9218,11 +9040,9 @@
    "url": "https://www.kiplinger.com/investing/stocks/dividend-stocks/best-dividend-stocks-you-can-count-on",
    "fuente": "Kiplinger",
    "ticker": "FAST",
-   "tono": "positiva",
-   "puntos": 3.0,
-   "motivos": [
-    "sube el dividendo"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Best Dividend Stocks to Buy for Dependable Dividend Growth",
@@ -9231,11 +9051,9 @@
    "url": "https://www.kiplinger.com/investing/stocks/dividend-stocks/best-dividend-stocks-you-can-count-on",
    "fuente": "Kiplinger",
    "ticker": "MMM",
-   "tono": "positiva",
-   "puntos": 3.0,
-   "motivos": [
-    "sube el dividendo"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Ecovyst (ECVT) Stock Is Up 6.1% Today Without Company News",
@@ -9288,11 +9106,9 @@
    "url": "https://www.trefis.com/stock/cat/articles/628403/can-caterpillar-stock-jump-50/2026-11-24",
    "fuente": "Trefis",
    "ticker": "PCAR",
-   "tono": "positiva",
-   "puntos": 1.0,
-   "motivos": [
-    "subida fuerte"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Can Nasdaq's Financial Technology Business Fuel Long-Term Growth?",
@@ -9444,11 +9260,9 @@
    "url": "https://finance.yahoo.com/real-estate/articles/realty-income-vs-regency-centers-151700336.html",
    "fuente": "Zacks",
    "ticker": "REG",
-   "tono": "positiva",
-   "puntos": 3.0,
-   "motivos": [
-    "sube el dividendo"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Herc Rentals Enhances ProControl With Online Safety Training",
@@ -9479,11 +9293,9 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/snap-upgraded-pinterest-downgrade-wall-135144855.html",
    "fuente": "The Fly",
    "ticker": "UGI",
-   "tono": "negativa",
-   "puntos": -1.0,
-   "motivos": [
-    "rebaja de recomendación"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "3M's Transportation and Electronics Unit Gains Momentum: What Lies Ahead?",
@@ -9613,11 +9425,9 @@
    "url": "https://www.barchart.com/story/news/8983136/rockwell-automation-stock-analyst-estimates-ratings",
    "fuente": "Barchart",
    "ticker": "ROK",
-   "tono": "positiva",
-   "puntos": 1.5,
-   "motivos": [
-    "mejora previsiones"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Are Wall Street Analysts Predicting Parker-Hannifin Stock Will Climb or Sink?",
@@ -9626,11 +9436,9 @@
    "url": "https://www.barchart.com/story/news/8982825/are-wall-street-analysts-predicting-parker-hannifin-stock-will-climb-or-sink",
    "fuente": "Barchart",
    "ticker": "PH",
-   "tono": "negativa",
-   "puntos": -1.0,
-   "motivos": [
-    "caída fuerte"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Hormel Foods Raises Quarterly Dividend, Reinforces Shareholder Returns",
@@ -9685,11 +9493,9 @@
    "url": "https://www.fool.com/investing/2026/11/24/these-3-stocks-have-raised-their-dividends-annually-for-at-least-49-years-should-you-buy-them/",
    "fuente": "Motley Fool",
    "ticker": "CLX",
-   "tono": "positiva",
-   "puntos": 3.0,
-   "motivos": [
-    "sube el dividendo"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "What Capital Group Dividend Value ETF (CGDV) Bought: Amphenol Leads on Nov. 20",
@@ -9775,11 +9581,9 @@
    "url": "https://www.trefis.com/stock/hims/articles/627650/can-sales-abroad-lift-hims-hers-stock/2026-11-23",
    "fuente": "Trefis",
    "ticker": "DGX",
-   "tono": "negativa",
-   "puntos": -1.5,
-   "motivos": [
-    "investigación"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "BofA spots opportunities in these nine consumer staples stocks for 2027",
@@ -9788,11 +9592,9 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/bofa-spots-opportunities-nine-consumer-030406689.html",
    "fuente": "Investing.com",
    "ticker": "KDP",
-   "tono": "positiva",
-   "puntos": 1.0,
-   "motivos": [
-    "subida fuerte"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "QQQ Paid a $300,000 Holder $1,524 in Dividends Over the Past Year While VYM Paid $7,164",
@@ -9812,11 +9614,9 @@
    "url": "https://www.tikr.com/blog/forget-att-and-verizon-crown-castle-has-more-to-lose-from-starlinks-40x-upgrade?ref=yahoofinance&tlnk=yf-261123-rrg4f5hj",
    "fuente": "TIKR",
    "ticker": "AMT",
-   "tono": "positiva",
-   "puntos": 1.0,
-   "motivos": [
-    "mejora de recomendación"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Forget AT&T and Verizon: Crown Castle Has More to Lose From Starlink’s 40x Upgrade",
@@ -9849,11 +9649,9 @@
    "url": "https://www.trefis.com/stock/evrg/articles/627671/has-buying-evergy-stock-at-a-high-paid-off/2026-11-23",
    "fuente": "Trefis",
    "ticker": "EVRG",
-   "tono": "negativa",
-   "puntos": -1.5,
-   "motivos": [
-    "investigación"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Simon Property or CubeSmart: I Can Only Pick One Dividend Stock for the Next 10 Years. Here’s Mine",
@@ -9862,11 +9660,9 @@
    "url": "https://www.tikr.com/blog/simon-property-or-cubesmart-i-can-only-pick-one-dividend-stock-for-the-next-10-years-heres-mine?ref=yahoofinancedividend&tlnk=yf-261127-7qhjf4h7",
    "fuente": "TIKR",
    "ticker": "CUBE",
-   "tono": "positiva",
-   "puntos": 3.0,
-   "motivos": [
-    "sube el dividendo"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Better Dividend Stock: ONEOK vs. BP",
@@ -9897,11 +9693,9 @@
    "url": "https://www.tikr.com/blog/simon-property-or-cubesmart-i-can-only-pick-one-dividend-stock-for-the-next-10-years-heres-mine?ref=yahoofinancedividend&tlnk=yf-261127-7qhjf4h7",
    "fuente": "TIKR",
    "ticker": "SPG",
-   "tono": "positiva",
-   "puntos": 3.0,
-   "motivos": [
-    "sube el dividendo"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Better Dividend Stock for Retirees: Realty Income vs. Invitation Homes",
@@ -9943,11 +9737,9 @@
    "url": "https://www.tikr.com/blog/american-tower-or-regency-centers-i-can-only-pick-one-dividend-stock-for-the-next-10-years-heres-mine?ref=yahoofinancedividend&tlnk=yf-261126-qg4m3p87",
    "fuente": "TIKR",
    "ticker": "REG",
-   "tono": "positiva",
-   "puntos": 3.0,
-   "motivos": [
-    "sube el dividendo"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Duke Energy or CMS Energy: I Can Only Pick One Dividend Stock for the Next 10 Years. Here’s Mine",
@@ -9967,11 +9759,9 @@
    "url": "https://www.tikr.com/blog/u-s-bancorp-vs-citizens-financial-which-dividend-stock-pays-you-more-in-10-years?ref=yahoofinancedividend&tlnk=yf-261125-ph96967p",
    "fuente": "TIKR",
    "ticker": "USB",
-   "tono": "positiva",
-   "puntos": 3.0,
-   "motivos": [
-    "sube el dividendo"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Better Dividend Stock for Retirees: Kimco Realty vs. STAG Industrial",
@@ -9991,11 +9781,9 @@
    "url": "https://www.tikr.com/blog/aep-or-pinnacle-west-i-can-only-pick-one-dividend-stock-for-the-next-20-years-heres-mine?ref=yahoofinancedividend&tlnk=yf-261126-3x2f3xmc",
    "fuente": "TIKR",
    "ticker": "PNW",
-   "tono": "positiva",
-   "puntos": 3.0,
-   "motivos": [
-    "sube el dividendo"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "UPS or Air Products and Chemicals: The One Dividend Stock I’d Hold for the Next 20 Years",
@@ -10015,11 +9803,9 @@
    "url": "https://www.tikr.com/blog/kimco-realty-vs-caretrust-reit-which-dividend-stock-pays-you-more-in-10-years?ref=yahoofinancedividend&tlnk=yf-261126-g74frpx6",
    "fuente": "TIKR",
    "ticker": "KIM",
-   "tono": "positiva",
-   "puntos": 1.5,
-   "motivos": [
-    "mejora previsiones"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Better Dividend Stock for Retirees: Kimco Realty vs. STAG Industrial",
@@ -10039,11 +9825,9 @@
    "url": "https://www.tikr.com/blog/better-high-yield-dividend-stock-simon-property-vs-lamar-advertising?ref=yahoofinancedividend&tlnk=yf-261126-3gcvvmhg",
    "fuente": "TIKR",
    "ticker": "SPG",
-   "tono": "positiva",
-   "puntos": 3.0,
-   "motivos": [
-    "sube el dividendo"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Better Dividend Stock: Gaming and Leisure Properties vs. Equity LifeStyle Properties",
@@ -10085,11 +9869,9 @@
    "url": "https://www.tikr.com/blog/aep-or-alliant-energy-the-one-dividend-stock-id-hold-for-the-next-20-years?ref=yahoofinancedividend&tlnk=yf-261124-mgr64qp7",
    "fuente": "TIKR",
    "ticker": "LNT",
-   "tono": "positiva",
-   "puntos": 3.0,
-   "motivos": [
-    "sube el dividendo"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Duke Energy or Evergy: Only One Gets My Dividend Dollars for the Next 20 Years",
@@ -10098,11 +9880,9 @@
    "url": "https://www.tikr.com/blog/duke-energy-or-evergy-only-one-gets-my-dividend-dollars-for-the-next-20-years?ref=yahoofinancedividend&tlnk=yf-261125-2wvm7q8j",
    "fuente": "TIKR",
    "ticker": "EVRG",
-   "tono": "positiva",
-   "puntos": 3.0,
-   "motivos": [
-    "sube el dividendo"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Fidelity National Information Services or Columbia Banking System: Only One Gets My Dividend Dollars for the Next 10 Years",
@@ -10133,11 +9913,9 @@
    "url": "https://www.trefis.com/stock/cifr/articles/627678/should-you-buy-cipher-digital-stock-now-or-wait-for-february/2026-11-23",
    "fuente": "Trefis",
    "ticker": "DLR",
-   "tono": "negativa",
-   "puntos": -1.5,
-   "motivos": [
-    "investigación"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Why Walmart and Other Defensive Stocks Are Losing Their Luster",
@@ -10146,11 +9924,9 @@
    "url": "https://www.barrons.com/articles/defensive-stocks-ai-tyson-walmart-55bd8545?siteid=yhoof2&yptr=yahoo",
    "fuente": "Barrons.com",
    "ticker": "TSN",
-   "tono": "positiva",
-   "puntos": 1.0,
-   "motivos": [
-    "subida fuerte"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "What Size Roth IRA Replaces a $105,000 Salary Tax-Free at 61?",
@@ -10170,11 +9946,9 @@
    "url": "https://247wallst.com/personal-finance/2026/11/23/how-much-do-you-really-need-invested-to-replace-a-195000-salary-with-dividends/",
    "fuente": "24/7 Wall St.",
    "ticker": "UDR",
-   "tono": "negativa",
-   "puntos": -3.0,
-   "motivos": [
-    "recorta el dividendo"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Venture Global Owes More Than Its Stock Is Worth",
@@ -10183,11 +9957,9 @@
    "url": "https://www.trefis.com/stock/vg/articles/627660/venture-global-owes-more-than-its-stock-is-worth/2026-11-23",
    "fuente": "Trefis",
    "ticker": "SRE",
-   "tono": "negativa",
-   "puntos": -1.5,
-   "motivos": [
-    "investigación"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "3 ETFs For Owning AbbVie As Its Research Push Widens The Choice",
@@ -10207,11 +9979,9 @@
    "url": "https://www.trefis.com/stock/idxx/articles/627672/idexx-holders-waited-51-months-to-break-even/2026-11-23",
    "fuente": "Trefis",
    "ticker": "ZTS",
-   "tono": "negativa",
-   "puntos": -1.5,
-   "motivos": [
-    "investigación"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "How Much Does a 58-Year-Old Need Invested to Replace a $165,000 Salary With Dividends?",
@@ -10275,11 +10045,9 @@
    "url": "https://247wallst.com/investing/2026/11/23/5-companies-just-raised-their-dividends-one-has-a-52-year-streak/",
    "fuente": "24/7 Wall St.",
    "ticker": "SNA",
-   "tono": "positiva",
-   "puntos": 3.0,
-   "motivos": [
-    "sube el dividendo"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "5 Companies Just Raised Their Dividends. One Has a 52-Year Streak",
@@ -10288,11 +10056,9 @@
    "url": "https://247wallst.com/investing/2026/11/23/5-companies-just-raised-their-dividends-one-has-a-52-year-streak/",
    "fuente": "24/7 Wall St.",
    "ticker": "AFL",
-   "tono": "positiva",
-   "puntos": 3.0,
-   "motivos": [
-    "sube el dividendo"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Citizens Financial Eyes Branch Optimization Through NEXT Initiative",
@@ -10334,11 +10100,9 @@
    "url": "https://finance.yahoo.com/video/jensen-huang-back-at-nvidia-stock-soars-anthropic-slides-161339662.html",
    "fuente": "Yahoo Finance Video",
    "ticker": "STT",
-   "tono": "positiva",
-   "puntos": 1.0,
-   "motivos": [
-    "subida fuerte"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Can Snap-on's AI-Powered Parts Catalogs Transform RS&I Sales?",
@@ -10393,10 +10157,7 @@
    "ticker": "CUBE",
    "tono": "neutra",
    "puntos": 0.0,
-   "motivos": [
-    "mejora de recomendación",
-    "rebaja de recomendación"
-   ]
+   "motivos": []
   },
   {
    "titulo": "Take the Zacks Approach to Beat the Markets: BRK.B, VRA & ULTA",
@@ -10449,11 +10210,9 @@
    "url": "https://www.trefis.com/stock/irm/articles/627806/why-did-iron-mountain-stock-fall-again/2026-11-23",
    "fuente": "Trefis",
    "ticker": "IRM",
-   "tono": "negativa",
-   "puntos": -1.5,
-   "motivos": [
-    "investigación"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Is Cintas Stock Increasing Your Market Risk?",
@@ -10506,11 +10265,9 @@
    "url": "https://www.trefis.com/stock/wm/articles/627633/does-waste-management-stock-steady-your-portfolio/2026-11-23",
    "fuente": "Trefis",
    "ticker": "WM",
-   "tono": "negativa",
-   "puntos": -1.5,
-   "motivos": [
-    "investigación"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Which 3 ETFs Best Fit ExxonMobil After Its Angola Move?",
@@ -10530,11 +10287,9 @@
    "url": "https://247wallst.com/investing/2026/11/23/realty-income-just-raised-its-dividend-for-the-137th-time-these-4-monthly-payers-belong-next-to-it/",
    "fuente": "24/7 Wall St.",
    "ticker": "ADC",
-   "tono": "positiva",
-   "puntos": 3.0,
-   "motivos": [
-    "sube el dividendo"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "American States Water’s 72-Year Dividend Streak Leads 3 Retirement Income Stocks",
@@ -10587,11 +10342,9 @@
    "url": "https://www.trefis.com/stock/be/articles/627709/what-moved-bloom-energy-stock/2026-11-23",
    "fuente": "Trefis",
    "ticker": "LIN",
-   "tono": "negativa",
-   "puntos": -1.5,
-   "motivos": [
-    "investigación"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Do Wall Street Analysts Like Tractor Supply Stock?",
@@ -10611,11 +10364,9 @@
    "url": "https://www.trefis.com/stock/dlr/articles/627809/why-did-digital-realty-stock-move/2026-11-23",
    "fuente": "Trefis",
    "ticker": "IRM",
-   "tono": "negativa",
-   "puntos": -1.5,
-   "motivos": [
-    "investigación"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "iShares Russell 2000 (IWM) Adds Glaukos and JFrog on Thursday",
@@ -10657,11 +10408,9 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/ishares-core-dividend-growth-etf-102002578.html",
    "fuente": "Zacks",
    "ticker": "DGRO",
-   "tono": "positiva",
-   "puntos": 3.0,
-   "motivos": [
-    "sube el dividendo"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Pinnacle West Stock: Is Wall Street Bullish or Bearish?",
@@ -10927,11 +10676,9 @@
    "url": "https://247wallst.com/investing/2026/11/21/rtx-3m-and-illinois-tool-works-just-fell-their-dividend-stories-are-still-growing/",
    "fuente": "24/7 Wall St.",
    "ticker": "MMM",
-   "tono": "positiva",
-   "puntos": 1.5,
-   "motivos": [
-    "mejora previsiones"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "The RMD Mistake That Turns a $1.31 Million IRA’s $6,408 Monthly Paycheck Into a Bigger Tax Bill",
@@ -10962,11 +10709,9 @@
    "url": "https://247wallst.com/investing/2026/11/21/renaissance-technologies-opened-739-million-in-new-positions-in-three-big-banks/",
    "fuente": "24/7 Wall St.",
    "ticker": "BK",
-   "tono": "negativa",
-   "puntos": -1.0,
-   "motivos": [
-    "caída fuerte"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Union Pacific Has Raised Its Dividend for 20 Years. These 3 Railroads Offer Income",
@@ -10975,11 +10720,9 @@
    "url": "https://247wallst.com/investing/2026/11/21/union-pacific-has-raised-its-dividend-for-20-years-these-3-railroads-offer-income/",
    "fuente": "24/7 Wall St.",
    "ticker": "CSX",
-   "tono": "positiva",
-   "puntos": 3.0,
-   "motivos": [
-    "sube el dividendo"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "3 Machinery Dividend Stocks to Buy in December After a Brutal Selloff",
@@ -10988,11 +10731,9 @@
    "url": "https://247wallst.com/investing/2026/11/21/3-machinery-dividend-stocks-to-buy-in-december-after-a-brutal-selloff/",
    "fuente": "24/7 Wall St.",
    "ticker": "EMR",
-   "tono": "positiva",
-   "puntos": 3.0,
-   "motivos": [
-    "sube el dividendo"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "How Many Shares of Southern Company, NextEra Energy or WEC Energy Pay $1,000 a Month in Dividends?",
@@ -11001,11 +10742,9 @@
    "url": "https://www.tikr.com/blog/how-many-shares-of-southern-company-nextera-energy-or-wec-energy-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261121-2696gx65",
    "fuente": "TIKR",
    "ticker": "WEC",
-   "tono": "positiva",
-   "puntos": 3.0,
-   "motivos": [
-    "sube el dividendo"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "How Many Shares of Realty Income, Simon Property or NNN REIT Pay $1,000 a Month in Dividends?",
@@ -11247,11 +10986,9 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/ugi-q4-loss-narrower-estimates-165800200.html",
    "fuente": "Zacks",
    "ticker": "UGI",
-   "tono": "positiva",
-   "puntos": 1.0,
-   "motivos": [
-    "supera previsiones"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Will Synpulse Buyout Boost Marsh's Consulting Growth Prospects?",
@@ -11304,11 +11041,9 @@
    "url": "https://247wallst.com/investing/2026/11/20/3-healthcare-reits-raised-their-2026-outlooks-as-senior-housing-demand-grows/",
    "fuente": "24/7 Wall St.",
    "ticker": "VTR",
-   "tono": "positiva",
-   "puntos": 1.5,
-   "motivos": [
-    "mejora previsiones"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Out now: Just Food’s digital magazine explores Scope 3, AI and retail cyberattacks",
@@ -11372,11 +11107,9 @@
    "url": "https://www.barrons.com/articles/grainger-fastenal-industrial-manufacturing-stock-price-4a038407?siteid=yhoof2&yptr=yahoo",
    "fuente": "Barrons.com",
    "ticker": "POOL",
-   "tono": "negativa",
-   "puntos": -1.0,
-   "motivos": [
-    "rebaja de recomendación"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Why It’s Time to Sell These 2 Industrial Stocks—and What to Do With the Cash",
@@ -11385,11 +11118,9 @@
    "url": "https://www.barrons.com/articles/grainger-fastenal-industrial-manufacturing-stock-price-4a038407?siteid=yhoof2&yptr=yahoo",
    "fuente": "Barrons.com",
    "ticker": "WSO",
-   "tono": "negativa",
-   "puntos": -1.0,
-   "motivos": [
-    "rebaja de recomendación"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Why It’s Time to Sell These 2 Industrial Stocks—and What to Do With the Cash",
@@ -11398,11 +11129,9 @@
    "url": "https://www.barrons.com/articles/grainger-fastenal-industrial-manufacturing-stock-price-4a038407?siteid=yhoof2&yptr=yahoo",
    "fuente": "Barrons.com",
    "ticker": "GWW",
-   "tono": "negativa",
-   "puntos": -1.0,
-   "motivos": [
-    "rebaja de recomendación"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Why It’s Time to Sell These 2 Industrial Stocks—and What to Do With the Cash",
@@ -11411,11 +11140,9 @@
    "url": "https://www.barrons.com/articles/grainger-fastenal-industrial-manufacturing-stock-price-4a038407?siteid=yhoof2&yptr=yahoo",
    "fuente": "Barrons.com",
    "ticker": "FAST",
-   "tono": "negativa",
-   "puntos": -1.0,
-   "motivos": [
-    "rebaja de recomendación"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Republic, WM pursue food-grade PP resin projects",
@@ -11479,12 +11206,9 @@
    "url": "https://www.tikr.com/blog/mondelez-vs-cvs-which-dividend-stock-pays-you-more-in-10-years?ref=yahoofinancedividend&tlnk=yf-261121-phqvqc7x",
    "fuente": "TIKR",
    "ticker": "MDLZ",
-   "tono": "positiva",
-   "puntos": 2.5,
-   "motivos": [
-    "supera previsiones",
-    "mejora previsiones"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Better Dividend Stock for Retirees: Mondelez vs. Eversource",
@@ -11680,11 +11404,9 @@
    "url": "https://www.barchart.com/story/news/8931703/federal-realty-stock-analyst-estimates-ratings",
    "fuente": "Barchart",
    "ticker": "FRT",
-   "tono": "positiva",
-   "puntos": 1.5,
-   "motivos": [
-    "mejora previsiones"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Marsh & McLennan Companies (MRSH) Is Back In The Spotlight, What Is Driving Attention?",
@@ -11726,11 +11448,9 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/camden-property-trust-cpt-bought-061126836.html",
    "fuente": "Simply Wall St.",
    "ticker": "CPT",
-   "tono": "positiva",
-   "puntos": 1.0,
-   "motivos": [
-    "recompra de acciones"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "How Investors May Respond To Getinge (OM:GETI B) Acute Care Leadership Change",
@@ -11829,11 +11549,9 @@
    "url": "https://247wallst.com/investing/2026/11/19/aep-and-xcel-energy-are-betting-on-data-centers-but-their-dividends-tell-different-stories/",
    "fuente": "24/7 Wall St.",
    "ticker": "XEL",
-   "tono": "negativa",
-   "puntos": -1.0,
-   "motivos": [
-    "demanda"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "4 Insurance Stocks Retirees Can Count On for Reliable Passive Income",
@@ -11941,11 +11659,9 @@
    "url": "https://247wallst.com/investing/2026/11/19/stanley-black-decker-just-raised-its-cash-flow-outlook-its-59-year-dividend-streak-looks-stronger/",
    "fuente": "24/7 Wall St.",
    "ticker": "SNA",
-   "tono": "positiva",
-   "puntos": 1.5,
-   "motivos": [
-    "mejora previsiones"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Stanley Black & Decker Just Raised Its Cash Flow Outlook. Its 59-Year Dividend Streak Looks Stronger",
@@ -12154,11 +11870,9 @@
    "url": "https://www.barchart.com/story/news/8911980/are-wall-street-analysts-bullish-on-masco-stock",
    "fuente": "Barchart",
    "ticker": "MAS",
-   "tono": "positiva",
-   "puntos": 1.5,
-   "motivos": [
-    "mejora previsiones"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "New Strong Sell Stocks for November 19th",
@@ -12202,11 +11916,9 @@
    "url": "https://247wallst.com/investing/2026/11/18/frozen-food-biotech-labs-and-timberland-90000-across-these-3-specialty-reits-pays-4968-a-year/",
    "fuente": "24/7 Wall St.",
    "ticker": "ARE",
-   "tono": "negativa",
-   "puntos": -3.0,
-   "motivos": [
-    "recorta el dividendo"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Is Masco (MAS) Trading Below Fair Value On Cash Flow?",
@@ -12237,11 +11949,9 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/midera-sustains-double-digit-organic-170849048.html",
    "fuente": "Exec Edge",
    "ticker": "ROK",
-   "tono": "positiva",
-   "puntos": 1.5,
-   "motivos": [
-    "mejora previsiones"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "SCHD Is Having Its Best Year Since 2013. What Happens Next Year?",
@@ -12294,11 +12004,9 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/why-bofa-wary-alexandria-2027-161138805.html",
    "fuente": "Insider Monkey",
    "ticker": "ARE",
-   "tono": "negativa",
-   "puntos": -1.0,
-   "motivos": [
-    "rebaja de recomendación"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Forget Being a Landlord: These 3 REITs Pay You to Own Apartments",
@@ -12341,7 +12049,7 @@
    "fuente": "24/7 Wall St.",
    "ticker": "FAST",
    "tono": "positiva",
-   "puntos": 6.0,
+   "puntos": 3.0,
    "motivos": [
     "sube el dividendo"
    ]
@@ -12452,11 +12160,9 @@
    "url": "https://www.trefis.com/stock/bill/articles/626224/can-bill-stock-jump-50/2026-11-18",
    "fuente": "Trefis",
    "ticker": "JKHY",
-   "tono": "positiva",
-   "puntos": 1.0,
-   "motivos": [
-    "subida fuerte"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "WisdomTree U.S. Dividend Growth (DGRW) Adds Broadcom and KLA on Nov. 16",
@@ -12465,11 +12171,9 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/wisdomtree-u-dividend-growth-dgrw-110409001.html",
    "fuente": "GuruFocus.com",
    "ticker": "DGRW",
-   "tono": "positiva",
-   "puntos": 3.0,
-   "motivos": [
-    "sube el dividendo"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Zacks Industry Outlook Highlights Invitation Homes,  Essex Property and Equity LifeStyle",
@@ -12511,11 +12215,9 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/ardent-health-stock-tumbles-7m-222025368.html",
    "fuente": "Investing.com",
    "ticker": "VTR",
-   "tono": "negativa",
-   "puntos": -1.0,
-   "motivos": [
-    "caída fuerte"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Strip Centers Anchored by the Weekly Grocery Run: $90,000 Across These 3 Owners Pays $3,862 a Year",
@@ -12601,11 +12303,9 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/ishares-core-dividend-growth-dgro-110451386.html",
    "fuente": "GuruFocus.com",
    "ticker": "DGRO",
-   "tono": "positiva",
-   "puntos": 3.0,
-   "motivos": [
-    "sube el dividendo"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "3 International Dividend Growth ETFs You Can Buy Once and Hold Gained Up to 18.92% Over the Past Year",
@@ -12614,11 +12314,9 @@
    "url": "https://247wallst.com/investing/etf/2026/11/16/3-international-dividend-growth-etfs-you-can-buy-once-and-hold-gained-up-to-18-92-over-the-past-year/",
    "fuente": "24/7 Wall St.",
    "ticker": "VIGI",
-   "tono": "positiva",
-   "puntos": 3.0,
-   "motivos": [
-    "sube el dividendo"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "This Insurance Stock Just Raised Its Dividend by Roughly 5%",
@@ -12627,11 +12325,9 @@
    "url": "https://www.barchart.com/story/news/8865480/this-insurance-stock-just-raised-its-dividend-by-roughly-5",
    "fuente": "Barchart",
    "ticker": "AFL",
-   "tono": "positiva",
-   "puntos": 3.0,
-   "motivos": [
-    "sube el dividendo"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "3 Great Nuclear Energy Stocks To Own In November 2026",
@@ -12717,11 +12413,9 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/wisdomtree-u-dividend-growth-dgrw-110425336.html",
    "fuente": "GuruFocus.com",
    "ticker": "DGRW",
-   "tono": "positiva",
-   "puntos": 3.0,
-   "motivos": [
-    "sube el dividendo"
-   ]
+   "tono": "neutra",
+   "puntos": 0.0,
+   "motivos": []
   },
   {
    "titulo": "Is Wall Street Bullish or Bearish on Regency Stock?",
