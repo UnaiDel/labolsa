@@ -17,6 +17,7 @@ FILAS = {
     "beneficio": ["Net Income Common Stockholders", "Net Income"],
     "ebitda": ["EBITDA", "Normalized EBITDA"],
     "fcf": ["Free Cash Flow"],
+    "flujo_operativo": ["Operating Cash Flow", "Cash Flow From Continuing Operating Activities"],
     "dividendos_pagados": ["Cash Dividends Paid", "Common Stock Dividend Paid"],
     "amortizacion": ["Depreciation And Amortization", "Depreciation Amortization Depletion"],
     "ganancia_venta_activos": ["Gain On Sale Of Ppe", "Gain On Sale Of Business"],
@@ -48,7 +49,7 @@ def _anual(t: yf.Ticker, reit: bool):
         for clave in ("bpa", "beneficio", "ebitda"):
             f[clave] = _fila(cuenta, FILAS[clave], col)
         f["acciones"] = _fila(cuenta, FILAS["acciones"], col) or _fila(balance, FILAS["acciones"], col)
-        for clave in ("fcf", "dividendos_pagados", "amortizacion", "ganancia_venta_activos"):
+        for clave in ("fcf", "flujo_operativo", "dividendos_pagados", "amortizacion", "ganancia_venta_activos"):
             f[clave] = _fila(caja, FILAS[clave], col)
         deuda = _fila(balance, FILAS["deuda_neta"], col)
         if deuda is None:

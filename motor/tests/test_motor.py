@@ -124,3 +124,13 @@ def test_racha_con_pagos_mensuales_desplazados():
 def test_deuda_utilities_y_reits():
     assert puntuacion.puntos_deuda(5.0) == 0
     assert puntuacion.puntos_deuda(5.0, intensivo=True) == 6
+
+
+def test_cobertura_utilities_con_flujo_operativo():
+    datos = {"tipo": "accion", "sector": "Utilities", "precio": 50, "maximo_52s": 55,
+             "dividendos": dividendos_trimestrales(), "precios": pd.Series(dtype=float),
+             "anual": [{"fecha": "2025-12-31", "bpa": 3, "beneficio": 3e9, "fcf": -1e9,
+                        "flujo_operativo": 6e9, "dividendos_pagados": -2e9, "ebitda": 8e9, "deuda_neta": 4e10}]}
+    m = metricas.calcular(datos, HOY)
+    assert abs(m["cobertura_caja"] - 2 / 6) < 1e-9
+    assert puntuacion.puntos_cobertura(m["cobertura_caja"], utility=True) == 15

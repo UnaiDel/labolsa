@@ -38,7 +38,9 @@ def puntos_payout(v, reit=False):
     return _escala(v, [(lambda x: x < 0.60, 10), (lambda x: x < 0.75, 6), (lambda x: x < 0.90, 3)])
 
 
-def puntos_cobertura(v):
+def puntos_cobertura(v, utility=False):
+    if utility:  # dividendos / flujo de caja operativo
+        return _escala(v, [(lambda x: x < 0.40, 15), (lambda x: x < 0.55, 10), (lambda x: x < 0.70, 4)])
     return _escala(v, [(lambda x: x < 0.60, 15), (lambda x: x < 0.80, 10), (lambda x: x <= 1.00, 4)])
 
 
@@ -97,7 +99,7 @@ def puntuar_accion(datos: dict, m: dict) -> dict:
     faltan: list = []
     seg = {
         "payout": puntos_payout(m.get("payout"), reit),
-        "cobertura_caja": puntos_cobertura(m.get("cobertura_caja")),
+        "cobertura_caja": puntos_cobertura(m.get("cobertura_caja"), datos.get("sector") == "Utilities"),
         "historial": puntos_historial(m.get("anios_subiendo")),
         "crecimiento": puntos_crecimiento(m.get("crecimiento_5a")),
     }

@@ -228,7 +228,13 @@ def calcular(datos: dict, hoy: date | None = None) -> dict:
         m["per"] = per_actual(precio, anual)
         m["per_mediano_5a"] = per_mediano_historico(precios, anual)
 
-    m["cobertura_caja"] = pagados / fcf if _ok(fcf) and fcf > 0 and pagados else None
+    if datos.get("sector") == "Utilities":
+        # Las utilities invierten más de lo que generan y lo financian con deuda,
+        # así que su caja libre suele ser negativa. Se mide contra el flujo operativo.
+        ocf = ultimo.get("flujo_operativo")
+        m["cobertura_caja"] = pagados / ocf if _ok(ocf) and ocf > 0 and pagados else None
+    else:
+        m["cobertura_caja"] = pagados / fcf if _ok(fcf) and fcf > 0 and pagados else None
     ebitda, deuda = ultimo.get("ebitda"), ultimo.get("deuda_neta")
     m["deuda_ebitda"] = deuda / ebitda if _ok(ebitda) and ebitda > 0 and _ok(deuda) else None
 
