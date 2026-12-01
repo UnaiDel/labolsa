@@ -1,46 +1,82 @@
 {
- "noticias_medidas": 412,
- "grandes_movimientos": 9,
- "grandes_con_tono": 1,
+ "noticias_medidas": 641,
+ "grandes_movimientos": 16,
+ "grandes_con_tono": 2,
  "umbral_1d": 0.05,
  "umbral_3d": 0.08,
  "desde": "2026-11-15T15:12+00:00",
  "por_motivo": [
   {
-   "motivo": "mejora previsiones",
-   "tono": "positiva",
-   "n": 6,
-   "mov1_medio": -0.0039,
-   "mov3_medio": 0.0153,
-   "pct_grandes": 0.0,
-   "acierto": 0.5
-  },
-  {
    "motivo": "sube el dividendo",
    "tono": "positiva",
-   "n": 5,
-   "mov1_medio": -0.0176,
+   "n": 8,
+   "mov1_medio": -0.0184,
    "mov3_medio": -0.0134,
    "pct_grandes": 0.0,
-   "acierto": 0.2
+   "acierto": 0.125
   },
   {
-   "motivo": "mejora de recomendación",
+   "motivo": "mejora previsiones",
    "tono": "positiva",
-   "n": 4,
-   "mov1_medio": 0.0118,
-   "mov3_medio": 0.0281,
+   "n": 8,
+   "mov1_medio": -0.0002,
+   "mov3_medio": -0.0014,
    "pct_grandes": 0.0,
-   "acierto": 0.75
+   "acierto": 0.625
   },
   {
    "motivo": "subida fuerte",
    "tono": "positiva",
-   "n": 3,
-   "mov1_medio": 0.0334,
-   "mov3_medio": -0.0025,
-   "pct_grandes": 0.333,
+   "n": 7,
+   "mov1_medio": 0.0088,
+   "mov3_medio": 0.0155,
+   "pct_grandes": 0.286,
+   "acierto": 0.857
+  },
+  {
+   "motivo": "mejora de recomendación",
+   "tono": "positiva",
+   "n": 5,
+   "mov1_medio": 0.0126,
+   "mov3_medio": 0.0281,
+   "pct_grandes": 0.0,
+   "acierto": 0.8
+  },
+  {
+   "motivo": "rebaja de recomendación",
+   "tono": "negativa",
+   "n": 2,
+   "mov1_medio": -0.0151,
+   "mov3_medio": null,
+   "pct_grandes": 0.0,
    "acierto": 1.0
+  },
+  {
+   "motivo": "supera previsiones",
+   "tono": "positiva",
+   "n": 2,
+   "mov1_medio": -0.0226,
+   "mov3_medio": null,
+   "pct_grandes": 0.0,
+   "acierto": 0.0
+  },
+  {
+   "motivo": "caída fuerte",
+   "tono": "negativa",
+   "n": 2,
+   "mov1_medio": 0.0178,
+   "mov3_medio": 0.0121,
+   "pct_grandes": 0.0,
+   "acierto": 0.0
+  },
+  {
+   "motivo": "riesgo de quiebra",
+   "tono": "negativa",
+   "n": 1,
+   "mov1_medio": 0.0246,
+   "mov3_medio": null,
+   "pct_grandes": 0.0,
+   "acierto": 0.0
   },
   {
    "motivo": "recompra de acciones",
@@ -52,21 +88,12 @@
    "acierto": 1.0
   },
   {
-   "motivo": "caída fuerte",
-   "tono": "negativa",
-   "n": 1,
-   "mov1_medio": 0.0314,
-   "mov3_medio": 0.0121,
-   "pct_grandes": 0.0,
-   "acierto": 0.0
-  },
-  {
    "motivo": "sin clasificar",
    "tono": "neutra",
-   "n": 392,
-   "mov1_medio": -0.0007,
-   "mov3_medio": 0.0113,
-   "pct_grandes": 0.02,
+   "n": 605,
+   "mov1_medio": -0.0044,
+   "mov3_medio": 0.0061,
+   "pct_grandes": 0.023,
    "acierto": null
   }
  ],
@@ -75,17 +102,123 @@
   {
    "palabra": "analysts",
    "veces": 2,
-   "lift": 11.4,
+   "lift": 7.6,
+   "es": null
+  },
+  {
+   "palabra": "many",
+   "veces": 2,
+   "lift": 3.2,
    "es": null
   },
   {
    "palabra": "wall",
    "veces": 2,
-   "lift": 4.6,
+   "lift": 3.2,
    "es": null
   }
  ],
  "grandes": [
+  {
+   "ticker": "QCOM",
+   "fecha": "2026-11-30T19:17+00:00",
+   "titulo": "As Qualcomm Diversifies Revenue, Leadership Stability Is Likely to Support Growth",
+   "titulo_es": null,
+   "url": "https://www.barchart.com/story/news/9062379/as-qualcomm-diversifies-revenue-leadership-stability-is-likely-to-support-growth",
+   "fuente": "Barchart",
+   "tono": "neutra",
+   "motivos": [],
+   "mov1": -0.0476,
+   "mov1_aj": -0.054,
+   "mov3": null,
+   "mov3_aj": null
+  },
+  {
+   "ticker": "QCOM",
+   "fecha": "2026-11-30T19:10+00:00",
+   "titulo": "Qualcomm (QCOM) Gains A New AI Chip Link With $200 Million Funding",
+   "titulo_es": null,
+   "url": "https://finance.yahoo.com/technology/ai/articles/qualcomm-qcom-gains-ai-chip-191018837.html",
+   "fuente": "Simply Wall St.",
+   "tono": "neutra",
+   "motivos": [],
+   "mov1": -0.0476,
+   "mov1_aj": -0.054,
+   "mov3": null,
+   "mov3_aj": null
+  },
+  {
+   "ticker": "QCOM",
+   "fecha": "2026-11-30T15:58+00:00",
+   "titulo": "What Triggered The Rise In Qualcomm Stock?",
+   "titulo_es": null,
+   "url": "https://www.trefis.com/stock/qcom/articles/629779/what-triggered-the-rise-in-qualcomm-stock/2026-11-30",
+   "fuente": "Trefis",
+   "tono": "neutra",
+   "motivos": [],
+   "mov1": -0.0476,
+   "mov1_aj": -0.054,
+   "mov3": null,
+   "mov3_aj": null
+  },
+  {
+   "ticker": "HPQ",
+   "fecha": "2026-11-30T12:30+00:00",
+   "titulo": "How to Earn $500 a Month From HP Stock Ahead of Q4 Earnings",
+   "titulo_es": null,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/earn-500-month-hp-stock-123007656.html",
+   "fuente": "Benzinga",
+   "tono": "neutra",
+   "motivos": [],
+   "mov1": -0.0463,
+   "mov1_aj": -0.0527,
+   "mov3": null,
+   "mov3_aj": null
+  },
+  {
+   "ticker": "HPQ",
+   "fecha": "2026-11-28T19:03+00:00",
+   "titulo": "HP stock surge masks an emerging 40% problem",
+   "titulo_es": null,
+   "url": "https://www.thestreet.com/investing/stocks/hp-stock-surge-masks-an-emerging-40-problem",
+   "fuente": "TheStreet",
+   "tono": "positiva",
+   "motivos": [
+    "subida fuerte"
+   ],
+   "mov1": -0.0463,
+   "mov1_aj": -0.0527,
+   "mov3": null,
+   "mov3_aj": null
+  },
+  {
+   "ticker": "QCOM",
+   "fecha": "2026-11-28T16:27+00:00",
+   "titulo": "Qualcomm Is Betting Its Stock Can Nearly Triple. Its CEO Gets Paid If It Does",
+   "titulo_es": null,
+   "url": "https://247wallst.com/investing/2026/11/28/qualcomm-is-betting-its-stock-can-nearly-triple-its-ceo-gets-paid-if-it-does/",
+   "fuente": "24/7 Wall St.",
+   "tono": "neutra",
+   "motivos": [],
+   "mov1": -0.0476,
+   "mov1_aj": -0.054,
+   "mov3": null,
+   "mov3_aj": null
+  },
+  {
+   "ticker": "QCOM",
+   "fecha": "2026-11-27T22:35+00:00",
+   "titulo": "How Many Shares of Microchip or Qualcomm Pay $1,000 a Month in Dividends?",
+   "titulo_es": null,
+   "url": "https://www.tikr.com/blog/how-many-shares-of-microchip-or-qualcomm-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261127-84mggvf4",
+   "fuente": "TIKR",
+   "tono": "neutra",
+   "motivos": [],
+   "mov1": -0.0476,
+   "mov1_aj": -0.054,
+   "mov3": null,
+   "mov3_aj": null
+  },
   {
    "ticker": "IP",
    "fecha": "2026-11-27T15:45+00:00",
@@ -113,8 +246,8 @@
    "motivos": [],
    "mov1": 0.0477,
    "mov1_aj": 0.0506,
-   "mov3": null,
-   "mov3_aj": null
+   "mov3": 0.0908,
+   "mov3_aj": 0.0711
   },
   {
    "ticker": "UGI",
@@ -215,5 +348,5 @@
    "mov3_aj": 0.0844
   }
  ],
- "actualizado": "2026-11-29T03:31+00:00"
+ "actualizado": "2026-12-01T11:16+00:00"
 }
