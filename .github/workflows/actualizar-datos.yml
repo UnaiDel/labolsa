@@ -1,9 +1,12 @@
 name: Actualizar datos
 
-# De lunes a viernes a las 22:30 UTC (23:30 en Madrid), después del cierre de Wall Street.
+# Actualización diaria PAUSADA a petición de Unai (2 de diciembre de 2026).
+# Para reactivarla, descomenta las tres líneas de «schedule».
+# Mientras tanto se puede lanzar a mano desde Actions → Actualizar datos → Run workflow.
 on:
-  schedule:
-    - cron: "30 22 * * 1-5"
+  # schedule:
+  #   # De lunes a viernes a las 22:30 UTC (23:30 en Madrid), después del cierre de Wall Street.
+  #   - cron: "30 22 * * 1-5"
   workflow_dispatch:
 
 permissions:
